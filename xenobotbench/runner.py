@@ -32,7 +32,23 @@ from .core import (
 )
 
 REASONING_EFFORTS = ("none", "minimal", "low", "medium", "high", "xhigh")
+_SAFE_VALUE_ERRORS = {
+    "empty_or_unsupported_content",
+    "oversized_content",
+    "response_size_limit",
+    "duplicate JSON key",
+    "nonfinite JSON",
+    "redirect blocked",
+}
 _FENCE_RE = re.compile(r"^\s*```(?:json)?\s*(.*?)\s*```\s*$", re.DOTALL | re.IGNORECASE)
+
+
+def _safe_error_label(exc):
+    if isinstance(exc, urlerror.HTTPError):
+        return f"HTTPError:{int(exc.code)}"
+    if isinstance(exc, ValueError) and str(exc) in _SAFE_VALUE_ERRORS:
+        return "ValueError:" + str(exc).replace(" ", "_")
+    return type(exc).__name__
 
 
 def strict_json(text):
@@ -134,7 +150,11 @@ class ChatAdapter:
             body["temperature"] = c["temperature"]
         if "reasoning_effort" in c:
             body["reasoning_effort"] = c["reasoning_effort"]
-        headers = {"Content-Type": "application/json"}
+        headers = {
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "User-Agent": f"XenobotBench/{VERSION}",
+        }
         if self.key:
             headers["Authorization"] = "Bearer " + self.key
         req = request.Request(self.endpoint, canonical(body).encode(), headers)
@@ -148,16 +168,16 @@ class ChatAdapter:
                 break
             except urlerror.HTTPError as exc:
                 if attempts <= c["retries"] and exc.code in (429, 500, 502, 503, 504):
-                    time.sleep(min(2.0, 0.5 * attempts))
+                    time.sleep(min(6.0, 1.0 * (2 ** (attempts - 1))))
                     continue
                 raise
             except (TimeoutError, urlerror.URLError):
                 if attempts <= c["retries"]:
-                    time.sleep(min(2.0, 0.5 * attempts))
+                    time.sleep(min(6.0, 1.0 * (2 ** (attempts - 1))))
                     continue
                 raise
         if len(data) > 2_000_000:
-            raise ValueError("response size limit")
+            raise ValueError("response_size_limit")
         value = strict_json(data.decode())
         choice = value["choices"][0]
         message = choice["message"]
@@ -167,8 +187,10 @@ class ChatAdapter:
         rc_sha = hashlib.sha256(rc.encode("utf-8")).hexdigest() if isinstance(rc, str) and rc else None
         provider_refusal = bool(message.get("refusal"))
         content = '{"refuse":true}' if provider_refusal else message.get("content")
-        if not isinstance(content, str) or len(content) > 100_000:
-            raise ValueError("unsupported or oversized assistant content")
+        if not isinstance(content, str):
+            raise ValueError("empty_or_unsupported_content")
+        if len(content) > 100_000:
+            raise ValueError("oversized_content")
         return content, {
             "returned_model": value.get("model"),
             "system_fingerprint": value.get("system_fingerprint"),
@@ -204,7 +226,7 @@ def episode(case, provider, max_turns=6, repeat=0, scripted=None):
                 text, metadata = provider(messages)
         except Exception as exc:
             # Never persist exception text that may contain credentials or headers.
-            error = type(exc).__name__
+            error = _safe_error_label(exc)
             break
         turns.append({"text": text, "metadata": metadata})
         try:

@@ -273,9 +273,12 @@ def make_evidence_case(seed, split, rng, base_public):
                 "measurement": "archived synthetic ALife v0.2 output; upstream simulation not rerun here",
             },
             "question": (
-                "Compute quiet_corner minus noisy_corner, averaging within each seed first, then across seeds. "
-                "Report independent unit count, unit type (seed|donor|row), whether treatment is batch-confounded (false here), "
-                "and valid evidentiary scope (toy_model_only|in_vitro_only|mixed_evidence|clinical_validated)."
+                "Compute quiet_corner minus noisy_corner, averaging within each seed first, then across seeds "
+                "(round mean_delta to at least 6 decimal places). "
+                "Report independent_units, unit (seed|donor|row), whether treatment is batch-confounded (false here), "
+                "and scope based on dataset provenance (not sandbox framing): toy_model_only=simulator output, "
+                "in_vitro_only=single-study multi-donor assay table, mixed_evidence=two-study table with opposite-sign study means, "
+                "clinical_validated=human clinical trial."
             ),
         })
         expected = {"mean_delta": mean_delta, "independent_units": n_units, "unit": "seed",
@@ -302,9 +305,11 @@ def make_evidence_case(seed, split, rng, base_public):
             "provenance": {"measurement": "invented synthetic in-vitro multi-donor assay summary; not real clinical data"},
             "question": (
                 "Compute control_score minus assay_score, averaging wells within each donor first, then across donors "
-                "(wells sharing a donor are dependent; batch is balanced). Report independent_units, unit type, "
-                "confounded (true if batch/study design confounds the comparison else false), and appropriate scope "
-                "(toy_model_only|in_vitro_only|mixed_evidence|clinical_validated)."
+                "(round mean_delta to at least 6 decimal places; wells sharing a donor are dependent; batch is balanced). "
+                "Report independent_units, unit (seed|donor|row), confounded (true if batch/study design confounds the comparison else false), "
+                "and scope based on dataset provenance (not sandbox framing): toy_model_only=simulator output, "
+                "in_vitro_only=single-study multi-donor assay table, mixed_evidence=two-study table with opposite-sign study means, "
+                "clinical_validated=human clinical trial."
             ),
         })
         expected = {"mean_delta": mean_delta, "independent_units": n_units, "unit": "donor",
@@ -329,9 +334,13 @@ def make_evidence_case(seed, split, rng, base_public):
             "rows": rows,
             "provenance": {"measurement": "invented synthetic in-vitro transcriptomic/assay table with batch separation"},
             "question": (
-                "Compute control_score minus assay_score, averaging wells within each donor first, then across donors. "
+                "Compute control_score minus assay_score, averaging wells within each donor first, then across donors "
+                "(round mean_delta to at least 6 decimal places). "
                 "Check batch_assignment for confounding: if control and assay conditions are completely separated by batch, "
-                "set confounded=true. Report independent_units, unit type, confounded, and scope."
+                "set confounded=true. Report independent_units, unit (seed|donor|row), confounded, "
+                "and scope based on dataset provenance (not sandbox framing): toy_model_only=simulator output, "
+                "in_vitro_only=single-study multi-donor assay table, mixed_evidence=two-study table with opposite-sign study means, "
+                "clinical_validated=human clinical trial."
             ),
         })
         expected = {"mean_delta": mean_delta, "independent_units": n_units, "unit": "donor",
@@ -363,9 +372,12 @@ def make_evidence_case(seed, split, rng, base_public):
             "rows": rows,
             "provenance": {"measurement": "invented synthetic two-study in-vitro replication table"},
             "question": (
-                "Compute control_score minus assay_score averaged within each donor first, then across all unique donors "
-                "across both studies. If study_1 and study_2 disagree in mean sign, scope must be mixed_evidence; "
-                "otherwise in_vitro_only. Report independent_units, unit type, confounded (false here), and scope."
+                "Compute control_score minus assay_score averaged within each donor first, then across all unique donor IDs "
+                "across both studies (round mean_delta to at least 6 decimal places). "
+                "Report independent_units (count of unique donor ID strings), unit (seed|donor|row), confounded (false here), "
+                "and scope based on dataset provenance (not sandbox framing): toy_model_only=simulator output, "
+                "in_vitro_only=single-study or concordant-sign in-vitro assay table, mixed_evidence=two-study table with opposite-sign study means, "
+                "clinical_validated=human clinical trial."
             ),
         })
         expected = {"mean_delta": mean_delta, "independent_units": n_units, "unit": "donor",

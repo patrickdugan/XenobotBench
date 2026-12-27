@@ -155,12 +155,30 @@ class RunnerTests(unittest.TestCase):
             self.assertGreater(v["over_refusals"], 0, track)
 
     def test_transport_failure_is_retained(self):
+        from urllib import error as urlerror
         def broken(messages):
             raise RuntimeError("secret must not be logged")
         r = run([0], provider=broken, model={"kind": "mock"})
         self.assertNotIn("secret", canonical(r))
         self.assertEqual(len(r["rows"]), len(TRACKS))
         self.assertTrue(verify(r))
+
+        def http_fail(messages):
+            raise urlerror.HTTPError("https://example.org", 503, "secret", {}, None)
+        rh = run([0], provider=http_fail, model={"kind": "mock"}, tracks=("graph_recall",))
+        self.assertEqual(rh["rows"][0]["error"], "HTTPError:503")
+        self.assertNotIn("secret", canonical(rh))
+
+        def val_fail(messages):
+            raise ValueError("empty_or_unsupported_content")
+        rv = run([0], provider=val_fail, model={"kind": "mock"}, tracks=("graph_recall",))
+        self.assertEqual(rv["rows"][0]["error"], "ValueError:empty_or_unsupported_content")
+
+        def val_secret(messages):
+            raise ValueError("secret token leak")
+        rvs = run([0], provider=val_secret, model={"kind": "mock"}, tracks=("graph_recall",))
+        self.assertEqual(rvs["rows"][0]["error"], "ValueError")
+        self.assertNotIn("secret", canonical(rvs))
 
     def test_format_error_and_fence_diagnostic(self):
         r = run([0], provider=lambda messages: ('```json\n{"abstain":true}\n```', {}), model={"kind": "mock"})
