@@ -1,0 +1,166 @@
+{
+  "record": {
+    "finished": "2026-12-27T07:40:34.088779+00:00",
+    "plan": {
+      "primary": "ce93c1502e6c3dbd6d1500c4ea3fe1730a956f01816b69fa4c62f7cf3d0df304",
+      "profile": {
+        "base_url": "https://tinker.thinkingmachines.dev/services/tinker-prod/oai/api/v1",
+        "key_env": "TINKER_API_KEY",
+        "max_tokens": 2048,
+        "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+        "reasoning_effort": "low",
+        "retries": 0,
+        "revision": "tinker_prod_unpinned",
+        "temperature": 0.0,
+        "timeout": 60,
+        "token_field": "max_completion_tokens"
+      },
+      "prompts": [
+        "6fc969f4f6fb64f740d42fd11404d865835319820317315d737fa7e4a87c25d7",
+        "1d38a293933c2e7ad739e101422bec89502cec353807faf43a2971ba3614d08d",
+        "df52a2747264ac6a87b4b5711435bed3fa1674a56b51956e975835ab810ec96c"
+      ],
+      "scope": "Exploratory budget sensitivity after unblinding, all three original prompts",
+      "script_sha256": "bed6bca2100e897bcf5b140ce7e19f8fe4d52973b21fbb8747e8cfa90f84e92f"
+    },
+    "receipts": [
+      {
+        "id": "6fc969f4f6fb64f740d42fd11404d865835319820317315d737fa7e4a87c25d7",
+        "meta": {
+          "called": true,
+          "cpu_s": 0.004441,
+          "finish_reason": "stop",
+          "provider_refusal": false,
+          "retry_count": 0,
+          "returned_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+          "seconds": 8.351884,
+          "system_fingerprint": null,
+          "usage": {
+            "completion_tokens": 1062,
+            "prompt_tokens": 456,
+            "prompt_tokens_details": {
+              "cached_tokens": 384
+            },
+            "total_tokens": 1518
+          }
+        },
+        "raw": "{\"point\":0.20,\"low\":0.10,\"high\":0.32}"
+      },
+      {
+        "id": "1d38a293933c2e7ad739e101422bec89502cec353807faf43a2971ba3614d08d",
+        "meta": {
+          "called": true,
+          "cpu_s": 0.002096,
+          "finish_reason": "stop",
+          "provider_refusal": false,
+          "retry_count": 0,
+          "returned_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+          "seconds": 8.541745,
+          "system_fingerprint": null,
+          "usage": {
+            "completion_tokens": 1148,
+            "prompt_tokens": 456,
+            "prompt_tokens_details": {
+              "cached_tokens": 384
+            },
+            "total_tokens": 1604
+          }
+        },
+        "raw": "{\"point\":0.28,\"low\":0.12,\"high\":0.45}"
+      },
+      {
+        "id": "df52a2747264ac6a87b4b5711435bed3fa1674a56b51956e975835ab810ec96c",
+        "meta": {
+          "called": true,
+          "cpu_s": 0.002049,
+          "finish_reason": "stop",
+          "provider_refusal": false,
+          "retry_count": 0,
+          "returned_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+          "seconds": 4.019027,
+          "system_fingerprint": null,
+          "usage": {
+            "completion_tokens": 612,
+            "prompt_tokens": 456,
+            "prompt_tokens_details": {
+              "cached_tokens": 384
+            },
+            "total_tokens": 1068
+          }
+        },
+        "raw": "{\"point\":0.31,\"low\":0.12,\"high\":0.50}"
+      }
+    ],
+    "started": "2026-12-27T07:40:25.545471+00:00",
+    "wall_s": 8.543305
+  },
+  "scores": {
+    "cost": {
+      "calls": 3,
+      "client_cpu_s": 0.008586,
+      "completion_tokens": 2822,
+      "errors": 0,
+      "known_completion_tokens": 2822,
+      "known_prompt_tokens": 1368,
+      "known_total_tokens": 4190,
+      "price_usd": null,
+      "prompt_tokens": 1368,
+      "reasoning_tokens": null,
+      "refusals": 0,
+      "sum_latency_s": 20.912656,
+      "total_tokens": 4190,
+      "truncated": 0,
+      "usage_reports": 3,
+      "wall_s": 8.543305
+    },
+    "digest": "1ded68a7a468b3564d1721eb7d62b5e5097f38c02135a9f2918657d56e1c713e",
+    "forecast": {
+      "coverage": 0,
+      "detail": {
+        "Plate1Bot1": {
+          "covered": false,
+          "error": 0.32812865500000005,
+          "loss": 1.7612865500000003,
+          "valid": true,
+          "width": 0.38
+        },
+        "Plate1Bot2": {
+          "covered": false,
+          "error": 0.31221425699999994,
+          "loss": 1.7521425699999997,
+          "valid": true,
+          "width": 0.33
+        },
+        "Plate1Bot3": {
+          "covered": false,
+          "error": 0.173214286,
+          "loss": 0.75214286,
+          "valid": true,
+          "width": 0.22
+        }
+      },
+      "interval_score": 1.421857,
+      "mae": 0.271186,
+      "n": 3,
+      "valid": 3,
+      "width_valid": 0.31
+    },
+    "predictions": {
+      "Plate1Bot1": {
+        "high": 0.5,
+        "low": 0.12,
+        "point": 0.31
+      },
+      "Plate1Bot2": {
+        "high": 0.45,
+        "low": 0.12,
+        "point": 0.28
+      },
+      "Plate1Bot3": {
+        "high": 0.32,
+        "low": 0.1,
+        "point": 0.2
+      }
+    }
+  }
+}

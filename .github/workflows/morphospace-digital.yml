@@ -10,6 +10,8 @@ on:
       - 'configs/**'
       - 'docs/**'
       - 'evidence/forecast_v05.json'
+      - 'evidence/repair/**'
+      - 'tools/repair_*'
       - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
   pull_request:
@@ -19,6 +21,8 @@ on:
       - 'configs/**'
       - 'docs/**'
       - 'evidence/forecast_v05.json'
+      - 'evidence/repair/**'
+      - 'tools/repair_*'
       - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
   workflow_dispatch:
@@ -53,3 +57,7 @@ jobs:
         run: python -m xenobotbench.morphology check-retired evidence/morphology/retired.json
       - name: Replay the recording-level trajectory forecasts
         run: python -m xenobotbench.forecast verify evidence/forecast_v05.json
+      - name: Verify the held-out repair evidence pilot and budget check offline
+        run: |
+          python -m xenobotbench.repair verify evidence/repair/pilot.json
+          python -m tools.repair_budget verify evidence/repair/budget.json

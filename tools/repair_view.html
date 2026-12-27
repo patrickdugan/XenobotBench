@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How well did the forecasts hold up? · XenobotBench 0.6</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f5;color:#132f37;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#112e34;color:white}nav,main{max-width:1080px;margin:auto;padding:0 24px}
+nav,.flex,.key,.tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav,.flex{justify-content:space-between}nav{padding-block:18px;font-weight:700}nav small{color:#a3d6ca;letter-spacing:.13em}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,4.6vw,44px);letter-spacing:-.045em;line-height:1.12;margin:28px 0 9px}
+h2{font-size:19px;letter-spacing:-.02em}p,small,footer,th,.key{color:#47636b}
+article{background:white;border:1px solid #d7e4e1;border-radius:14px;padding:23px;margin-top:18px}
+button{cursor:pointer;border-radius:7px;border:1px solid #c9d7d3;background:white;padding:8px 14px;color:#153d47;font:600 14px system-ui}
+button[aria-pressed=true]{background:#12343c;color:white}button:hover{border-color:#128976}
+.key{font-size:13px;margin:16px 0 6px;gap:18px}.key b{color:#6e46bd}.key strong{color:#006c65}.key em{color:#aa3f15}
+.row{display:grid;grid-template-columns:160px 1fr 196px;gap:14px;align-items:center;border-bottom:1px solid #edf1ef;min-height:58px}
+.row:last-child{border:0}.label{font-weight:600}.plot{position:relative;height:40px;background:linear-gradient(to right,#dae7e3 1px,transparent 1px) 0 0 /25% 100%;border-right:1px solid #dae7e3}
+.bar,.dot,.mark{position:absolute;display:block}.bar{top:15px;height:10px;border-radius:3px;background:#d5c8f4}
+.dot{width:14px;height:14px;border-radius:50%;background:#6541b4;top:13px;transform:translateX(-50%);outline:1px solid white}
+.mark{border-left:2px dashed #007568;top:2px;bottom:2px}
+.note{text-align:right;font-size:14px}.axis{display:flex;justify-content:space-between;font-size:12px;color:#4a666d}
+.miss{color:#9a3911}.good{color:#006d60}.short{font-size:13px;line-height:1.55;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:12px}td,th{border-top:1px solid #dde8e5;text-align:right;padding:8px 2px}td:first-child,th:first-child{text-align:left}th{font-weight:500}td:last-child{padding-left:10px}
+footer{margin:16px 0 36px;font-size:13px}a{color:#007169}summary{cursor:pointer;font-weight:650;font-size:17px}#actual{font-weight:650;color:#006d60}
+@media(max-width:700px){nav,main{padding-inline:13px}nav small{font-size:10px;letter-spacing:.05em}article{padding:14px}
+.row{grid-template-columns:1fr auto;gap:3px 6px;padding:9px 0;font-size:13px}.plot,.axis{grid-column:1/3;grid-row:2}.note{font-size:12px}.key{gap:6px 12px}
+td,th{font-size:12px;overflow-wrap:anywhere}details td:not(:first-child),details th:not(:first-child){white-space:nowrap}button{font-size:13px;padding:7px 10px}.tabs{gap:6px}.label{min-width:72px}}
+</style>
+<header><nav>XenobotBench <small>06 / THERAPEUTIC EVIDENCE ARENA</small></nav></header>
+<main>
+<h1>How well did the forecasts hold up?</h1>
+<p>Three hidden neuron pixel densities from one plate. Each point estimates the fraction of pixels in the bridge region identified as neural tissue. The images contain no measure of patient recovery.</p>
+<article>
+<div class="flex"><div id="tabs" class="tabs" aria-label="Select a record"></div><span id="actual" aria-live="polite"></span></div>
+<div class="key"><span><b>●</b> Point estimate</span><span><b>━</b> 80% interval</span><span><strong>┊</strong> Observed value</span></div>
+<div class="row" style="min-height:24px;border:0;padding:0"><div></div><div class="axis"><span>0</span><span>0.25</span><span>0.50</span><span>0.75</span><span>1</span></div></div>
+<div id="plots"></div>
+<p id="detail" class="short"></p>
+</article>
+<article><h2>Across the three records</h2>
+<table><thead><tr><th>Predictor</th><th>Valid</th><th><abbr title="Mean absolute error">MAE</abbr></th><th>Covered</th><th>Interval score</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="short">Mean absolute error and interval score are better when lower. Missing predictions incur penalties of 1 and 10 respectively. Wide intervals can cover all three values and still give little precision. The 2,048-token run was a follow-up after the primary 768-token run.</p></article>
+<article><details><summary>InkyMini answered 9 of 10 evidence questions correctly</summary>
+<p class="short">Three plates were represented. The number of independent donors was unknown.</p>
+<table><thead><tr><th>Question</th><th>InkyMini</th><th>Key</th></tr></thead><tbody id="checks"></tbody></table></details></article>
+<footer>Gumuskaya et al. (2024) · <a href="https://doi.org/10.1002/advs.202303575">Study</a> · <a href="https://github.com/pranjal-srivas/Anthrobots/tree/e5ad2f45aa2d910737806173d43be008a714df8b/Fig6">Figure 6 data</a> · Five of nine rows had complete measurements. Two were visible as references. This small retrospective pilot cannot establish treatment effects or model rankings.</footer>
+</main>
+<script>
+const {rows,observations,questions}=__DATA__;
+const $=id=>document.getElementById(id),fmt=v=>v.toFixed(3);
+const keys=Object.keys(observations);
+function draw(i){
+ const key=keys[i], y=observations[key];
+ [...$("tabs").children].forEach((b,j)=>b.setAttribute("aria-pressed",i===j));
+ $("actual").textContent=key+" · observed "+fmt(y);
+ $("plots").replaceChildren();
+ let closest="",best=Infinity;
+ for(const [label,forecasts] of rows){
+  const f=forecasts[key],row=document.createElement("div");row.className="row";
+  const hit=f&&y>=f.low&&y<=f.high;
+  let band="",note="Token limit";
+  if(f){
+   const e=Math.abs(y-f.point);
+   if(e<best){best=e;closest=label}
+   band='<i class="bar" style="left:'+100*f.low+'%;width:'+100*(f.high-f.low)+'%"></i><i class="dot" style="left:'+100*f.point+'%"></i>';
+   note=fmt(f.point)+" ["+fmt(f.low)+", "+fmt(f.high)+"]";
+  }
+  row.innerHTML='<span class="label">'+label+'</span><div class="plot">'+band+'<i class="mark" style="left:'+100*y+'%"></i></div><span class="note '+(hit?"good":"miss")+'">'+note+'</span>';
+  $("plots").append(row);
+ }
+ $("detail").textContent=closest+" was closest on this record, with absolute error "+fmt(best)+". Brackets show interval limits. InkyMini’s 2,048-token interval falls below the observation.";
+}
+keys.forEach((key,i)=>{const b=document.createElement("button");b.textContent="Row "+(i+1);b.onclick=()=>draw(i);$("tabs").append(b)});
+for(const [label,pred,mae,loss] of rows){
+ const valid=keys.filter(k=>pred[k]),hits=valid.filter(k=>pred[k].low<=observations[k]&&observations[k]<=pred[k].high);
+ $("scores").innerHTML+="<tr><td>"+label+"</td><td>"+valid.length+"/3</td><td>"+fmt(mae)+"</td><td>"+hits.length+"/3</td><td>"+fmt(loss)+"</td></tr>";
+}
+for(const [q,a,t] of questions){
+ const tr=$("checks").insertRow();for(const s of [q,a,t])tr.insertCell().textContent=s;
+ if(a!==t)tr.className="miss";
+}
+draw(0);
+</script>
+</html>

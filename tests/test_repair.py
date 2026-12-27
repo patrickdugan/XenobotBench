@@ -7,6 +7,8 @@ from dataclasses import replace
 from pathlib import Path
 from unittest.mock import patch
 
+from tools.repair_budget import check
+from tools.repair_view import render
 from xenobotbench.omics.arena import VIEWS
 from xenobotbench.omics.harness import MODEL, read, write
 from xenobotbench.repair.arena import FIXED, trials
@@ -175,6 +177,12 @@ class RepairTests(unittest.TestCase):
         )
         receipt["raw"] = '{"point":0,"point":1}'
         self.assertIsNone(parse(receipt))
+
+    def test_budget_kept_separate_and_viewer_rebuilds(self):
+        extra = check(EVIDENCE / "budget.json")
+        self.assertEqual(extra["cost"]["calls"], 3)
+        self.assertEqual(set(extra["predictions"]), set(split(self.rows)[2]))
+        self.assertEqual(render(), (EVIDENCE / "viewer.html").read_text(encoding="utf-8"))
 
     def test_published_live_replay(self):
         path = EVIDENCE / "pilot.json"

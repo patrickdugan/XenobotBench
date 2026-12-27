@@ -1,5 +1,16 @@
 # XenobotBench
 
+## v0.6 · Therapeutic Evidence Arena
+
+Can a model infer a missing image measurement and recognize what the study leaves unresolved? XENO-REPAIR-01 masks three neuron pixel densities from one plate in Gumuskaya et al. (2024). A simple ratio gave the smallest mean absolute error. InkyMini correctly withheld claims about patient benefit and safety, but mistook the number of plates for the number of independent donors. No patient outcomes are present.
+
+[Results and limitations](evidence/repair/RESULTS.md) · [Download the interactive HTML](evidence/repair/viewer.html) · [Run the benchmark](docs/REPAIR.md) · [Source pins](xenobotbench/repair/sources.json)
+
+```bash
+python -m xenobotbench.repair verify evidence/repair/pilot.json
+python -m tools.repair_budget verify evidence/repair/budget.json
+```
+
 ## v0.5 · Anthrobot trajectory forecasts
 
 Forecast the next 24 frames of image position and apparent tracker size from 40 recorded frames. The interactive viewer plays simulated paths alongside 207 held-out tracks from 44 distinct recording files. It runs offline.
