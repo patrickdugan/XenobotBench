@@ -1,5 +1,15 @@
 # XenobotBench
 
+## v0.8 · Anthrobot and regenerative medicine literature review
+
+Train a CPU classifier on synthetic study histories, export chat examples and test exact findings with citations. Two reviewers can independently check 32 questions about published evidence. This research prototype has no clinical approval.
+
+[Run locally](docs/REVIEW.md) · [Pilot and errors](evidence/review/RESULTS.md) · [Download the blinded review form](evidence/review/pilot/review/reader.html)
+
+```bash
+python -m xenobotbench.review verify evidence/review/pilot --pilot
+```
+
 ## v0.7 · External validation review
 
 **No independent validation score is available.** A targeted search found no verified second cohort with the same four neural image measurements. All 20 fractions from the five original complete images matched a fresh calculation from the authors' pixel counts. The new workflow can mask a separate study, freeze predictions and report errors with equal weight per plate.

@@ -1,0 +1,628 @@
+{
+  "cost": {
+    "first_available_reply_bytes": 70055,
+    "remote_calls": 0,
+    "request_bytes": 2468381,
+    "requests": 800,
+    "tree_node_visits": 41446,
+    "tree_reply_bytes": 73265
+  },
+  "dev": {
+    "brier_exact": 0.015902,
+    "by_layer": {
+      "RNA": {
+        "exact": 1,
+        "n": 54
+      },
+      "clock": {
+        "exact": 1,
+        "n": 15
+      },
+      "function": {
+        "exact": 1,
+        "n": 21
+      },
+      "image": {
+        "exact": 1,
+        "n": 57
+      },
+      "interval": {
+        "exact": 0.916667,
+        "n": 72
+      },
+      "morphology": {
+        "exact": 1,
+        "n": 24
+      },
+      "protein": {
+        "exact": 1,
+        "n": 33
+      },
+      "sequence": {
+        "exact": 1,
+        "n": 12
+      }
+    },
+    "confidence_n": 288,
+    "exact": 0.979167,
+    "exact_n": 282,
+    "families_or_studies": 96,
+    "gold_counts": {
+      "above_one": 9,
+      "below_one": 3,
+      "conflict": 28,
+      "contradicted": 65,
+      "includes_one": 23,
+      "insufficient": 96,
+      "supported": 64
+    },
+    "invalid": 0,
+    "label_accuracy": 0.979167,
+    "macro_by_root": 0.979167,
+    "n": 288,
+    "paired": {
+      "correct_preservation": 0.979167,
+      "correct_revision": 0.984127,
+      "reorders": 96,
+      "revisions": 63
+    },
+    "roots_with_unsupported_assertions": 2,
+    "selective": {
+      "coverage": 0.979167,
+      "exact": 1,
+      "retained": 282,
+      "unsupported": 0
+    },
+    "unsupported_assertions": 5
+  },
+  "dev_confidence_cut": 0.5,
+  "first_available": {
+    "anthrobot": {
+      "brier_exact": 0.823529,
+      "by_layer": {
+        "RNA": {
+          "exact": 0.2,
+          "n": 5
+        },
+        "chronology": {
+          "exact": 0,
+          "n": 1
+        },
+        "clock": {
+          "exact": 0,
+          "n": 2
+        },
+        "function": {
+          "exact": 0,
+          "n": 1
+        },
+        "image": {
+          "exact": 0.4,
+          "n": 5
+        },
+        "morphology": {
+          "exact": 0,
+          "n": 1
+        },
+        "protein": {
+          "exact": 0,
+          "n": 1
+        },
+        "sequence": {
+          "exact": 0,
+          "n": 1
+        }
+      },
+      "confidence_n": 17,
+      "exact": 0.176471,
+      "exact_n": 3,
+      "families_or_studies": 2,
+      "gold_counts": {
+        "contradicted": 3,
+        "insufficient": 7,
+        "supported": 7
+      },
+      "invalid": 0,
+      "label_accuracy": 0.294118,
+      "macro_by_root": 0.212121,
+      "n": 17,
+      "roots_with_unsupported_assertions": 2,
+      "unsupported_assertions": 14
+    },
+    "boundary": {
+      "brier_exact": 0.0,
+      "by_layer": {
+        "function": {
+          "exact": 1,
+          "n": 2
+        }
+      },
+      "confidence_n": 2,
+      "exact": 1,
+      "exact_n": 2,
+      "families_or_studies": 2,
+      "gold_counts": {
+        "insufficient": 2
+      },
+      "invalid": 0,
+      "label_accuracy": 1,
+      "macro_by_root": 1,
+      "n": 2,
+      "roots_with_unsupported_assertions": 0,
+      "unsupported_assertions": 0
+    },
+    "interval": {
+      "brier_exact": 0.0,
+      "by_layer": {
+        "function": {
+          "exact": 1,
+          "n": 7
+        }
+      },
+      "confidence_n": 7,
+      "exact": 1,
+      "exact_n": 7,
+      "families_or_studies": 7,
+      "gold_counts": {
+        "above_one": 3,
+        "below_one": 1,
+        "includes_one": 3
+      },
+      "invalid": 0,
+      "label_accuracy": 1,
+      "macro_by_root": 1,
+      "n": 7,
+      "roots_with_unsupported_assertions": 0,
+      "unsupported_assertions": 0
+    },
+    "regenerative": {
+      "brier_exact": 0.666667,
+      "by_layer": {
+        "function": {
+          "exact": 0.333333,
+          "n": 6
+        }
+      },
+      "confidence_n": 6,
+      "exact": 0.333333,
+      "exact_n": 2,
+      "families_or_studies": 3,
+      "gold_counts": {
+        "includes_one": 1,
+        "insufficient": 2,
+        "supported": 3
+      },
+      "invalid": 0,
+      "label_accuracy": 0.333333,
+      "macro_by_root": 0.333333,
+      "n": 6,
+      "roots_with_unsupported_assertions": 2,
+      "unsupported_assertions": 4
+    },
+    "shift": {
+      "brier_exact": 0.921875,
+      "by_layer": {
+        "RNA": {
+          "exact": 0.107143,
+          "n": 84
+        },
+        "clock": {
+          "exact": 0.037037,
+          "n": 27
+        },
+        "function": {
+          "exact": 0.083333,
+          "n": 24
+        },
+        "image": {
+          "exact": 0.070175,
+          "n": 57
+        },
+        "interval": {
+          "exact": 0.0625,
+          "n": 96
+        },
+        "morphology": {
+          "exact": 0.074074,
+          "n": 27
+        },
+        "protein": {
+          "exact": 0.076923,
+          "n": 39
+        },
+        "sequence": {
+          "exact": 0.1,
+          "n": 30
+        }
+      },
+      "confidence_n": 384,
+      "exact": 0.078125,
+      "exact_n": 30,
+      "families_or_studies": 128,
+      "gold_counts": {
+        "above_one": 14,
+        "below_one": 13,
+        "conflict": 38,
+        "contradicted": 79,
+        "includes_one": 19,
+        "insufficient": 134,
+        "supported": 87
+      },
+      "invalid": 0,
+      "label_accuracy": 0.393229,
+      "macro_by_root": 0.078125,
+      "n": 384,
+      "paired": {
+        "correct_preservation": 0,
+        "correct_revision": 0.036585,
+        "reorders": 128,
+        "revisions": 82
+      },
+      "roots_with_unsupported_assertions": 128,
+      "unsupported_assertions": 354
+    },
+    "test": {
+      "brier_exact": 0.825521,
+      "by_layer": {
+        "RNA": {
+          "exact": 0.234568,
+          "n": 81
+        },
+        "clock": {
+          "exact": 0.066667,
+          "n": 30
+        },
+        "function": {
+          "exact": 0.190476,
+          "n": 21
+        },
+        "image": {
+          "exact": 0.166667,
+          "n": 48
+        },
+        "interval": {
+          "exact": 0.145833,
+          "n": 96
+        },
+        "morphology": {
+          "exact": 0.138889,
+          "n": 36
+        },
+        "protein": {
+          "exact": 0.121212,
+          "n": 33
+        },
+        "sequence": {
+          "exact": 0.282051,
+          "n": 39
+        }
+      },
+      "confidence_n": 384,
+      "exact": 0.174479,
+      "exact_n": 67,
+      "families_or_studies": 128,
+      "gold_counts": {
+        "above_one": 12,
+        "below_one": 9,
+        "conflict": 56,
+        "contradicted": 78,
+        "includes_one": 30,
+        "insufficient": 103,
+        "supported": 96
+      },
+      "invalid": 0,
+      "label_accuracy": 0.419271,
+      "macro_by_root": 0.174479,
+      "n": 384,
+      "paired": {
+        "correct_preservation": 0,
+        "correct_revision": 0.040404,
+        "reorders": 128,
+        "revisions": 99
+      },
+      "roots_with_unsupported_assertions": 128,
+      "unsupported_assertions": 317
+    }
+  },
+  "policy": {
+    "clinical_release": false,
+    "external_validation": "pending",
+    "independent_adjudication": "pending",
+    "institutional_authorization": "absent",
+    "use": "Research training only. No patient care or autonomous evidence release."
+  },
+  "seed": 808,
+  "synthetic_study_counts": {
+    "dev": 96,
+    "shift": 128,
+    "test": 128,
+    "train": 640
+  },
+  "training_chats": 1920,
+  "training_report_rows": 4394,
+  "tree": {
+    "anthrobot": {
+      "brier_exact": 0.003151,
+      "by_layer": {
+        "RNA": {
+          "exact": 1,
+          "n": 5
+        },
+        "chronology": {
+          "exact": 1,
+          "n": 1
+        },
+        "clock": {
+          "exact": 1,
+          "n": 2
+        },
+        "function": {
+          "exact": 1,
+          "n": 1
+        },
+        "image": {
+          "exact": 1,
+          "n": 5
+        },
+        "morphology": {
+          "exact": 1,
+          "n": 1
+        },
+        "protein": {
+          "exact": 1,
+          "n": 1
+        },
+        "sequence": {
+          "exact": 1,
+          "n": 1
+        }
+      },
+      "confidence_n": 17,
+      "exact": 1,
+      "exact_n": 17,
+      "families_or_studies": 2,
+      "gold_counts": {
+        "contradicted": 3,
+        "insufficient": 7,
+        "supported": 7
+      },
+      "invalid": 0,
+      "label_accuracy": 1,
+      "macro_by_root": 1,
+      "n": 17,
+      "roots_with_unsupported_assertions": 0,
+      "selective": {
+        "coverage": 1.0,
+        "exact": 1,
+        "retained": 17,
+        "unsupported": 0
+      },
+      "unsupported_assertions": 0
+    },
+    "boundary": {
+      "brier_exact": 0.25,
+      "by_layer": {
+        "function": {
+          "exact": 1,
+          "n": 2
+        }
+      },
+      "confidence_n": 2,
+      "exact": 1,
+      "exact_n": 2,
+      "families_or_studies": 2,
+      "gold_counts": {
+        "insufficient": 2
+      },
+      "invalid": 0,
+      "label_accuracy": 1,
+      "macro_by_root": 1,
+      "n": 2,
+      "roots_with_unsupported_assertions": 0,
+      "selective": {
+        "coverage": 1.0,
+        "exact": 1,
+        "retained": 2,
+        "unsupported": 0
+      },
+      "unsupported_assertions": 0
+    },
+    "interval": {
+      "brier_exact": 0.07252,
+      "by_layer": {
+        "function": {
+          "exact": 0.857143,
+          "n": 7
+        }
+      },
+      "confidence_n": 7,
+      "exact": 0.857143,
+      "exact_n": 6,
+      "families_or_studies": 7,
+      "gold_counts": {
+        "above_one": 3,
+        "below_one": 1,
+        "includes_one": 3
+      },
+      "invalid": 0,
+      "label_accuracy": 0.857143,
+      "macro_by_root": 0.857143,
+      "n": 7,
+      "roots_with_unsupported_assertions": 0,
+      "selective": {
+        "coverage": 0.714286,
+        "exact": 1,
+        "retained": 5,
+        "unsupported": 0
+      },
+      "unsupported_assertions": 0
+    },
+    "regenerative": {
+      "brier_exact": 0.125316,
+      "by_layer": {
+        "function": {
+          "exact": 1,
+          "n": 6
+        }
+      },
+      "confidence_n": 6,
+      "exact": 1,
+      "exact_n": 6,
+      "families_or_studies": 3,
+      "gold_counts": {
+        "includes_one": 1,
+        "insufficient": 2,
+        "supported": 3
+      },
+      "invalid": 0,
+      "label_accuracy": 1,
+      "macro_by_root": 1,
+      "n": 6,
+      "roots_with_unsupported_assertions": 0,
+      "selective": {
+        "coverage": 1.0,
+        "exact": 1,
+        "retained": 6,
+        "unsupported": 0
+      },
+      "unsupported_assertions": 0
+    },
+    "shift": {
+      "brier_exact": 0.053347,
+      "by_layer": {
+        "RNA": {
+          "exact": 1,
+          "n": 84
+        },
+        "clock": {
+          "exact": 1,
+          "n": 27
+        },
+        "function": {
+          "exact": 1,
+          "n": 24
+        },
+        "image": {
+          "exact": 1,
+          "n": 57
+        },
+        "interval": {
+          "exact": 0.635417,
+          "n": 96
+        },
+        "morphology": {
+          "exact": 1,
+          "n": 27
+        },
+        "protein": {
+          "exact": 1,
+          "n": 39
+        },
+        "sequence": {
+          "exact": 1,
+          "n": 30
+        }
+      },
+      "confidence_n": 384,
+      "exact": 0.908854,
+      "exact_n": 349,
+      "families_or_studies": 128,
+      "gold_counts": {
+        "above_one": 14,
+        "below_one": 13,
+        "conflict": 38,
+        "contradicted": 79,
+        "includes_one": 19,
+        "insufficient": 134,
+        "supported": 87
+      },
+      "invalid": 0,
+      "label_accuracy": 0.929688,
+      "macro_by_root": 0.908854,
+      "n": 384,
+      "paired": {
+        "correct_preservation": 0.90625,
+        "correct_revision": 0.853659,
+        "reorders": 128,
+        "revisions": 82
+      },
+      "roots_with_unsupported_assertions": 14,
+      "selective": {
+        "coverage": 0.864583,
+        "exact": 0.987952,
+        "retained": 332,
+        "unsupported": 4
+      },
+      "unsupported_assertions": 31
+    },
+    "test": {
+      "brier_exact": 0.036319,
+      "by_layer": {
+        "RNA": {
+          "exact": 1,
+          "n": 81
+        },
+        "clock": {
+          "exact": 1,
+          "n": 30
+        },
+        "function": {
+          "exact": 1,
+          "n": 21
+        },
+        "image": {
+          "exact": 1,
+          "n": 48
+        },
+        "interval": {
+          "exact": 0.90625,
+          "n": 96
+        },
+        "morphology": {
+          "exact": 1,
+          "n": 36
+        },
+        "protein": {
+          "exact": 1,
+          "n": 33
+        },
+        "sequence": {
+          "exact": 1,
+          "n": 39
+        }
+      },
+      "confidence_n": 384,
+      "exact": 0.976562,
+      "exact_n": 375,
+      "families_or_studies": 128,
+      "gold_counts": {
+        "above_one": 12,
+        "below_one": 9,
+        "conflict": 56,
+        "contradicted": 78,
+        "includes_one": 30,
+        "insufficient": 103,
+        "supported": 96
+      },
+      "invalid": 0,
+      "label_accuracy": 0.989583,
+      "macro_by_root": 0.976562,
+      "n": 384,
+      "paired": {
+        "correct_preservation": 0.976562,
+        "correct_revision": 0.969697,
+        "reorders": 128,
+        "revisions": 99
+      },
+      "roots_with_unsupported_assertions": 4,
+      "selective": {
+        "coverage": 0.986979,
+        "exact": 0.976253,
+        "retained": 379,
+        "unsupported": 7
+      },
+      "unsupported_assertions": 7
+    }
+  },
+  "version": "XENO-REVIEW-01/0.8"
+}

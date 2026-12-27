@@ -1,0 +1,32 @@
+{
+  "inputs": {
+    "omics/manifest.json": "79706dffdee7778c5f3f5b540c3f9b8bbfd1170efa8b0201a47ed662b415d415",
+    "omics/sources.py": "1c63c925f5c3ef4b6e884879b021b23f93f8adf079eff954bdd6d2b0445370cd",
+    "repair/observations.json": "7a029756d08111e4facdd35b13420986b77d5b487c0f022f91d0deedc61deb5f",
+    "review/__init__.py": "8eb7fe2e330201af68bfb6a0542077b55dfa7d6def053714dcca9e8ba3bc18a7",
+    "review/__main__.py": "4bea7fb2a7187c87c87549acf462f47711b307a7eb2d47b1036886e27a62eeaf",
+    "review/arena.py": "4cb2fa1f158d5d913700ed103cf81ee4e9bd513ad440207d000b226d586801af",
+    "review/harness.py": "5ff5e88028615a0e8aa48a6d7c6b120a3fb0465e4e9b4b1a8fbb63b09346bb63",
+    "review/metrics.py": "4124e8935e45c60fc71b638bbae351e4416a4bfca65fc7c2f1092ac9aa587f0a",
+    "review/model.py": "ff99b02198ca1d2051766b627705601f536d20b840b52f30903c265f2b7d1017",
+    "review/published.py": "6175c7cd7b2a500989794ae989c593eb1880eba76f7396cc47befb8ea1cf423e",
+    "review/reader.html": "435ce389a9db47c7158ba855bbbc2d63671fdc0150063066402d4dd606829d28",
+    "review/regenerative.json": "d841c9f5d20456fb826edeffdb363b517fee252bd8afcb1ca8e4dc2270dfa7a8",
+    "review/sources.json": "09fc8989d8613cd6732f031d1153269adca714ac831664bb053d5824eba2dc05",
+    "runner.py": "ab7cd31d32ed68d961b41219b4bd6537286c6a890d1742f09f6ecc5b099f2e1e"
+  },
+  "outputs": {
+    "blind/requests.jsonl": "40f3116d87642b824927bc99fe8a5681923041daf2738c437b782673cf89c108",
+    "development/messages.jsonl": "ca320d9ed44140cc44c0993f37215f4a4d512802db10aad0c2966104539d04cf",
+    "private/key.jsonl": "e424eb53b307fa489d66c84a85fb4c3e882b940a627e441f02585b170ef5858c",
+    "reference/model.json": "ce283c177bf155263b0c889b55442f8e738a303049a568dc3fbf9f3bbc0eec1d",
+    "reference/replies.jsonl": "750b40b78387197ebd3820e67d5ae8006f7075704594d09ae878a2c54643aa29",
+    "report.json": "83d66f69de37e7133cc33e82579fae2d66fd60f8e969da27df12c5992f7b4bc8",
+    "review/cards.jsonl": "a013164bb55229dfee7e777c6870c090161fe278464f9827fac7040027eac6bd",
+    "review/form.json": "7b476d5689741eb409ad102a9cd2d5d4daaede2a4289b67ae36b5a558a427957",
+    "review/reader.html": "214953cbaeec5992ef5645775e032253f9d72f2a88d3081ac8b313f0d28e8735",
+    "training/messages.jsonl": "eb36c69e109c4c4057209ea14898e6cc65e0a51880939ae34ef3a933f154335c"
+  },
+  "seed": 808,
+  "version": "XENO-REVIEW-01/0.8"
+}

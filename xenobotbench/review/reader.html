@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Evidence review · XenobotBench</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f2;color:#192f36;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:24px}
+h1,h2,p{margin:0 0 .6rem}
+h1{font:2rem Georgia,serif}h2{font-size:1rem}
+small,summary{color:#435c62}summary{cursor:pointer}
+#task{margin:18px 0;padding:22px;background:#153f46;color:#fff;border-radius:10px}
+#task p{font:1.5rem/1.3 Georgia,serif}#task small{color:#c9eae1}
+nav,footer,.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+nav{justify-content:space-between;margin-top:22px}
+#grid{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;margin-top:12px}
+#grid button{padding:5px;border-radius:5px}
+button,select{background:white;color:inherit;font:inherit;padding:9px 14px;border:1px solid #b5c7c5;border-radius:6px;cursor:pointer}
+button.active{outline:2px solid #044e52;outline-offset:1px}
+button.done{background:#cae6d8;border-color:#7fa992}
+button:disabled{opacity:.45;cursor:default}
+#save{background:#006151;border-color:#006151;color:white}
+#cards{display:grid;gap:8px}
+article{padding:12px;background:#fff;border:1px solid #d8e2de;border-radius:8px;overflow-wrap:anywhere}
+label{cursor:pointer;display:flex;gap:10px;align-items:center}
+input{width:18px;height:18px;flex-shrink:0;accent-color:#006151}
+a{color:#006151;text-underline-offset:3px}
+footer{margin:18px 0}#status{margin-left:auto;font-variant-numeric:tabular-nums}
+#rule{white-space:pre-line;margin:.7rem auto}
+@media(max-width:710px){main{padding:14px}#grid{grid-template-columns:repeat(8,1fr)}#status{margin-left:0}}
+</style>
+<main>
+<h1>Literature review</h1>
+<p>Anthrobots &amp; regenerative medicine · XenobotBench 0.8</p>
+<small>Research exercise only. No patient care. Review the supplied study summaries independently.
+Source links open the public records. Your selections stay in this tab until you download them or close it.</small>
+<details><summary>Read the decision rules</summary><div id="rule"></div></details>
+<div id="grid" aria-label="Questions"></div>
+<nav><button id="prev">← Previous</button><b id="where"></b><button id="next">Next →</button></nav>
+<div id="task" aria-live="polite"></div>
+<h2>Which reports qualify?</h2>
+<p>Check every eligible report. Leave all unchecked for insufficient evidence.</p>
+<div id="cards"></div>
+<footer>
+<label>Finding <select id="finding"><option value="">Choose a finding</option></select></label>
+<span id="status" aria-live="polite"></span>
+<button id="save" disabled>Download judgments</button>
+</footer>
+<small id="hint">All questions require a finding. Check your citations before exporting. This tool does not adjudicate answers.</small>
+</main>
+<script id="data" type="application/json">__REVIEW_DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const {cards,instructions,labels}=JSON.parse($("data").textContent);
+const form=Object.fromEntries(cards.map(c=>[c.id,{finding:"",cite:[]}]));
+let index=0;
+function make(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
+function clean(x){return String(x).replaceAll("_"," ")}
+function info(q){return [q.cohort,q.scope,q.layer,q.time,q.lineage].map(clean).join(" · ")}
+function link(r){
+  const el=make("a",r.source.startsWith("https:")?r.id:r.source);
+  if(r.cohort==="GSE281379") el.href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281379";
+  else {
+    const pmid=[r.cohort,r.id].find(x=>/^PMID[0-9]+$/.test(x));
+    el.href="https://pubmed.ncbi.nlm.nih.gov/"+pmid.slice(4)+"/";
+  }
+  el.rel="noreferrer noopener";el.target="_blank";return el
+}
+function complete(a){return a.finding!=="" && (a.finding==="insufficient" ? !a.cite.length : a.cite.length>0)}
+function progress(){
+  let n=0;
+  cards.forEach((c,i)=>{
+    const done=complete(form[c.id]);n+=Number(done);
+    const btn=$("grid").children[i];btn.classList.toggle("done",done);btn.classList.toggle("active",index===i);
+    btn.setAttribute("aria-label","Question "+(i+1)+(done?", answered":", open"));
+    btn.setAttribute("aria-current",index===i?"step":"false")
+  });
+  $("status").textContent=n+" of "+cards.length+" complete";
+  $("save").disabled=n!==cards.length;
+}
+function show(i){
+  index=i;
+  const c=cards[i], q=c.question, answer=form[c.id];
+  $("where").textContent="Question "+(i+1)+" of "+cards.length;
+  $("prev").disabled=!i;$("next").disabled=i===cards.length-1;
+  const prompt=q.task==="exact"?"Does the study report "+clean(q.metric)+" = "+clean(q.claimed)+" ("+clean(q.unit)+")?":
+    "Where does the primary 95% odds ratio interval for "+clean(q.metric)+" fall relative to one?";
+  $("task").replaceChildren(make("p",prompt),make("small",info(q)+" · "+c.id));
+  $("cards").replaceChildren();
+  for(const r of c.reports){
+    const box=make("article",""), line=make("label",""), toggle=document.createElement("input");
+    toggle.type="checkbox";toggle.checked=answer.cite.includes(r.id);
+    toggle.onchange=()=>{answer.cite=toggle.checked?[...answer.cite,r.id].sort():answer.cite.filter(k=>k!==r.id);progress()};
+    const ci=r.level?" · "+r.level+"% CI ["+r.low+", "+r.high+"]":"";
+    line.append(toggle,make("strong",r.id+" · "+clean(r.metric)+" = "+clean(r.value)+" ("+clean(r.unit)+")"+ci));
+    const extra=r.design?" · "+clean(r.design)+" · "+r.role:"";
+    const details=info(r)+extra+" · "+r.status+" v"+r.revision+" · "+(r.direct?"direct":"indirect");
+    box.append(line,make("small",details),make("br",""),link(r));$("cards").append(box)
+  }
+  $("finding").value=answer.finding;progress()
+}
+$("rule").textContent=instructions;
+cards.forEach((_,i)=>{const b=make("button",String(i+1));b.onclick=()=>show(i);$("grid").append(b)});
+for(const name of labels){$("finding").add(new Option(clean(name),name))}
+$("finding").onchange=()=>{form[cards[index].id].finding=$("finding").value;progress()};
+$("next").onclick=()=>show(index+1);$("prev").onclick=()=>show(index-1);
+$("save").onclick=()=>{
+  if(!Object.values(form).every(complete))return;
+  const url=URL.createObjectURL(new Blob([JSON.stringify(form,null,2)],{type:"application/json"}));
+  const a=make("a","");a.href=url;a.download="judgments.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+};
+show(0)
+</script>
+</html>
