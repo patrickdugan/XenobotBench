@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/advs.202303575",
+  "study": "Gumuskaya et al. (2024), Advanced Science, Figure 6",
+  "repository": "https://github.com/pranjal-srivas/Anthrobots",
+  "revision": "e5ad2f45aa2d910737806173d43be008a714df8b",
+  "directory": "Fig6",
+  "files": {
+    "ScarRaw.csv": "98a54733a871bb51adf99e3fce5ca9341a2a69484f5cf61f34f940d92a37f3e7",
+    "Fig6_ScarRaw.xlsx": "55a1e39fd7b00c01d391c7771d9e6545574ee875ed1b598a43f5e26887378170",
+    "Fig6.Rmd": "da1561b01562f6c0f1e8bad5ad1bea76f221fc18e1cd851a96491fd28a250a0a"
+  },
+  "modality": "In vitro image, neuron pixel density on [0,1]. Columns BridgeProp, Neuron, Adj, Far are regional measurements.",
+  "lineage": "ScarRaw.csv data rows 1...9 align to workbook ScarRaw!A2:D10 and ScarNeuron!K16:N24. Plate and record names are ScarNeuron!A2:A10. Agreement checked to 1e-8. Plate IDs do not identify donors.",
+  "missingness": "Four all-NA rows, source codes from ScarNeuron!R2:R10. Preserve nulls. Only complete observations enter numerical scores.",
+  "uncertainty": "Five eligible rows across three plates. Selection and shared-plate effects unknown. No linked omics, function, patient outcome or adverse-event fields. No treatment-effect estimand.",
+  "derived_sha256": "7a029756d08111e4facdd35b13420986b77d5b487c0f022f91d0deedc61deb5f"
+}

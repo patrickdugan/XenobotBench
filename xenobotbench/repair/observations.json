@@ -1,0 +1,83 @@
+[
+  {
+    "id": "Plate1Bot1",
+    "plate": "Plate1",
+    "reason": null,
+    "BridgeProp": 0.638128655,
+    "Neuron": 0.625994152,
+    "Adj": 0.056461988,
+    "Far": 0.023654971
+  },
+  {
+    "id": "Plate1Bot2",
+    "plate": "Plate1",
+    "reason": null,
+    "BridgeProp": 0.592214257,
+    "Neuron": 0.545091597,
+    "Adj": 0.040939865,
+    "Far": 0.017283951
+  },
+  {
+    "id": "Plate1Bot3",
+    "plate": "Plate1",
+    "reason": null,
+    "BridgeProp": 0.373214286,
+    "Neuron": 0.462127976,
+    "Adj": 0.038715278,
+    "Far": 0.03812004
+  },
+  {
+    "id": "Plate2Bot1",
+    "plate": "Plate2",
+    "reason": "NOBRIDGE_SHADOW",
+    "BridgeProp": null,
+    "Neuron": null,
+    "Adj": null,
+    "Far": null
+  },
+  {
+    "id": "Plate2Bot2",
+    "plate": "Plate2",
+    "reason": null,
+    "BridgeProp": 0.44314631,
+    "Neuron": 0.537352955,
+    "Adj": 0.1201521,
+    "Far": 0.032361456
+  },
+  {
+    "id": "Plate2Bot3",
+    "plate": "Plate2",
+    "reason": "NOBRIDGE_SHADOW",
+    "BridgeProp": null,
+    "Neuron": null,
+    "Adj": null,
+    "Far": null
+  },
+  {
+    "id": "Plate4Bot1",
+    "plate": "Plate4",
+    "reason": "NOBRIDGE",
+    "BridgeProp": null,
+    "Neuron": null,
+    "Adj": null,
+    "Far": null
+  },
+  {
+    "id": "Plate4Bot2",
+    "plate": "Plate4",
+    "reason": "TOOLARGE",
+    "BridgeProp": null,
+    "Neuron": null,
+    "Adj": null,
+    "Far": null
+  },
+  {
+    "id": "Plate4Bot3",
+    "plate": "Plate4",
+    "reason": null,
+    "BridgeProp": 0.209664876,
+    "Neuron": 0.483750471,
+    "Adj": 0.065822964,
+    "Far": 0.080752734
+  }
+]
