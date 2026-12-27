@@ -1,0 +1,1332 @@
+{
+  "retrieved_utc": "2026-12-27",
+  "via": "Sider Scholar",
+  "scope": "Returned publication metadata only. Results may overlap and are not new samples. The catalog maps source IDs to titles and, where returned by NCBI, DOI.",
+  "queries": [
+    {
+      "index": "PubMed",
+      "query": "anthrobot[Title/Abstract] OR anthrobots[Title/Abstract]",
+      "limit": 100,
+      "ids": [
+        "PMID18255842",
+        "PMID38032125",
+        "PMID39686787",
+        "PMID40479594"
+      ]
+    },
+    {
+      "index": "PMC",
+      "query": "\"anthrobots\"[All Fields] AND (repair[All Fields] OR scratch[All Fields] OR bridge[All Fields])",
+      "limit": 50,
+      "ids": [
+        "PMC10811512",
+        "PMC11203334",
+        "PMC11460531",
+        "PMC11688451",
+        "PMC11848127",
+        "PMC12021827",
+        "PMC12178723",
+        "PMC12265712",
+        "PMC12376695",
+        "PMC13196611",
+        "PMC13197194",
+        "PMC13271134",
+        "PMC13885355"
+      ]
+    },
+    {
+      "index": "PubMed",
+      "query": "(\"human biobots\"[Title/Abstract] OR \"living biobots\"[Title/Abstract] OR \"biological robots\"[Title/Abstract] OR \"motile organoids\"[Title/Abstract]) AND (neur*[Title/Abstract] OR repair[Title/Abstract] OR regrowth[Title/Abstract])",
+      "limit": 40,
+      "ids": [
+        "PMID30303994"
+      ]
+    },
+    {
+      "index": "PMC",
+      "query": "(\"anthrobots\"[All Fields] OR \"human biobots\"[All Fields]) AND (\"pixel density\"[All Fields] OR \"neuronal regrowth\"[All Fields])",
+      "limit": 20,
+      "ids": [
+        "PMC10811512"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "",
+      "filters": {
+        "cites": "W4389178904"
+      },
+      "limit": 200,
+      "ids": [
+        "W4409624349",
+        "W4375858910",
+        "W7196949965",
+        "W4416445935",
+        "W4406363771",
+        "W7166825539",
+        "W4384938107",
+        "W4399223951",
+        "W4404978008",
+        "W4367048486",
+        "W4399854895",
+        "W4416818787",
+        "W4407945217",
+        "W4411182530",
+        "W7225449855",
+        "W7128492374",
+        "W7131363572",
+        "W7130342173",
+        "W7138435107",
+        "W7147650137",
+        "W7225644534",
+        "W4401974651",
+        "W4409665494",
+        "W4411085222",
+        "W4405921842",
+        "W4407665671",
+        "W4414724011",
+        "W7155050098",
+        "W7171354629",
+        "W4399861225",
+        "W7236628923",
+        "W7239467164",
+        "W4406470804",
+        "W4417177129",
+        "W4390656861",
+        "W4401965327",
+        "W4408013158",
+        "W4403010490",
+        "W4414537933",
+        "W4410323175",
+        "W4415087279",
+        "W4404704397",
+        "W4414448682",
+        "W4410436463",
+        "W4412138375",
+        "W4402157856",
+        "W7214508547",
+        "W4392637876",
+        "W4396525992",
+        "W4412068748",
+        "W4414723950",
+        "W4415589564",
+        "W7131867283",
+        "W7160757881",
+        "W7163709063",
+        "W7165654082",
+        "W7167365577",
+        "W7169484451",
+        "W7169780255",
+        "W7171661836",
+        "W7203713078",
+        "W7213235974",
+        "W7213304080",
+        "W7213370095",
+        "W7215739271",
+        "W7217039896",
+        "W7220854017",
+        "W7225409354",
+        "W7225462330",
+        "W7225867148",
+        "W7225911759",
+        "W7241599120",
+        "W7242039214",
+        "W7242572811",
+        "W7252547463",
+        "W7254757544"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "anthrobots",
+      "filters": {
+        "cites": "W4389178904"
+      },
+      "limit": 100,
+      "ids": [
+        "W7169484451",
+        "W4411085222",
+        "W7236628923",
+        "W7214508547",
+        "W7242572811",
+        "W7217039896",
+        "W7239467164",
+        "W7252547463",
+        "W7155050098",
+        "W7160757881",
+        "W4396525992",
+        "W4402157856",
+        "W4405921842",
+        "W7171354629",
+        "W4399861225",
+        "W7242039214",
+        "W4416818787",
+        "W7171661836",
+        "W7169780255",
+        "W4409624349",
+        "W7213370095",
+        "W7203713078",
+        "W4399223951",
+        "W7213235974",
+        "W7220854017",
+        "W4392637876",
+        "W7215739271",
+        "W7213304080",
+        "W7131867283",
+        "W7225409354",
+        "W4416445935",
+        "W4411182530",
+        "W7128492374",
+        "W4403010490",
+        "W4412138375",
+        "W7138435107",
+        "W4412068748",
+        "W7254757544",
+        "W7241599120",
+        "W7225867148",
+        "W7165654082",
+        "W4415087279",
+        "W4417177129",
+        "W4404978008",
+        "W4408013158",
+        "W7166825539",
+        "W7225449855"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "anthrobots",
+      "filters": {
+        "title_and_abstract.search": "anthrobots"
+      },
+      "limit": 100,
+      "ids": [
+        "W7169484451",
+        "W4411085222",
+        "W781278637",
+        "W7116926233",
+        "W4413449018",
+        "W2521086218",
+        "W4402153471",
+        "W7236628923",
+        "W4389178904",
+        "W7214508547",
+        "W7242572811",
+        "W4391264193",
+        "W7246971043",
+        "W7217039896",
+        "W7239467164",
+        "W7252547463",
+        "W7160656406",
+        "W7155050098",
+        "W7160757881"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "anthrobots",
+      "filters": {
+        "locations.source.id": "S4306402567"
+      },
+      "limit": 50,
+      "ids": [
+        "W4389178904",
+        "W4412138375",
+        "W7138435107",
+        "W7225867148"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "anthrobots neural repair",
+      "filters": {},
+      "limit": 100,
+      "ids": [
+        "W4411085222",
+        "W7116926233",
+        "W4389178904",
+        "W4416818787",
+        "W7221638140",
+        "W7214508547",
+        "W7242572811",
+        "W7252547463",
+        "W7246971043",
+        "W7239467164",
+        "W7223832560",
+        "W7155050098",
+        "W7164353859",
+        "W7160757881",
+        "W7242039214",
+        "W7165448166",
+        "W7163652944",
+        "W4405921842",
+        "W7163923177",
+        "W7215739271",
+        "W7160656406",
+        "W7213370095",
+        "W7168590690",
+        "W7171354629",
+        "W4399223951",
+        "W7138028527",
+        "W4404978008",
+        "W7224036553",
+        "W7128492374",
+        "W7131867283",
+        "W7213304080",
+        "W7220854017",
+        "W4396774952",
+        "W7131377826",
+        "W7221157398",
+        "W4409376933",
+        "W7225409354",
+        "W4411182530",
+        "W2164246713",
+        "W7165632939",
+        "W7166825539",
+        "W4386814558",
+        "W7131367056",
+        "W4414900819",
+        "W4412068748",
+        "W7254757544",
+        "W4413080894",
+        "W7223202938",
+        "W7165654082",
+        "W7225449855",
+        "W3210838618",
+        "W4408013158",
+        "W4415087279",
+        "W7225336848"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "\"neural scratch\" \"anthrobots\"",
+      "filters": {},
+      "limit": 100,
+      "ids": [
+        "W4389178904"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "\"anthrobot\" OR \"anthrobots\" OR \"human biobots\"",
+      "filters": {},
+      "limit": 100,
+      "ids": [
+        "W7169484451",
+        "W4411085222",
+        "W781278637",
+        "W7116926233",
+        "W4389178904",
+        "W4413449018",
+        "W4402153471",
+        "W2521086218",
+        "W7236628923",
+        "W4391264193",
+        "W7242572811",
+        "W7214508547",
+        "W7246971043",
+        "W7217039896",
+        "W7252547463",
+        "W7239467164",
+        "W7160656406",
+        "W7160757881",
+        "W7155050098",
+        "W4396525992",
+        "W2315064209",
+        "W3166944604",
+        "W4402157856",
+        "W1981177669",
+        "W7164353859",
+        "W2769147444",
+        "W7139992120",
+        "W7163652944",
+        "W4405921842",
+        "W4402801634",
+        "W7165448166",
+        "W1623281952",
+        "W2194516849",
+        "W4415913229",
+        "W7171354629",
+        "W4412400982",
+        "W4399861225",
+        "W2948600293",
+        "W7172435821",
+        "W7117256296",
+        "W2078424626",
+        "W7226038288",
+        "W7223832560",
+        "W7118089677",
+        "W7242039214",
+        "W7164006314",
+        "W7237663658",
+        "W3088504049",
+        "W7163923177",
+        "W2019845542",
+        "W4286859359",
+        "W1556705430",
+        "W1580603562",
+        "W7168590690",
+        "W4411855457",
+        "W4416818787",
+        "W7171661836",
+        "W7169780255",
+        "W4244976239",
+        "W7225453629",
+        "W3007950579",
+        "W2552445080",
+        "W4409624349",
+        "W2980480003",
+        "W4200347943",
+        "W7213370095",
+        "W2603497733",
+        "W7221638140",
+        "W181719002",
+        "W7203713078",
+        "W3111229909"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "anthrobots",
+      "filters": {
+        "type": "dataset"
+      },
+      "limit": 100,
+      "ids": [
+        "W7139992120"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "anthrobot",
+      "filters": {
+        "type": "dataset"
+      },
+      "limit": 100,
+      "ids": [
+        "W7139992120"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "living biobots neuronal repair",
+      "filters": {},
+      "limit": 100,
+      "ids": [
+        "W4389178904",
+        "W3158100546",
+        "W2800502884",
+        "W4214866660",
+        "W4409908994",
+        "W2136602896",
+        "W2965089537",
+        "W4388673744",
+        "W4411182530",
+        "W4298087913",
+        "W4385781833",
+        "W7252547463",
+        "W4407598530",
+        "W7213370095",
+        "W4404978008",
+        "W4384938107",
+        "W2537617515",
+        "W3023550750",
+        "W4293102182",
+        "W4411085222",
+        "W7223832560",
+        "W4285388569",
+        "W4416818787",
+        "W4386478561",
+        "W2071392077",
+        "W3097920798",
+        "W3172539624",
+        "W4311833257",
+        "W4405921842",
+        "W3012433039",
+        "W2887219633",
+        "W4319439011",
+        "W4296879852",
+        "W2239230707",
+        "W3095096888",
+        "W4375858910",
+        "W4410323175",
+        "W7131867283",
+        "W7225449855",
+        "W4390154765",
+        "W4282568588",
+        "W2945990884",
+        "W7220795121",
+        "W7225409354",
+        "W4401162983",
+        "W4406070973",
+        "W4417021391",
+        "W7128492374",
+        "W2994819244",
+        "W2889931154",
+        "W4308490282",
+        "W7165632939",
+        "W4365515009",
+        "W2519525865",
+        "W3119945494",
+        "W7160757881",
+        "W4408435419",
+        "W4399223951",
+        "W4367048486",
+        "W7196949965",
+        "W4386055149",
+        "W4224097648",
+        "W4399854895",
+        "W3170922246",
+        "W4412068748",
+        "W4390828696",
+        "W4410373071",
+        "W7242050688",
+        "W7204930315",
+        "W4303045389",
+        "W4367322327",
+        "W4397030514",
+        "W3092296670",
+        "W4392748220",
+        "W7147650137",
+        "W4400346629",
+        "W2950418377",
+        "W4416357736",
+        "W4220997294",
+        "W7117612833",
+        "W7213149474",
+        "W2259649376",
+        "W103022698",
+        "W7148791079",
+        "W2992264497",
+        "W7164977142",
+        "W4297382669"
+      ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "\"neuron pixel density\" AND \"bridge\"",
+      "filters": {},
+      "limit": 100,
+      "ids": []
+    },
+    {
+      "index": "Google Scholar",
+      "query": "\"anthrobots\" \"neuron pixel density\"",
+      "filters": {},
+      "limit": 15,
+      "ids": []
+    },
+    {
+      "index": "Google Scholar",
+      "query": "\"anthrobots\" \"repair\" neurons",
+      "filters": {},
+      "limit": 35,
+      "ids": [
+        "2Z_53t_TKFUJ",
+        "AIt9_PJ6UlkJ",
+        "3K8UbNNueSAJ",
+        "2BGsgd5anRUJ",
+        "1r4VC3xRppIJ",
+        "RoS0JO1EuRgJ",
+        "goGB8fTf1LMJ",
+        "e8cmOTrhTBQJ",
+        "cjQAeyTQNBgJ",
+        "lx1oEehfiVEJ",
+        "XDq7Q7C83C0J",
+        "BdZQ_SvqGdQJ",
+        "Qs9L5dlF41kJ",
+        "iosuGtBgVvoJ",
+        "RAGGzbnCjKcJ",
+        "gShilSWXy5cJ",
+        "K1zaOOUdANAJ",
+        "F-79PMNATg8J",
+        "dt7-Q8bIfEsJ",
+        "q6Y6HHDx6agJ",
+        "SJX--TAOknsJ",
+        "INZin0F94MoJ",
+        "fUJ73BJEOJgJ",
+        "hBeVRbTD3OUJ",
+        "lubhpkGuxd8J",
+        "sRumgKIev7sJ",
+        "xdHdBWlBcWEJ",
+        "1k164bOKwooJ",
+        "5mF7_W6od1gJ",
+        "ZVXnCjy8GWYJ"
+      ]
+    }
+  ],
+  "catalog": {
+    "PMID18255842": [
+      "Kinematic analysis and position/force control of the Anthrobot dextrous hand.",
+      "10.1109/3477.552188"
+    ],
+    "PMID38032125": [
+      "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells.",
+      "10.1002/advs.202303575"
+    ],
+    "PMID39686787": [
+      "Perspective on Death: A Gateway to a New Biology.",
+      "10.1002/bies.202400158"
+    ],
+    "PMID40479594": [
+      "The Morphological, Behavioral, and Transcriptomic Life Cycle of Anthrobots.",
+      "10.1002/advs.202409330"
+    ],
+    "PMC10811512": [
+      "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells.",
+      "10.1002/advs.202303575"
+    ],
+    "PMC11203334": [
+      "Self-Improvising Memory: A Perspective on Memories as Agential, Dynamically Reinterpreting Cognitive Glue.",
+      "10.3390/e26060481"
+    ],
+    "PMC11460531": [
+      "Unraveling the Enigma of Organismal Death: Insights, Implications, and Unexplored Frontiers.",
+      "10.1152/physiol.00004.2024"
+    ],
+    "PMC11688451": [
+      "Open problems in synthetic multicellularity.",
+      "10.1038/s41540-024-00477-8"
+    ],
+    "PMC11848127": [
+      "The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next-Generation Biomedicine.",
+      "10.1002/bies.202400196"
+    ],
+    "PMC12021827": [
+      "Neuromorphic algorithms for brain implants: a review.",
+      "10.3389/fnins.2025.1570104"
+    ],
+    "PMC12178723": [
+      "An Extended Interview with the Editors of Bioelectricity Initiated by the French Science Magazine, Epsiloon.",
+      "10.1089/bioe.2025.0033"
+    ],
+    "PMC12265712": [
+      "Derivation of cardiomyocyte-propelled motile aggregates from stem cells.",
+      "10.1101/2025.07.09.663178"
+    ],
+    "PMC12376695": [
+      "The Morphological, Behavioral, and Transcriptomic Life Cycle of Anthrobots.",
+      "10.1002/advs.202409330"
+    ],
+    "PMC13196611": [
+      "Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains-Part Two.",
+      "10.1007/s13752-025-00524-5"
+    ],
+    "PMC13197194": [
+      "Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains-Part One.",
+      "10.1007/s13752-025-00523-6"
+    ],
+    "PMC13271134": [
+      "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems.",
+      "10.3389/fcogn.2025.1618381"
+    ],
+    "PMC13885355": [
+      "Behavioral, physiological, and transcriptional mechanisms of memory in a synthetic living construct.",
+      "10.1126/sciadv.aeh4397"
+    ],
+    "PMID30303994": [
+      "In vitro electrochemical assessment of electrodes for neurostimulation in roach biobots.",
+      "10.1371/journal.pone.0203880"
+    ],
+    "W4409624349": [
+      "Conscious artificial intelligence and biological naturalism"
+    ],
+    "W4375858910": [
+      "Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology"
+    ],
+    "W7196949965": [
+      "AI and Consciousness: A Skeptical Overview"
+    ],
+    "W4416445935": [
+      "What Lives? A Meta-Analysis of Diverse Opinions on the Definition of Life"
+    ],
+    "W4406363771": [
+      "Brains and where else? Mapping theories of consciousness to unconventional embodiments"
+    ],
+    "W7166825539": [
+      "Remapping and navigation of an embedding space via error minimization: A fundamental organizational principle of cognition in natural and artificial systems"
+    ],
+    "W4384938107": [
+      "Future medicine: from molecular pathways to the collective intelligence of the body"
+    ],
+    "W4399223951": [
+      "Self-Improvising Memory: A Perspective on Memories as Agential, Dynamically Reinterpreting Cognitive Glue"
+    ],
+    "W4404978008": [
+      "The Multiscale Wisdom of the Body: Collective Intelligence as a Tractable Interface for Next‐Generation Biomedicine"
+    ],
+    "W4367048486": [
+      "Cellular signaling pathways as plastic, proto-cognitive systems: Implications for biomedicine"
+    ],
+    "W4399854895": [
+      "Parsing patterns: Emerging roles of tissue self-organization in health and disease"
+    ],
+    "W4416818787": [
+      "Neural cellular automata: Applications to biology and beyond classical AI"
+    ],
+    "W4407945217": [
+      "4D Biofabrication of Magnetically Augmented Callus Assembloid Implants Enables Rapid Endochondral Ossification via Activation of Mechanosensitive Pathways"
+    ],
+    "W4411182530": [
+      "What does evolution make? Learning in living lineages and machines"
+    ],
+    "W7225449855": [
+      "The Cellular Origin of Consciousness"
+    ],
+    "W7128492374": [
+      "Bootstrapping life-inspired machine intelligence: the biological route from chemistry to cognition and creativity"
+    ],
+    "W7131363572": [
+      "Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains—Part One"
+    ],
+    "W7130342173": [
+      "Recapitulating apicobasal tissue polarity in extracellular matrix-incorporated airway organoids"
+    ],
+    "W7138435107": [
+      "Behavioral, physiological, and transcriptional mechanisms of memory in a synthetic living construct"
+    ],
+    "W7147650137": [
+      "Material‐Based Intelligence: Autonomous Adaptation and Embodied Computation in Physical Substrates"
+    ],
+    "W7225644534": [
+      "Bioelectricity: A Second Record in Voltage, Shared Through Gap Junctions and Read as Shape"
+    ],
+    "W4401974651": [
+      "Classical sorting algorithms as a model of morphogenesis: Self-sorting arrays reveal unexpected competencies in a minimal model of basal intelligence"
+    ],
+    "W4409665494": [
+      "Basal Xenobot transcriptomics reveals changes and novel control modality in cells freed from organismal influence"
+    ],
+    "W4411085222": [
+      "The Morphological, Behavioral, and Transcriptomic Life Cycle of Anthrobots"
+    ],
+    "W4405921842": [
+      "Open problems in synthetic multicellularity"
+    ],
+    "W4407665671": [
+      "Life, its origin, and its distribution: a perspective from the Conway-Kochen Theorem and the Free Energy Principle"
+    ],
+    "W4414724011": [
+      "An Evolutionary Story of Agency: How Life Evolved to Act on its Own"
+    ],
+    "W7155050098": [
+      "L2. Vijay's Law: Everything in the Universe Is Alive and Conscious: Life and Consciousness as Fundamental Properties of Matter"
+    ],
+    "W7171354629": [
+      "The Cell Does Not Belong to the Organism"
+    ],
+    "W4399861225": [
+      "Collaborative ethics: innovating collaboration between ethicists and life scientists"
+    ],
+    "W7236628923": [
+      "Anterior-Posterior Myelination Asynchrony: The Etiology of Aphantasia, SDAM, and Interventional Re-Binding via Dual-Site TMS and Anthrobots"
+    ],
+    "W7239467164": [
+      "The Agency Spectrum: A Multidimensional Framework for Goal-Directed Systems"
+    ],
+    "W4406470804": [
+      "Synthetic biology: supporting an anti-reductionist view of life"
+    ],
+    "W4417177129": [
+      "Structural electrobiology: architecture of the bioelectric code"
+    ],
+    "W4390656861": [
+      "Development of robust antiviral assays using relevant apical-out human airway organoids"
+    ],
+    "W4401965327": [
+      "A water strider-inspired intestinal stent actuator for controllable adhesion and unidirectional biofluid picking"
+    ],
+    "W4408013158": [
+      "Technological Approach to Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains"
+    ],
+    "W4403010490": [
+      "Autonomous material systems"
+    ],
+    "W4414537933": [
+      "AggreBots: Configuring CiliaBots through guided, modular tissue aggregation"
+    ],
+    "W4410323175": [
+      "The No Body Problem: Intelligence and Selfhood in Biological and Artificial Systems"
+    ],
+    "W4415087279": [
+      "Is the `Agent' Paradigm a Limiting Framework for Next-Generation Intelligent Systems?"
+    ],
+    "W4404704397": [
+      "Identification of Nicotinic Acetylcholine Receptor for N‐Acetylcysteine to Rescue Nicotine‐induced Injury Using Beating Cilia in Primary Tissue Derived Airway Organoids"
+    ],
+    "W4414448682": [
+      "On the possibility of deep alignment"
+    ],
+    "W4410436463": [
+      "BIOBOTS - THE FUTURE OF BIOMEDICAL ENGINEERING: A MINI REVIEW"
+    ],
+    "W4412138375": [
+      "Derivation of cardiomyocyte-propelled motile aggregates from stem cells"
+    ],
+    "W4402157856": [
+      "Best Practices for Differentiable Soft Robot Modeling and Optimization with the Material Point Method"
+    ],
+    "W7214508547": [
+      "New Bodies, Old Capacities: _Active Inheritance and the Deep Present in Synthetic Morphology_"
+    ],
+    "W4392637876": [
+      "Reprogramming Morphogenesis to Create Self-constructing Living Architectures by Design"
+    ],
+    "W4396525992": [
+      "Robots de células humanas que reparan tejidos"
+    ],
+    "W4412068748": [
+      "O szczurach i ludziach II. Wykorzystanie pragmatystycznego podejścia do Zasady Energii Swobodnej"
+    ],
+    "W4414723950": [
+      "Epilogue"
+    ],
+    "W4415589564": [
+      "Imagens de uma sociedade de tecnologia substituída"
+    ],
+    "W7131867283": [
+      "Multi-Scale Longevity: Defeating Aging from Cells to Embodied Human Minds, and the Future of the Species"
+    ],
+    "W7160757881": [
+      "L5: A Scientific-Spiritual Framework of the Human Being as a Cellular Civilization - Healing, Intuition, Soul, Death, Afterlife, and God"
+    ],
+    "W7163709063": [
+      "Emergent swimming strategies of a smart three-bead swimmer"
+    ],
+    "W7165654082": [
+      "Introduction: Toward Embodied Intelligence"
+    ],
+    "W7167365577": [
+      "The Agentic Cell: A Morphogenetic Blueprint for Self-Organizing Agent Ecosystems"
+    ],
+    "W7169484451": [
+      "Living robots: xenobots and anthrobots"
+    ],
+    "W7169780255": [
+      "Bioelectric: Syntax, Semantics, and the Inspection Spaces of Bioelectric Morphogenesis"
+    ],
+    "W7171661836": [
+      "Ingressing Minds and the Mormon Mechanics of Intelligence: A Reading of Michael Levin's Platonic Space"
+    ],
+    "W7203713078": [
+      "An Argument for the Holon"
+    ],
+    "W7213235974": [
+      "Discovering organoid motility variation directly from video"
+    ],
+    "W7213304080": [
+      "From a Culture of Control to a Culture of Being: Relationality as an Experimental Variable in Digital Minds Research"
+    ],
+    "W7213370095": [
+      "A Closed-Loop Living-Form Reprogramming Device Platform (ECBP): System Design, Evidence Stratification, and a Falsifiable Research Programme"
+    ],
+    "W7215739271": [
+      "Awareness Where Time Concentrates: Why a Present Can Belong to a System: Consequential History, Active Inheritance, and Recursive Continuity"
+    ],
+    "W7217039896": [
+      "Semiótica del híbrido"
+    ],
+    "W7220854017": [
+      "The Evolution of Mind: A Life-Centric Perspective"
+    ],
+    "W7225409354": [
+      "More Is Different, More Than Ever"
+    ],
+    "W7225462330": [
+      "The Organisation of Mind: A Theory of Experience, Cognition and Selfhood"
+    ],
+    "W7225867148": [
+      "Associative Learning and Memory Erasure in a Synthetic Multicellular System"
+    ],
+    "W7225911759": [
+      "The Biophysics of Developmental Bioelectricity: How Philosophical Ideas Can Most Effectively Interface with Empirical Work in Morphogenesis"
+    ],
+    "W7241599120": [
+      "Biological Relativity: Consequences for Evolutionary Biology"
+    ],
+    "W7242039214": [
+      "The Origin and Persistence of Anatomical Pattern"
+    ],
+    "W7242572811": [
+      "Death of Consciousness Does Not Mean Death of Cells: Cell Soul and Morphogenetic Engineering as a Biophysical Explanation of the Third State Between Life and Death"
+    ],
+    "W7252547463": [
+      "Whose Goal Is It? Profiling Agency in Natural, Artificial, and Engineered Living Systems"
+    ],
+    "W7254757544": [
+      "Robotic self-awareness in westworld: a transhumanist approach to \"the bicameral mind\" (s1e10)"
+    ],
+    "W781278637": [
+      "System description document for the Anthrobot-2: A dexterous robot hand"
+    ],
+    "W7116926233": [
+      "Anthrobots as Morphological Minds: Bioelectric Collectives and the Information-Geometric Substrate"
+    ],
+    "W4413449018": [
+      "The Morphological, Behavioral, and Transcriptomic Life Cycle of Anthrobots (Adv. Sci. 31/2025)"
+    ],
+    "W2521086218": [
+      "We, Anthrobot: Learning from Human Forms of Interaction and Esprit de Corps to Develop More Plural Social Robotics"
+    ],
+    "W4402153471": [
+      "Courts as Anthrobots: Learning from Human Forms of Interaction to Develop a Philosophically Healthy Model for Judicial Automation"
+    ],
+    "W4389178904": [
+      "Motile Living Biobots Self‐Construct from Adult Human Somatic Progenitor Seed Cells"
+    ],
+    "W4391264193": [
+      "Motile Living Biobots Self‐Construct from Adult Human Somatic Progenitor Seed Cells (Adv. Sci. 4/2024)"
+    ],
+    "W7246971043": [
+      "Engineered Realities and Causal-Loop Cosmology: Conscious Agency, Free Lunches, and Self-Consistent Spacetime"
+    ],
+    "W7160656406": [
+      "L3: Evolution Through Conscious Drive: How Random Mutations and Survival of the Fittest Fail the Test"
+    ],
+    "W7221638140": [
+      "Hall's Neural Imprint Syndrome (HNIS): A Synthesis of Emerging Evidence for Cellular and Bioelectrical Mechanisms"
+    ],
+    "W7223832560": [
+      "Biosemiotics at the Boundary of Life and Technology: A Pragmatist Reading of Xenobots"
+    ],
+    "W7164353859": [
+      "From Morphogenesis to Mind: Developmental Intelligence as Navigation on Information-Geometric Landscapes"
+    ],
+    "W7165448166": [
+      "The Geometry of Recovery: Accessibility Expansion, Insight, and Adaptive Change"
+    ],
+    "W7163652944": [
+      "Beyond Binary Consciousness: Organizational Continuity Between Life and Mind"
+    ],
+    "W7163923177": [
+      "The Geometry of Time: How Cognition Emerges from Persistence Across Temporal Scales"
+    ],
+    "W7168590690": [
+      "The Biospheric Stem Cell Model: A Counter-Abiogenesis Paradigm on the Origins of Life"
+    ],
+    "W7138028527": [
+      "Living Information Theory: A Compression-Persistence Framework for Structure, Cognition, and Adaptive Systems"
+    ],
+    "W7224036553": [
+      "Aleph Harmonic Qualia"
+    ],
+    "W4396774952": [
+      "Big Image Data 15Vs Model for Intelligent Data Ocean of Multimedia Things"
+    ],
+    "W7131377826": [
+      "Engineering With Agencies: Toward Principled Interface Design for Agential Materials"
+    ],
+    "W7221157398": [
+      "From living actuators to architected machines: Biomimetic 3D and 4D printing for biohybrid robots"
+    ],
+    "W4409376933": [
+      "Neuromorphic algorithms for brain implants: a review"
+    ],
+    "W2164246713": [
+      "Design and Control of an Anthropomorphic Robotic Finger with Multi-point Tactile Sensation"
+    ],
+    "W7165632939": [
+      "A Matter of Time: Towards a General Theory of Agency"
+    ],
+    "W4386814558": [
+      "Bioinspiration and Biomimetic Art in Robotic Grippers"
+    ],
+    "W7131367056": [
+      "Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains—Part Two"
+    ],
+    "W4414900819": [
+      "AI-driven control of bioelectric signalling for real-time topological reorganization of cells"
+    ],
+    "W4413080894": [
+      "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems"
+    ],
+    "W7223202938": [
+      "The Space Between: Why Intelligence in Composed Systems Lives in the Interstitials"
+    ],
+    "W3210838618": [
+      "SIENNA D4.1: State-of-the-art Review: Artificial Intelligence and robotics"
+    ],
+    "W7225336848": [
+      "Philosophical Health: A Practical Introduction."
+    ],
+    "W2315064209": [
+      "A Microcontroller Based Four Fingered Robotic Hand"
+    ],
+    "W3166944604": [
+      "Survey on Main Drive Methods Used in Humanoid Robotic Upper Limbs"
+    ],
+    "W1981177669": [
+      "Design and Analysis of Ball Screw-driven Robotic Gripper"
+    ],
+    "W2769147444": [
+      "A Variable Stiffness Soft Gripper Using Granular Jamming and Biologically Inspired Pneumatic Muscles"
+    ],
+    "W7139992120": [
+      "The use of Da Vinci’s Last Supper for Teaching Neoplatonic Biology"
+    ],
+    "W4402801634": [
+      "Robust Control of a Robotic Hand Using Computer Vision and Arduino: A Low-Cost Approach"
+    ],
+    "W1623281952": [
+      "Ground Robotic Hand Applications for the Space Program study (GRASP)"
+    ],
+    "W2194516849": [
+      "Mirror Neuronsand Human-robot Interaction in Assembly Cells"
+    ],
+    "W4415913229": [
+      "Conclusion: The Pluriverse of Compossible Worlds"
+    ],
+    "W4412400982": [
+      "Carphology"
+    ],
+    "W2948600293": [
+      "Anticipation in collaborative music performance using fuzzy systems: a case study"
+    ],
+    "W7172435821": [
+      "PAAMsea: Patterns over a sea - a layered mathematical core"
+    ],
+    "W7117256296": [
+      "Living Information Theory: A Compression-Based Law for Cognition Across Biological and Artificial Systems"
+    ],
+    "W2078424626": [
+      "Control of Speed and Power in a Humanoid Robot Arm Using Pneumatic Actuators for Human-Robot Coexisting Environment"
+    ],
+    "W7226038288": [
+      "Crealectics: A Philosophical Notebook, 2017–2022"
+    ],
+    "W7118089677": [
+      "Persistence Is the Law: Noise-Driven Selection Across Quantum and Gravitational Regimes"
+    ],
+    "W7164006314": [
+      "Psychonautica-Komplexität, Wirkstoffe, Autonomie Eine transdisziplinäre Sondierung über sechs Skalen — von basaler Kognition zu künstlicher Autonomie"
+    ],
+    "W7237663658": [
+      "The Programmable Stack: Every Revolution Programs a Deeper Layer of Nature — and Verification Must Climb With It"
+    ],
+    "W3088504049": [
+      "Artificial intelligence and philosophical creativity: From analytics to crealectics"
+    ],
+    "W2019845542": [
+      "Design and control of three fingers motion for dexterous assembly of compliant elements"
+    ],
+    "W4286859359": [
+      "Organizational Performance as A Mediator for The Variable Impact of Total Quality Management, Organizational Trust, and Esprit De Corps on The Quality of Higher Education"
+    ],
+    "W1556705430": [
+      "Monitoring of Grinding Burn by Acoustic Emission"
+    ],
+    "W1580603562": [
+      "Development of Tendon Based Dexterous Robot Hand"
+    ],
+    "W4411855457": [
+      "Can and Should AI Help Us Quantify Philosophical Health?"
+    ],
+    "W4244976239": [
+      "Crealectic Intelligence"
+    ],
+    "W7225453629": [
+      "Autopoiesis, Bioelectric Cognitive Glue, and the Markovian Boundary: A Scale-Free Synthesis of Maturana, Levin, and Active Inference"
+    ],
+    "W3007950579": [
+      "Active compliance control strategies for multifingered robot hand"
+    ],
+    "W2552445080": [
+      "Life Is Strange and “Games Are Made”: A Philosophical Interpretation of a Multiple-Choice Existential Simulator With Copilot Sartre"
+    ],
+    "W2980480003": [
+      "Evaluation of Hand-Tracking Systems in Teleoperation and Virtual Dexterous Manipulation"
+    ],
+    "W4200347943": [
+      "The healing-growth future of humanity: regenerative politics and crealectic care"
+    ],
+    "W2603497733": [
+      "Synergy-Based Bilateral Port: A Universal Control Module for Tele-Manipulation Frameworks Using Asymmetric Master–Slave Systems"
+    ],
+    "W181719002": [
+      "Planning dextrous robot hand grasps from range data, using preshapes and digit trajectories"
+    ],
+    "W3111229909": [
+      "Robot-Assisted Surgery: Future of Medicine and it’s Application in MOLUMA’S Surgical Procedure"
+    ],
+    "W3158100546": [
+      "Synthetic living machines: A new window on life"
+    ],
+    "W2800502884": [
+      "Examining the emergent properties of neuronal networks towards the creation of oscillatory biological machines"
+    ],
+    "W4214866660": [
+      "Principles for the design of multicellular engineered living systems"
+    ],
+    "W4409908994": [
+      "Engineered Living Energy Materials"
+    ],
+    "W2136602896": [
+      "Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs"
+    ],
+    "W2965089537": [
+      "Constructing living buildings: a review of relevant technologies for a novel application of biohybrid robotics"
+    ],
+    "W4388673744": [
+      "The Multiple Realizability of Sentience in Living Systems and Beyond"
+    ],
+    "W4298087913": [
+      "Engineering multicellular living systems—a Keystone Symposia report"
+    ],
+    "W4385781833": [
+      "Living cell‐laden hydrogels: Unleashing the future of responsive biohybrid systems"
+    ],
+    "W4407598530": [
+      "Designer mammalian living materials through genetic engineering"
+    ],
+    "W2537617515": [
+      "Endogenous Bioelectric Signaling Networks: Exploiting Voltage Gradients for Control of Growth and Form"
+    ],
+    "W3023550750": [
+      "Emergence of functional neuromuscular junctions in an engineered, multicellular spinal cord-muscle bioactuator"
+    ],
+    "W4293102182": [
+      "Will microfluidics enable functionally integrated biohybrid robots?"
+    ],
+    "W4285388569": [
+      "Endless forms most beautiful 2.0: teleonomy and the bioengineering of chimaeric and synthetic organisms"
+    ],
+    "W4386478561": [
+      "Application of 3D- printed hydrogels in wound healing and regenerative medicine"
+    ],
+    "W2071392077": [
+      "A Novel Method for Inducing Nerve Growth via Modulation of Host Resting Potential: Gap Junction-Mediated and Serotonergic Signaling Mechanisms"
+    ],
+    "W3097920798": [
+      "Novel Electrode Designs for Neurostimulation in Regenerative Medicine: Activation of Stem Cells"
+    ],
+    "W3172539624": [
+      "Review of Low-Cost 3D Bioprinters: State of the Market and Observed Future Trends"
+    ],
+    "W4311833257": [
+      "Future regenerative medicine developments and their therapeutic applications"
+    ],
+    "W3012433039": [
+      "Nanobiohybrids: Materials approaches for bioaugmentation"
+    ],
+    "W2887219633": [
+      "Review of 3D printable hydrogels and constructs"
+    ],
+    "W4319439011": [
+      "How systemic cognition enables epistemic engineering"
+    ],
+    "W4296879852": [
+      "The challenges of deep learning in artificial intelligence and autonomous actions in surgery: a literature review"
+    ],
+    "W2239230707": [
+      "The stability of memories during brain remodeling: A perspective"
+    ],
+    "W3095096888": [
+      "Current Developments in 3D Bioprinting for Tissue and Organ Regeneration–A Review"
+    ],
+    "W4390154765": [
+      "3D printed scaffolds based on hyaluronic acid bioinks for tissue engineering: a review"
+    ],
+    "W4282568588": [
+      "Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments"
+    ],
+    "W2945990884": [
+      "Bioprinting cell laden structures with chitosan-gelatin for neural tissue applications"
+    ],
+    "W7220795121": [
+      "Enhancing the functionality and applicability of engineered skeletal muscle tissue"
+    ],
+    "W4401162983": [
+      "Materials-driven strategies in bacterial engineering"
+    ],
+    "W4406070973": [
+      "4D printing in skin tissue engineering: A revolutionary approach to enhance wound healing and combat infections"
+    ],
+    "W4417021391": [
+      "Construction, Control, and Application of Cyborg Animal Composed of Biological and Electromechanical Systems"
+    ],
+    "W2994819244": [
+      "Development of 3D bioprinting: From printing methods to biomedical applications"
+    ],
+    "W2889931154": [
+      "Producing 3D Biomimetic Nanomaterials for Musculoskeletal System Regeneration"
+    ],
+    "W4308490282": [
+      "3D printing applications for healthcare research and development"
+    ],
+    "W4365515009": [
+      "The scaling of goals from cellular to anatomical homeostasis: an evolutionary simulation, experiment and analysis"
+    ],
+    "W2519525865": [
+      "3d printing of biological machines for biology and medicine"
+    ],
+    "W3119945494": [
+      "Electrophysiological Analysis of Brain Organoids: Current Approaches and Advancements"
+    ],
+    "W4408435419": [
+      "Ethics of biohybrid robotics and invertebrate research: biohybrid robotic jellyfish as a case study"
+    ],
+    "W4386055149": [
+      "Collective Intelligence of Morphogenesis as a Teleonomic Process"
+    ],
+    "W4224097648": [
+      "Collective Intelligence of Morphogenesis as a Teleonomic Process"
+    ],
+    "W3170922246": [
+      "Engineering bioactive synthetic polymers for biomedical applications: a review with emphasis on tissue engineering and controlled release"
+    ],
+    "W4390828696": [
+      "Natural biopolymer for 3D printing"
+    ],
+    "W4410373071": [
+      "Advances and Challenges in Regenerative Medicine: A Comprehensive Review"
+    ],
+    "W7242050688": [
+      "Philosophies of Nature and the Spirit of Biological Naturalism: A Sketch of a Manifesto"
+    ],
+    "W7204930315": [
+      "From chemistry to cognition: the adaptive origins of consciousness under constraint"
+    ],
+    "W4303045389": [
+      "Collective Intelligence of Morphogenesis as a Teleonomic Process"
+    ],
+    "W4367322327": [
+      "Additive manufacturing of sustainable biomaterials for biomedical applications"
+    ],
+    "W4397030514": [
+      "Form, function, mind: What doesn't compute (and what might)"
+    ],
+    "W3092296670": [
+      "A Versatile Open-Source Printhead for Low-Cost 3D Microextrusion-Based Bioprinting"
+    ],
+    "W4392748220": [
+      "Marine polymers in tissue bioprinting: Current achievements and challenges"
+    ],
+    "W4400346629": [
+      "Advancements in Bioprinting for Medical Applications"
+    ],
+    "W2950418377": [
+      "3D and 4D Printing of Polymers for Tissue Engineering Applications"
+    ],
+    "W4416357736": [
+      "Foundations of Embodied Intelligence for Robotic Systems"
+    ],
+    "W4220997294": [
+      "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds"
+    ],
+    "W7117612833": [
+      "Recent Advances in Collective Behaviors of Micro/Nanomotor Swarms"
+    ],
+    "W7213149474": [
+      "The Geometric Prism: Biological Constraint Operators on a Universal Conscious Substrate"
+    ],
+    "W2259649376": [
+      "Bioelectronic Systems In Studying Tissue Engineering, Real-Time Biophysical Monitoring Of Birds And Point-Of-Care Diagnostics"
+    ],
+    "W103022698": [
+      "Religion and the Body: Modern Science and the Construction of Religious Meaning"
+    ],
+    "W7148791079": [
+      "Multiscale analysis of multi-layered tissues constructs : interfaces in the musculo-skeletal system based on tissue engineered osteotendinous junctions"
+    ],
+    "W2992264497": [
+      "Antifungal effect of pegylated graphene oxide and silver nanoparticles against candida albicans"
+    ],
+    "W7164977142": [
+      "INSECT CELL LINES: A SUSTAINABLE SOURCE OF NOVEL FOOD"
+    ],
+    "W4297382669": [
+      "Characterising the elastic and viscoelastic interaction between the cell and its matrix in 3D: because it takes two to salsa dance"
+    ],
+    "2Z_53t_TKFUJ": [
+      "Tiny robots made from human cells heal damaged tissue"
+    ],
+    "AIt9_PJ6UlkJ": [
+      "Biobots Arise from the Cells of Dead Organisms—Pushing the Boundaries of Life, Death and Medicine"
+    ],
+    "3K8UbNNueSAJ": [
+      "Anthrobots as Morphological Minds: Bioelectric Collectives and the Information-Geometric Substrate"
+    ],
+    "2BGsgd5anRUJ": [
+      "Atomic solution of certain inverse problems"
+    ],
+    "1r4VC3xRppIJ": [
+      "Protecting the poor against health impoverishment in Pakistan: Proof of concept of the potential within innovative web and mobile phone technologies"
+    ],
+    "RoS0JO1EuRgJ": [
+      "Unraveling the Enigma of Organismal Death: Insights, Implications, and Unexplored Frontiers"
+    ],
+    "goGB8fTf1LMJ": [
+      "Life Forms"
+    ],
+    "e8cmOTrhTBQJ": [
+      "Hall's Neural Imprint Syndrome (HNIS)"
+    ],
+    "cjQAeyTQNBgJ": [
+      "Jeff Bachman's Review of Bedross Der Matossian (ed.), Denial of Genocides in the Twenty-First Century (Lincoln: University of Nebraska Press, 2023) in H …"
+    ],
+    "lx1oEehfiVEJ": [
+      "GRK5-NT regulates the activity of calcium-calmodulin dependent transcription factors"
+    ],
+    "XDq7Q7C83C0J": [
+      "From Morphogenesis to Mind: Developmental Intelligence as Navigation on Information-Geometric Landscapes"
+    ],
+    "BdZQ_SvqGdQJ": [
+      "Daily dietary intake of selenium in eastern Croatia"
+    ],
+    "Qs9L5dlF41kJ": [
+      "Effect of high temperature on mulberry silkworm viability in the embryonic stage of development"
+    ],
+    "iosuGtBgVvoJ": [
+      "Uma Avaliação das Prevenções de Phishing em Navegadores Web"
+    ],
+    "RAGGzbnCjKcJ": [
+      "One Table Two Elephants (2018, Film, 84 minutes)"
+    ],
+    "gShilSWXy5cJ": [
+      "Hybrid meta-heuristic paradigm for the forward kinematics of the 6-6 general parallel manipulator"
+    ],
+    "K1zaOOUdANAJ": [
+      "A Scientific-Spiritual Framework of the Human Being as a Cellular Civilization-Healing, Intuition, Soul, Death, Afterlife, and God"
+    ],
+    "F-79PMNATg8J": [
+      "EFL learners' reading comprehension development through MALL: Telegram groups in focus"
+    ],
+    "dt7-Q8bIfEsJ": [
+      "Influences of feedstock type and process variables on hydrochar properties"
+    ],
+    "q6Y6HHDx6agJ": [
+      "TGD view of Michael Levin's work"
+    ],
+    "SJX--TAOknsJ": [
+      "Evaluation of clinical outcomes in systemic juvenile idiopathic arthritis patients treated with biological agents in Turkey: the TURSIS study"
+    ],
+    "INZin0F94MoJ": [
+      "Hernández Salmerón, J.(2020). Una Almería desconocida. Andalucía en la Historia, 69, 95. Reseña de Fernández Bolea, E.(2018). Relatos fotográficos de …"
+    ],
+    "fUJ73BJEOJgJ": [
+      "Conservation of Lipid Binding Sites in Cytochrome bc Complexes1"
+    ],
+    "hBeVRbTD3OUJ": [
+      "Grain quality of common wheat according to variety and growing conditions in the region of dobrudzha"
+    ],
+    "lubhpkGuxd8J": [
+      "Influence of cryoprotectants on abnormality and motility of baung (Mystus nemurus) spermatozoa after long-term cryopreservation"
+    ],
+    "sRumgKIev7sJ": [
+      "Introduzione al dossier Modernismo, antimodernismo e Grande guerra"
+    ],
+    "xdHdBWlBcWEJ": [
+      "Midwives' time and presence: a key factor in facilitating breastfeeding support for new mothers"
+    ],
+    "1k164bOKwooJ": [
+      "A design of a smart classroom with advanced Audio Visual Equipments and Soft Collaboration for Higher education"
+    ],
+    "5mF7_W6od1gJ": [
+      "Adapting the polytope model for dynamic and speculative parallelization"
+    ],
+    "ZVXnCjy8GWYJ": [
+      "Effects of varying levels of dietary protein on the performance and production cost of white Pekin ducklings"
+    ]
+  }
+}

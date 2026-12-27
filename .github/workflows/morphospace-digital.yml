@@ -11,6 +11,7 @@ on:
       - 'docs/**'
       - 'evidence/forecast_v05.json'
       - 'evidence/repair/**'
+      - 'evidence/validation/**'
       - 'tools/repair_*'
       - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
@@ -22,6 +23,7 @@ on:
       - 'docs/**'
       - 'evidence/forecast_v05.json'
       - 'evidence/repair/**'
+      - 'evidence/validation/**'
       - 'tools/repair_*'
       - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
@@ -61,3 +63,5 @@ jobs:
         run: |
           python -m xenobotbench.repair verify evidence/repair/pilot.json
           python -m tools.repair_budget verify evidence/repair/budget.json
+      - name: Replay the external evidence screen and original pixel count audit
+        run: python -m xenobotbench.validation review evidence/validation

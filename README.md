@@ -1,5 +1,15 @@
 # XenobotBench
 
+## v0.7 · External validation review
+
+**No independent validation score is available.** A targeted search found no verified second cohort with the same four neural image measurements. All 20 fractions from the five original complete images matched a fresh calculation from the authors' pixel counts. The new workflow can mask a separate study, freeze predictions and report errors with equal weight per plate.
+
+[Search and findings](evidence/validation/RESULTS.md) · [Source decisions](evidence/validation/review.json) · [External study workflow](docs/VALIDATION.md)
+
+```bash
+python -m xenobotbench.validation review evidence/validation
+```
+
 ## v0.6 · Therapeutic Evidence Arena
 
 Can a model infer a missing image measurement and recognize what the study leaves unresolved? XENO-REPAIR-01 masks three neuron pixel densities from one plate in Gumuskaya et al. (2024). A simple ratio gave the smallest mean absolute error. InkyMini correctly withheld claims about patient benefit and safety, but mistook the number of plates for the number of independent donors. No patient outcomes are present.

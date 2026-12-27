@@ -1,0 +1,90 @@
+{
+  "scope": "Targeted metadata search and selected source review. No claim of exhaustive retrieval or full-text review.",
+  "inclusion": "Separately collected anthrobot neural scratch images with documented independence from the development data, the same four regional neuron pixel density fractions, compatible denominators, image IDs and plate grouping.",
+  "search_sha256": "06d168fd398fbac375972c9910e4c497c058895b99e2fda0a52e4d5ecce83f83",
+  "counts_sha256": "f3fdad1ac2972700f103508b7eb8a5618e75cf4dea8511688e9fd7388978a791",
+  "traversal_sha256": "c5663715a292d8bde8ff2306edf104bb1e244a00d2489d20b8519185285c1ef0",
+  "counts_source": "pranjal-srivas/Anthrobots@e5ad2f45aa2d910737806173d43be008a714df8b Fig6/Fig6_ScarRaw.xlsx ScarNeuron!A2:I10 and R2:R10. Columns after Name are Total, Bridge, NeuronUp, NeuronDown, AdjLeft, AdjRight, FarLeft and FarRight.",
+  "decisions": [
+    {
+      "key": "original",
+      "records": ["PMID38032125", "PMC10811512", "W4389178904", "W4391264193"],
+      "source": "https://github.com/pranjal-srivas/Anthrobots/tree/e5ad2f45aa2d910737806173d43be008a714df8b/Fig6",
+      "depth": "abstract, metadata, notebook, workbook and table",
+      "status": "development",
+      "reason": "The v0.6 images. Alternate records, the linked preprint and workbook summaries provide no documented new cohort."
+    },
+    {
+      "key": "traversal",
+      "records": ["PMC10811512"],
+      "source": "https://github.com/pranjal-srivas/Anthrobots/blob/e5ad2f45aa2d910737806173d43be008a714df8b/Fig5/Traversal.csv",
+      "depth": "source table schema",
+      "status": "incompatible",
+      "reason": "Same study. Movement and traversal fields do not provide the regional density table."
+    },
+    {
+      "key": "life_cycle",
+      "records": ["PMID40479594", "PMC12376695", "W4411085222", "W4413449018"],
+      "source": "https://doi.org/10.1002/advs.202409330",
+      "depth": "abstract, metadata and GEO series",
+      "status": "incompatible",
+      "reason": "Reports lifecycle and self-healing of the constructs. GSE281379 contains RNA measurements. No independent four-region neural image table identified in the material checked."
+    },
+    {
+      "key": "reanalysis",
+      "records": ["PMID40479594"],
+      "source": "https://github.com/pankajlp/anthrobot-reanalysis/tree/4f4d5e154a440f212cc7e33cd3e02ec9d07ed564",
+      "depth": "repository inventory, README and GEO metadata",
+      "status": "incompatible",
+      "reason": "Reanalysis of the same transcriptomics series. No image-level validation measurements."
+    },
+    {
+      "key": "aggrebots",
+      "records": ["W4414537933"],
+      "source": "https://doi.org/10.1126/sciadv.adx4176",
+      "depth": "abstract",
+      "status": "incompatible",
+      "reason": "Study of a different ciliated system. Its abstract does not identify a comparable set of neural density measurements."
+    },
+    {
+      "key": "motility",
+      "records": ["W7213235974"],
+      "source": "https://openalex.org/W7213235974",
+      "depth": "title and metadata",
+      "status": "unverified",
+      "reason": "Organoid motility analysis. Could not verify a new regional neural repair dataset."
+    },
+    {
+      "key": "thesis",
+      "records": ["W4392637876"],
+      "source": "https://openalex.org/W4392637876",
+      "depth": "title and metadata",
+      "status": "unverified",
+      "reason": "Related work by the original first author. No disjoint cohort established from metadata."
+    },
+    {
+      "key": "human_cell_robots",
+      "records": ["W4396525992"],
+      "source": "https://openalex.org/W4396525992",
+      "depth": "title and metadata",
+      "status": "unverified",
+      "reason": "Repair mentioned in title. No independent image records verified."
+    },
+    {
+      "key": "living_robots",
+      "records": ["W7169484451"],
+      "source": "https://openalex.org/W7169484451",
+      "depth": "title and metadata",
+      "status": "unverified",
+      "reason": "No documentation of new images or compatible measurements in returned metadata."
+    },
+    {
+      "key": "tiny_robots",
+      "records": ["2Z_53t_TKFUJ"],
+      "source": "Google Scholar result, M. Hutson, Nature (2023)",
+      "depth": "title and metadata",
+      "status": "unverified",
+      "reason": "No separate dataset verified for this report."
+    }
+  ]
+}

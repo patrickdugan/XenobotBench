@@ -1,0 +1,33 @@
+{
+  "external_validation": {
+    "performance": null,
+    "scored_rows": 0,
+    "status": "no_qualifying_cohort_identified"
+  },
+  "review_sha256": "d437458d46730454141918f5780dde19a8c58e00e57638c631b3ca37443a4a89",
+  "reviewed_leads": {
+    "development": 1,
+    "incompatible": 4,
+    "unverified": 5
+  },
+  "searches": 17,
+  "source_check": {
+    "additional_observations": 0,
+    "complete": 5,
+    "matching_cells": 20,
+    "max_absolute_rounding_error": 4.343891402714932e-10,
+    "missing": {
+      "NOBRIDGE": 1,
+      "NOBRIDGE_SHADOW": 2,
+      "TOOLARGE": 1
+    },
+    "records": 9
+  },
+  "version": "XENO-VALIDATION-01/0.7",
+  "within_index_unique_ids": {
+    "Google Scholar": 30,
+    "OpenAlex": 203,
+    "PMC": 13,
+    "PubMed": 5
+  }
+}

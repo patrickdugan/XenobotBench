@@ -1,0 +1,92 @@
+[
+  {
+    "id": "Plate1Bot1",
+    "reason": null,
+    "counts": [
+      34200,
+      21824,
+      24175,
+      18643,
+      1990,
+      1872,
+      754,
+      864
+    ]
+  },
+  {
+    "id": "Plate1Bot2",
+    "reason": null,
+    "counts": [
+      50220,
+      29741,
+      30383,
+      24366,
+      2698,
+      1414,
+      609,
+      1127
+    ]
+  },
+  {
+    "id": "Plate1Bot3",
+    "reason": null,
+    "counts": [
+      20160,
+      7524,
+      11206,
+      7427,
+      769,
+      792,
+      337,
+      1200
+    ]
+  },
+  {
+    "id": "Plate2Bot1",
+    "reason": "NOBRIDGE_SHADOW",
+    "counts": null
+  },
+  {
+    "id": "Plate2Bot2",
+    "reason": null,
+    "counts": [
+      87048,
+      38575,
+      47516,
+      46035,
+      6956,
+      13962,
+      5378,
+      256
+    ]
+  },
+  {
+    "id": "Plate2Bot3",
+    "reason": "NOBRIDGE_SHADOW",
+    "counts": null
+  },
+  {
+    "id": "Plate4Bot1",
+    "reason": "NOBRIDGE",
+    "counts": null
+  },
+  {
+    "id": "Plate4Bot2",
+    "reason": "TOOLARGE",
+    "counts": null
+  },
+  {
+    "id": "Plate4Bot3",
+    "reason": null,
+    "counts": [
+      84864,
+      17793,
+      38060,
+      44046,
+      8726,
+      2446,
+      10937,
+      2769
+    ]
+  }
+]
