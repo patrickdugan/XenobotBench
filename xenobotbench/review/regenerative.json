@@ -1,0 +1,47 @@
+[
+  {
+    "name": "masters",
+    "endpoint": "global_recovery_composite",
+    "time": "90 days",
+    "design": "randomized",
+    "metric": "odds_ratio",
+    "value": 1.08,
+    "lo": 0.55,
+    "hi": 2.09,
+    "pmid": "28320635",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28320635/",
+    "title": "Safety and efficacy of multipotent adult progenitor cells in acute ischaemic stroke (MASTERS): a randomised, double-blind, placebo-controlled, phase 2 trial.",
+    "locator": "Primary functional result, abstract",
+    "abstract_sha256": "15448039d4f2ea5ce6098fb5e2fbe06a5193edc0fa7155ade7bdf37f85376227"
+  },
+  {
+    "name": "treasure",
+    "endpoint": "excellent_outcome_composite",
+    "time": "90 days",
+    "design": "randomized",
+    "metric": "adjusted_risk_difference_pp",
+    "value": 0.5,
+    "lo": -7.3,
+    "hi": 8.3,
+    "pmid": "38227308",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38227308/",
+    "title": "Allogeneic Stem Cell Therapy for Acute Ischemic Stroke: The Phase 2/3 TREASURE Randomized Clinical Trial.",
+    "locator": "Primary functional result, abstract",
+    "abstract_sha256": "36e270f1dfdf8aea07270fccbd1bfc71621c78c5579b7977e9c8a8b08c3432c6"
+  },
+  {
+    "name": "pisces2",
+    "endpoint": "ARAT_subtest_response",
+    "design": "single_arm",
+    "time": "3 months",
+    "metric": "responders_of_23",
+    "value": 1,
+    "lo": null,
+    "hi": null,
+    "pmid": "32041820",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32041820/",
+    "title": "Intracerebral implantation of human neural stem cells and motor recovery after stroke: multicentre prospective single-arm study (PISCES-2).",
+    "locator": "Primary functional result, abstract",
+    "abstract_sha256": "b8a20863fabac26be7a4a3bdc69eb2cf35fe5025a52740876822d2fde4765887"
+  }
+]
