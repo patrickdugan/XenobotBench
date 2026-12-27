@@ -1,0 +1,244 @@
+{
+  "cases_sha256": "372dd76cac57d1fda65ae18bdea542efef856c583ce0bd6c5853db3c79ab20f7",
+  "fold": "leave one recording out",
+  "history": 40,
+  "horizon": 24,
+  "recording_wins_over": {
+    "hold": {
+      "position_px": 41,
+      "size_relative": 14
+    },
+    "linear": {
+      "position_px": 39,
+      "size_relative": 14
+    }
+  },
+  "recordings": 44,
+  "scenarios_per_track": 43,
+  "scope": "Retrospective image observations only. Recent size anchor selected after initial evaluation.",
+  "scores": {
+    "ensemble": {
+      "1": {
+        "position_energy_px": 2.96283,
+        "position_hit": 0.822917,
+        "position_px": 3.908664,
+        "position_scaled": 0.297469,
+        "radius_px": 5.291588,
+        "size_hit": 0.75524,
+        "size_interval_score": 0.500176,
+        "size_relative": 0.060127,
+        "size_width": 0.322176
+      },
+      "16": {
+        "position_energy_px": 19.830405,
+        "position_hit": 0.896392,
+        "position_px": 26.154966,
+        "position_scaled": 2.148142,
+        "radius_px": 54.469212,
+        "size_hit": 0.780483,
+        "size_interval_score": 1.04232,
+        "size_relative": 0.115021,
+        "size_width": 0.777728
+      },
+      "24": {
+        "position_energy_px": 26.129536,
+        "position_hit": 0.877327,
+        "position_px": 34.944674,
+        "position_scaled": 2.979129,
+        "radius_px": 71.535736,
+        "size_hit": 0.770626,
+        "size_interval_score": 0.821781,
+        "size_relative": 0.148944,
+        "size_width": 0.573095
+      },
+      "4": {
+        "position_energy_px": 8.010014,
+        "position_hit": 0.859262,
+        "position_px": 11.510521,
+        "position_scaled": 0.803204,
+        "radius_px": 15.817548,
+        "size_hit": 0.807305,
+        "size_interval_score": 1.04921,
+        "size_relative": 0.104683,
+        "size_width": 0.674686
+      },
+      "8": {
+        "position_energy_px": 12.893837,
+        "position_hit": 0.874802,
+        "position_px": 17.740181,
+        "position_scaled": 1.325248,
+        "radius_px": 28.47527,
+        "size_hit": 0.8204,
+        "size_interval_score": 0.859021,
+        "size_relative": 0.095263,
+        "size_width": 0.625972
+      },
+      "average": {
+        "position_energy_px": 16.281292,
+        "position_hit": 0.873958,
+        "position_px": 21.758209,
+        "position_scaled": 1.758221,
+        "radius_px": 41.894154,
+        "size_hit": 0.789211,
+        "size_interval_score": 0.92245,
+        "size_relative": 0.10784,
+        "size_width": 0.676846
+      }
+    },
+    "full_anchor": {
+      "1": {
+        "position_energy_px": 2.96283,
+        "position_hit": 0.822917,
+        "position_px": 3.908664,
+        "position_scaled": 0.297469,
+        "radius_px": 5.291588,
+        "size_hit": 0.779455,
+        "size_interval_score": 0.764844,
+        "size_relative": 0.134858,
+        "size_width": 0.247329
+      },
+      "16": {
+        "position_energy_px": 19.830405,
+        "position_hit": 0.896392,
+        "position_px": 26.154966,
+        "position_scaled": 2.148142,
+        "radius_px": 54.469212,
+        "size_hit": 0.776398,
+        "size_interval_score": 0.756182,
+        "size_relative": 0.195794,
+        "size_width": 0.436855
+      },
+      "24": {
+        "position_energy_px": 26.129536,
+        "position_hit": 0.877327,
+        "position_px": 34.944674,
+        "position_scaled": 2.979129,
+        "radius_px": 71.535736,
+        "size_hit": 0.800974,
+        "size_interval_score": 0.939213,
+        "size_relative": 0.18664,
+        "size_width": 0.378142
+      },
+      "4": {
+        "position_energy_px": 8.010014,
+        "position_hit": 0.859262,
+        "position_px": 11.510521,
+        "position_scaled": 0.803204,
+        "radius_px": 15.817548,
+        "size_hit": 0.808541,
+        "size_interval_score": 0.903898,
+        "size_relative": 0.185651,
+        "size_width": 0.339743
+      },
+      "8": {
+        "position_energy_px": 12.893837,
+        "position_hit": 0.874802,
+        "position_px": 17.740181,
+        "position_scaled": 1.325248,
+        "radius_px": 28.47527,
+        "size_hit": 0.764881,
+        "size_interval_score": 0.793674,
+        "size_relative": 0.16818,
+        "size_width": 0.323295
+      },
+      "average": {
+        "position_energy_px": 16.281292,
+        "position_hit": 0.873958,
+        "position_px": 21.758209,
+        "position_scaled": 1.758221,
+        "radius_px": 41.894154,
+        "size_hit": 0.784853,
+        "size_interval_score": 0.75696,
+        "size_relative": 0.173371,
+        "size_width": 0.367056
+      }
+    },
+    "hold": {
+      "1": {
+        "position_energy_px": 5.242227,
+        "position_px": 5.242227,
+        "position_scaled": 0.352332,
+        "size_relative": 0.076905
+      },
+      "16": {
+        "position_energy_px": 30.659947,
+        "position_px": 30.659947,
+        "position_scaled": 2.464808,
+        "size_relative": 0.127406
+      },
+      "24": {
+        "position_energy_px": 37.283603,
+        "position_px": 37.283603,
+        "position_scaled": 3.189388,
+        "size_relative": 0.139047
+      },
+      "4": {
+        "position_energy_px": 16.156132,
+        "position_px": 16.156132,
+        "position_scaled": 1.022573,
+        "size_relative": 0.139884
+      },
+      "8": {
+        "position_energy_px": 22.738183,
+        "position_px": 22.738183,
+        "position_scaled": 1.615817,
+        "size_relative": 0.111215
+      },
+      "average": {
+        "position_energy_px": 25.785446,
+        "position_px": 25.785446,
+        "position_scaled": 2.02052,
+        "size_relative": 0.115795
+      }
+    },
+    "linear": {
+      "1": {
+        "position_energy_px": 4.589156,
+        "position_px": 4.589156,
+        "position_scaled": 0.31932,
+        "size_relative": 0.070134
+      },
+      "16": {
+        "position_energy_px": 69.734032,
+        "position_px": 69.734032,
+        "position_scaled": 3.644426,
+        "size_relative": 0.120753
+      },
+      "24": {
+        "position_energy_px": 101.995383,
+        "position_px": 101.995383,
+        "position_scaled": 5.445603,
+        "size_relative": 0.120726
+      },
+      "4": {
+        "position_energy_px": 18.47332,
+        "position_px": 18.47332,
+        "position_scaled": 1.004741,
+        "size_relative": 0.097126
+      },
+      "8": {
+        "position_energy_px": 34.991194,
+        "position_px": 34.991194,
+        "position_scaled": 1.855661,
+        "size_relative": 0.097552
+      },
+      "average": {
+        "position_energy_px": 54.032504,
+        "position_px": 54.032504,
+        "position_scaled": 2.862471,
+        "size_relative": 0.105618
+      }
+    }
+  },
+  "source_sha256": {
+    "__init__.py": "81a4961e1cad52108b4bc2f3d50c8e324e86e126a2137fbda2edb55fca9641d7",
+    "benchmark.py": "0a7555832450cd678d8cbed0e4f73b590c03fe82cf86cc51e180c00b1a016c7f",
+    "data.py": "a98062d730cbfc3c23abb704d140831bfea3a440a64aee44f16d1da2014dd403",
+    "model.py": "00a9e209e30ae7f76e6429100677f8284ad1507402799052fe1216ec03208b80",
+    "sources.json": "cc172031dd379d8925b024b0ba56aa3a1c2bb904b3556b224861f579a493fbf2",
+    "tracks.jsonl": "b3e90bf9857aabddb3a1bc021fa87e45636b40461a93252827f11653cd74ef5c"
+  },
+  "tracks": 207,
+  "version": "XENO-FORECAST-01/0.5",
+  "weighting": "Equal weight per recording, then per track, then per evaluated frame"
+}

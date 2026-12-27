@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xenobotbench"
-version = "0.4.0"
+version = "0.5.0"
 description = "Reproducible digital scientific-workflow and authority-control benchmarks"
 requires-python = ">=3.10"
 dependencies = []
@@ -13,6 +13,7 @@ dependencies = []
 xenobotbench = ["alife_fixture.json"]
 "xenobotbench.omics" = ["manifest.json", "inkymini.json"]
 "xenobotbench.morphology" = ["sources.json","geometry.csv"]
+"xenobotbench.forecast" = ["sources.json", "tracks.jsonl", "viewer.html"]
 
 [tool.setuptools.packages.find]
 include = ["xenobotbench*"]

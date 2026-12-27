@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anthrobot trajectory lab · XenobotBench</title>
+<style>
+:root{--ink:#142e38;--muted:#4e6870;--line:#d9e1df;--teal:#007a73;--violet:#6440b4;--amber:#c4521a}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f4;color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main,nav{max-width:1240px;padding:0 30px;margin:auto}
+header{background:#112e34;color:white}
+nav,.row,section,.controls,.legend{display:flex;align-items:center;gap:14px}
+nav{height:60px;font-size:15px;letter-spacing:.02em}
+nav small{margin-left:auto;color:#aad8cc;letter-spacing:.13em;font-weight:600}
+.row{justify-content:space-between;flex-wrap:wrap}
+h1{font-size:clamp(28px,3.5vw,42px);margin:26px 0 2px;letter-spacing:-.045em;font-weight:650}
+p{color:var(--muted);margin:0}
+small,.caption{font-size:12px;color:var(--muted)}
+section{margin:21px 0 14px;flex-wrap:wrap;gap:10px}
+select,button{background:white;border:1px solid #c8d3d1;color:var(--ink);border-radius:8px;font:inherit;padding:8px 13px;cursor:pointer}
+button:hover,select:hover{background:#edf4f0}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}
+article{background:white;border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
+h2{font-size:17px;margin:0;letter-spacing:-.02em}
+label,output,.legend{font-size:13px;font-weight:540}
+.spacer{margin-left:auto}
+legend{border:0}
+.legend{flex-wrap:wrap;gap:6px 16px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;border-radius:6px;width:18px;height:3px;vertical-align:middle;margin-right:5px}
+input{accent-color:var(--teal);vertical-align:middle}
+input[type=range]{flex:1;min-width:60px;cursor:pointer}
+svg{display:block;width:100%;overflow:visible}
+.controls{padding-top:14px;border-top:1px solid var(--line)}
+#play{background:var(--ink);color:white;min-width:76px}
+output{font-variant-numeric:tabular-nums;min-width:64px;text-align:right}
+.bignum{font-variant-numeric:tabular-nums;font-size:28px;font-weight:600;letter-spacing:-.045em}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:5px;border-top:1px solid var(--line);margin-top:15px;padding:11px 0 8px}
+.side{display:grid;gap:16px;grid-template-rows:auto 1fr}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums;margin:10px 0}
+td,th{border-bottom:1px solid #e9eeeb;text-align:right;padding:8px 2px}
+td:first-child,th:first-child{text-align:left}
+th{font-weight:500;color:var(--muted)}
+tbody tr:first-child{font-weight:650;color:var(--violet)}
+a{color:var(--teal)}
+footer{margin:16px 0 24px;color:var(--muted);font-size:13px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}nav,main{padding:0 15px}article{padding:14px}section .spacer{margin-left:0}nav small{font-size:10px}.legend{font-size:12px}}
+@media(max-width:475px){.options{width:100%}nav small{letter-spacing:0}section{gap:7px}button,select{padding:7px 8px}select{font-size:13px}.bignum{font-size:22px}#play{min-width:58px}.controls{gap:6px}}
+</style>
+<header><nav><b>XenobotBench</b><small>05 / OBSERVATION FORECASTS</small></nav></header>
+<main>
+<h1>Anthrobot trajectories</h1>
+<p>Use 40 observed frames to forecast the next 24. Move the slider to compare predictions with the recording.</p>
+<section>
+<label for="case">Track</label><button id="prev" aria-label="Previous track">←</button>
+<select id="case"></select><button id="next" aria-label="Next track">→</button>
+<label class="spacer options"><input id="reveal" type="checkbox" checked> Show held-out data</label>
+<label><input id="samples" type="checkbox" checked> Sample paths</label>
+<label><input id="disk" type="checkbox" checked> 80% disk</label>
+</section>
+<div class="grid">
+<article>
+<div class="row"><h2>Image position</h2><span class="caption">Pixels from first observation</span></div>
+<div class="legend"><span><i style="background:var(--teal)"></i>History</span>
+<span><i style="background:var(--violet)"></i>Forecast median</span>
+<span id="obsLegend"><i style="background:var(--amber)"></i>Observed future</span></div>
+<svg id="map" viewBox="0 0 600 395" role="img" aria-label="Image tracks plotted in pixels, with positive y downward"></svg>
+<div class="controls"><button id="play">Play</button>
+<input type="range" min="1" max="24" value="12" id="lead" aria-label="Forecast step"><output for="lead" id="step"></output></div>
+</article>
+<div class="side">
+<article>
+<h2>At this step</h2>
+<div class="metrics"><div><p class="caption">Position error</p><div id="error" class="bignum"></div></div>
+<div><p class="caption">80% disk radius</p><div id="radius" class="bignum"></div></div></div>
+<div class="row"><b style="font-size:13px">Tracker size</b><span class="caption">Source units</span></div>
+<svg id="size" viewBox="0 0 400 132" role="img" aria-label="Tracker size before and after the forecast boundary with a central 80 percent band"></svg>
+<p class="caption">The shaded band spans the central 80% of simulated sizes. Tracker size can change with image segmentation.</p>
+</article>
+<article>
+<div class="row"><h2>All recordings</h2><small id="n"></small></div>
+<table><thead><tr><th>Prediction</th><th>Position error</th><th>Size error</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="caption">Errors average all 24 steps, with equal weight per recording. Size error is relative to each track’s historical median. Lower is better.</p>
+</article>
+</div></div>
+<footer><b>Retrospective simulation</b> · Each track draws on other recordings only. The median line summarizes the paths at each step. It may differ from every individual path. Some sample paths extend beyond the plot. This display measures image movement and apparent size. It cannot establish development or causation. <a href="https://doi.org/10.1002/advs.202303575">Study</a> · <a href="https://github.com/pranjal-srivas/Anthrobots/tree/e5ad2f45aa2d910737806173d43be008a714df8b/Fig2">Figure 2 data</a></footer>
+</main>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const {cases,report}=JSON.parse($("data").textContent);
+const teal="#007a73",violet="#6440b4",rust="#c4521a",grey="#617b82",line="#dce6e4";
+function path(ps,color,width=2,opacity=1){
+ return '<polyline points="'+ps.map(p=>p.join(",")).join(" ")+'" fill="none" stroke="'+color+'" stroke-width="'+width+'" opacity="'+opacity+'" stroke-linecap="round" stroke-linejoin="round"/>';
+}
+function circle([x,y],r,col,fill=col){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="'+col+'" fill="'+fill+'"/>'}
+function text(x,y,s,anchor="middle"){return '<text x="'+x+'" y="'+y+'" font-size="11" fill="'+grey+'" text-anchor="'+anchor+'">'+s+'</text>'}
+cases.forEach((d,i)=>$("case").add(new Option(String(i+1).padStart(3,"0")+" / "+d.id,i)));
+$("n").textContent=report.tracks+" tracks · "+report.recordings+" files";
+for(const [key,name] of [["ensemble","Simulation"],["hold","Last frame"],["linear","Linear + median"]]){
+ const r=report.scores[key].average;
+ $("scores").innerHTML+="<tr><td>"+name+"</td><td>"+r.position_px.toFixed(2)+" px</td><td>"+(100*r.size_relative).toFixed(1)+"%</td></tr>";
+}
+function draw(){
+ const c=cases[+$("case").value],h=c.history,k=+$("lead").value-1,show=$("reveal").checked;
+ const org=h.at(-1),pred=c.center[k],obs=c.observed[k],r=c.bounds[k][0];
+ $("step").textContent="+"+(k+1)+" / 24";
+ $("error").textContent=show?Math.hypot(pred[0]-obs[0],pred[1]-obs[1]).toFixed(2)+" px":"Hidden";
+ $("obsLegend").hidden=!show;
+ $("radius").textContent=r.toFixed(2)+" px";
+ const all=[...h,...c.center,...(show?c.observed:[])];
+ if($("disk").checked)c.center.forEach(([x,y],i)=>{const a=c.bounds[i][0];all.push([x-a,y-a],[x+a,y+a])});
+ const values=i=>all.map(p=>p[i]).filter(Number.isFinite),min=i=>Math.min(...values(i)),max=i=>Math.max(...values(i));
+ const scale=Math.min(525/Math.max(.1,max(0)-min(0)),320/Math.max(.1,max(1)-min(1)));
+ const cx=(max(0)+min(0))/2,cy=(max(1)+min(1))/2;
+ const pos=([x,y])=>[312+(x-cx)*scale,193+(y-cy)*scale];
+ let chart='<defs><clipPath id="clip"><rect x="39" y="14" width="546" height="350"/></clipPath></defs>';
+ for(let i=0;i<=4;i++){
+  const y=18+85*i,x=42+135*i;
+  chart+=path([[42,y],[582,y]],line,1)+path([[x,18],[x,358]],line,1);
+  chart+=text(34,y+4,+(cy+(y-193)/scale).toFixed(1),"end")+text(x,377,+(cx+(x-312)/scale).toFixed(1));
+ }
+ chart+='<g clip-path="url(#clip)">';
+ if($("disk").checked)chart+=circle(pos(pred),r*scale,"#b5a6da","#eee8fb");
+ const future=arr=>[org,...arr.slice(0,k+1)].map(pos);
+ if($("samples").checked)for(const s of c.examples)chart+=path(future(s),violet,1.35,.23);
+ chart+=path(h.map(pos),teal,2.8)+circle(pos(h[0]),3,teal,"white");
+ chart+=path(future(c.center),violet,2.8)+circle(pos(pred),5,violet);
+ if(show)chart+=path(future(c.observed),rust,2.5)+circle(pos(obs),4,rust,"white");
+ chart+=circle(pos(org),4,teal)+"</g>";
+ $("map").innerHTML=chart;
+ const band=c.bounds.flatMap(b=>b.slice(1)),hi=Math.max(max(2),...band),lo=Math.min(min(2),...band);
+ const x=i=>45+i*(345/63), y=v=>106-(v-lo)*88/Math.max(hi-lo,1);
+ let s=path([[45,18],[390,18]],line,1)+path([[45,106],[390,106]],line,1);
+ s+=text(39,22,Math.round(hi),"end")+text(39,110,Math.round(lo),"end")+text(45,125,"1")+text(x(39),125,"40")+text(390,125,"64");
+ const edge=j=>[[x(39),y(org[2])],...c.bounds.slice(0,k+1).map((b,i)=>[x(i+40),y(b[j])])];
+ s+='<polygon fill="#e6def9" points="'+[...edge(1),...edge(2).reverse()].map(p=>p.join(",")).join(" ")+'"/>';
+ const series=arr=>[org,...arr.slice(0,k+1)].map((p,i)=>[x(39+i),y(p[2])]);
+ s+=path(h.map((p,i)=>[x(i),y(p[2])]),teal)+path(series(c.center),violet);
+ if(show)s+=path(series(c.observed),rust);
+ s+=path([[x(39),10],[x(39),110]],grey,1)+path([[x(40+k),10],[x(40+k),110]],violet,1);
+ $("size").innerHTML=s;
+}
+let timer;
+function stop(){clearInterval(timer);timer=null;$("play").textContent="Play"}
+$("play").onclick=()=>{
+ if(timer){stop();return}
+ if(+$("lead").value===24)$("lead").value=1;
+ $("play").textContent="Pause";draw();
+ timer=setInterval(()=>{$("lead").stepUp();draw();if(+$("lead").value===24)stop()},260);
+};
+for(const id of ["samples","disk","reveal","case","lead"])$(id).oninput=()=>{stop();draw()};
+function move(dir){stop();$("case").selectedIndex=($("case").selectedIndex+dir+cases.length)%cases.length;draw()}
+$("next").onclick=()=>move(1);$("prev").onclick=()=>move(-1);
+draw();
+</script>
+</html>

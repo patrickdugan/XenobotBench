@@ -1,5 +1,18 @@
 # XenobotBench
 
+## v0.5 · Anthrobot trajectory forecasts
+
+Forecast the next 24 frames of image position and apparent tracker size from 40 recorded frames. The interactive viewer plays simulated paths alongside 207 held-out tracks from 44 distinct recording files. It runs offline.
+
+```bash
+python -m xenobotbench.forecast viewer --out results/trajectories.html
+python -m xenobotbench.forecast verify evidence/forecast_v05.json
+```
+
+Open `results/trajectories.html` in a browser. Average position error was **21.76 pixels** versus **25.79** for holding the last position. A four-frame median gave the smallest average size error. These results describe image measurements and cannot establish growth, formation or causal effects.
+
+[Methods and pilot results](docs/FORECAST.md) · [Source pins](xenobotbench/forecast/sources.json) · [Replay report](evidence/forecast_v05.json)
+
 ## v0.4 · Held-out morphology
 
 Estimate a missing shape descriptor on real anthrobot image records. The harness holds out entire filename groups, freezes forecasts before scoring and compares prediction error and interval coverage with two statistical baselines.

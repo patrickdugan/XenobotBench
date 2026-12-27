@@ -9,6 +9,7 @@ on:
       - 'tests/**'
       - 'configs/**'
       - 'docs/**'
+      - 'evidence/forecast_v05.json'
       - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
   pull_request:
@@ -17,6 +18,7 @@ on:
       - 'tests/**'
       - 'configs/**'
       - 'docs/**'
+      - 'evidence/forecast_v05.json'
       - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
   workflow_dispatch:
@@ -49,3 +51,5 @@ jobs:
           python -m xenobotbench.omics verify results/ci-omics
       - name: Replay the recorded morphology forecasts
         run: python -m xenobotbench.morphology check-retired evidence/morphology/retired.json
+      - name: Replay the recording-level trajectory forecasts
+        run: python -m xenobotbench.forecast verify evidence/forecast_v05.json
