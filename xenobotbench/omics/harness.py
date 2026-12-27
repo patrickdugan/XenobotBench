@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import io
 import json
 import platform
 import re
@@ -90,6 +91,29 @@ def open_plan(path):
     return plan, trials(roots)
 
 
+class MeteredTransport:
+    """Keep the v0.2 request, redirects and response limit intact.
+
+    Tinker may deliver usage with null content when the reasoning budget
+    consumes the completion. Represent that as empty text so ChatAdapter can
+    return the receipt. The finish check still rejects the answer.
+    """
+
+    def __init__(self, opener):
+        self.opener = opener
+
+    def open(self, request, timeout):
+        with self.opener.open(request, timeout=timeout) as response:
+            data = response.read(2_000_001)
+        require(len(data) <= 2_000_000, "oversized response")
+        reply = strict_json(data.decode())
+        choice = reply["choices"][0]
+        if choice.get("finish_reason") == "length" and choice["message"].get("content") is None:
+            choice["message"]["content"] = ""
+            data = canonical(reply).encode()
+        return io.BytesIO(data)
+
+
 def invoke(arm, trial, provider):
     began, cpu = time.monotonic(), time.thread_time()
     meta = {"called": arm == LIVE}
@@ -126,6 +150,8 @@ def run(path, allow_network=False):
             "profile must be frozen free InkyMini",
         )
     provider = ChatAdapter(CONFIG, allow_network=True) if live else None
+    if provider is not None:
+        provider.opener = MeteredTransport(provider.opener)
     with (path / "started.json").open("x") as f:
         json.dump({"plan_sha256": digest(plan), "started": now()}, f)
     for arm in plan["arms"]:

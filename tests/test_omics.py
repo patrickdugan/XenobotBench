@@ -1,11 +1,12 @@
 """Independent examples, metamorphic checks, provenance and sealed-run regressions."""
 
+import io
 import json
 import tempfile
 import unittest
 from collections import Counter, defaultdict
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from xenobotbench.omics.arena import (
     VIEWS,
@@ -16,10 +17,21 @@ from xenobotbench.omics.arena import (
     trials,
 )
 from xenobotbench.omics.baselines import predict
-from xenobotbench.omics.harness import MODEL, contract, prepare, read, run, verify
+from xenobotbench.omics.harness import (
+    CONFIG,
+    MODEL,
+    MeteredTransport,
+    contract,
+    invoke,
+    prepare,
+    read,
+    run,
+    verify,
+)
 from xenobotbench.omics.metrics import score, summarize
 from xenobotbench.omics.oracle import decision, layer, parse
 from xenobotbench.omics.sources import MANIFEST, audit, canonical, load, sha
+from xenobotbench.runner import ChatAdapter
 
 
 def packet(family, records, **query):
@@ -230,6 +242,26 @@ class CustodyTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 verify(self.folder)
             path.write_bytes(old)
+
+    def test_length_stop_preserves_usage_but_never_scores(self):
+        reply = {
+            "model": MODEL,
+            "usage": {"prompt_tokens": 100, "completion_tokens": 768, "total_tokens": 868},
+            "choices": [{"finish_reason": "length", "message": {"content": None, "reasoning_content": "hidden"}}],
+        }
+        with patch.dict("os.environ", {"TINKER_API_KEY": "mock-only"}):
+            adapter = ChatAdapter(CONFIG, allow_network=True)
+        transport = Mock()
+        transport.open.return_value = io.BytesIO(canonical(reply).encode())
+        adapter.opener = MeteredTransport(transport)
+        row = invoke("inkymini", trials(["fixture"])[0], adapter)
+        self.assertEqual(row["meta"]["error"], "incomplete_or_refused")
+        self.assertEqual(row["meta"]["usage"], reply["usage"])
+        self.assertEqual(row["meta"]["finish_reason"], "length")
+        self.assertEqual(row["raw"], "")
+        self.assertNotIn("hidden", canonical(row))
+        self.assertNotIn("mock-only", canonical(row))
+        transport.open.assert_called_once()
 
     def test_live_gate_model_mismatch_and_usage(self):
         plan = prepare(self.folder, 1, True)
