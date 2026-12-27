@@ -47,3 +47,5 @@ jobs:
           python -m xenobotbench.omics prepare results/ci-omics --roots 2
           python -m xenobotbench.omics run results/ci-omics
           python -m xenobotbench.omics verify results/ci-omics
+      - name: Replay the recorded morphology forecasts
+        run: python -m xenobotbench.morphology check-retired evidence/morphology/retired.json

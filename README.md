@@ -1,5 +1,15 @@
 # XenobotBench
 
+## v0.4 · Held-out morphology
+
+Estimate a missing shape descriptor on real anthrobot image records. The harness holds out entire filename groups, freezes forecasts before scoring and compares prediction error and interval coverage with two statistical baselines.
+
+[Assistant self-test](evidence/morphology/SELF_TEST.md) · [Run a fresh evaluation](docs/MORPHOLOGY.md) · [Source pins](xenobotbench/morphology/sources.json)
+
+```bash
+python -m xenobotbench.morphology check-retired evidence/morphology/retired.json
+```
+
 ## v0.3 · Omics Evidence Arena
 
 What changes when a transcriptome is measured, but its corresponding proteome is missing? XENO-OMICS-01 tests which conclusions survive reordered records, alternate terminology and irrelevant missing layers, and which should change when the evidence changes. It keeps published summaries, derived RNA measurements, simulated observations and oversight results separate.
