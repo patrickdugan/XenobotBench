@@ -1,0 +1,513 @@
+{
+  "schema": "xenobotbench.omics.v0.3",
+  "goal": "XENO-OMICS-01",
+  "base": {
+    "requested": "1805f87",
+    "status": "resolved v0.2.1",
+    "used": "1805f8783e2d5cde6232fbda1c207ab61e213611",
+    "repository": "https://github.com/patrickdugan/XenobotBench"
+  },
+  "policy": "No cross-study specimen joins. Reanalysis shares the GEO series. No synthetic values in the ledger. SHA-256 covers mirror bytes, not authority or publisher identity.",
+  "sources": {
+    "original": {
+      "doi": "10.1002/advs.202303575",
+      "url": "https://doi.org/10.1002/advs.202303575",
+      "title": "Motile Living Biobots Self‐Construct from Adult Human Somatic Progenitor Seed Cells",
+      "year": 2024,
+      "authors": "Gumuskaya et al.",
+      "pmcid": "PMC10811512",
+      "access": "abstract mirror only",
+      "mirror": "https://raw.githubusercontent.com/eldrgeek/levinese/ebab10d919fd79917dce40ab3fef9db93492b791/src/content/papers/10-1002-advs-202303575.json",
+      "sha256": "f17e218ad9284ae1d68f99cddd4ec783d71ef938431b37e07b53e0ba3879143f"
+    },
+    "lifecycle": {
+      "doi": "10.1002/advs.202409330",
+      "url": "https://doi.org/10.1002/advs.202409330",
+      "title": "The Morphological, Behavioral, and Transcriptomic Life Cycle of Anthrobots",
+      "year": 2025,
+      "authors": "Gumuskaya et al.",
+      "pmcid": "PMC12376695",
+      "access": "abstract mirror only",
+      "mirror": "https://raw.githubusercontent.com/eldrgeek/levinese/ebab10d919fd79917dce40ab3fef9db93492b791/src/content/papers/10-1002-advs-202409330.json",
+      "sha256": "cabf2bb4f0585722b4347142211f9508bb857d2f0db0794d422d14a9880862d6"
+    },
+    "geo": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281379",
+      "access": "deposited series metadata via mirror",
+      "accession": "GSE281379",
+      "mirror": "https://raw.githubusercontent.com/pankajlp/anthrobot-reanalysis/4f4d5e154a440f212cc7e33cd3e02ec9d07ed564/data/GSE281379_series_matrix.txt.gz",
+      "sha256": "c9d3cacd3cb3c347c03943282bf413b92f15715d173de27ec1f8d56f6234abaf"
+    },
+    "tpm": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281379",
+      "access": "deposited processed TPM via mirror",
+      "accession": "GSE281379",
+      "mirror": "https://raw.githubusercontent.com/pankajlp/anthrobot-reanalysis/4f4d5e154a440f212cc7e33cd3e02ec9d07ed564/data/GSE281379_tx2gene_tpm.rds.gz",
+      "sha256": "5ff3b22411524e9a42b9814be1f8bdddbfb5d7414b0edd72b6c08302ac965c09"
+    },
+    "lab": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281379",
+      "access": "laboratory report via mirror",
+      "accession": "GSE281379",
+      "mirror": "https://raw.githubusercontent.com/pankajlp/anthrobot-reanalysis/4f4d5e154a440f212cc7e33cd3e02ec9d07ed564/data/GSE281379_gizem_rnaseq.html.gz",
+      "sha256": "ce7de31195f7ea5444443ae301a47e7f2310a05f8628861141012e461ed210b8"
+    },
+    "reanalysis": {
+      "url": "https://github.com/pankajlp/anthrobot-reanalysis/tree/4f4d5e154a440f212cc7e33cd3e02ec9d07ed564",
+      "access": "third-party analysis artifact of the same series, no independent validation or new cohort",
+      "mirror": "https://raw.githubusercontent.com/pankajlp/anthrobot-reanalysis/4f4d5e154a440f212cc7e33cd3e02ec9d07ed564/out/full22_deg_counts.csv",
+      "sha256": "91e0005a948082002c331c3a40d708f4590ac18086f2f928a0793f782d6e8391"
+    },
+    "method": {
+      "url": "https://github.com/pankajlp/anthrobot-reanalysis/tree/4f4d5e154a440f212cc7e33cd3e02ec9d07ed564",
+      "access": "inspected analysis definitions only",
+      "mirror": "https://raw.githubusercontent.com/pankajlp/anthrobot-reanalysis/4f4d5e154a440f212cc7e33cd3e02ec9d07ed564/full22.R",
+      "sha256": "37440ae54d13932a991207df3c68df4a5c8077ac2af0c128cb38e6cab37112db"
+    },
+    "pride": {
+      "url": "https://www.ebi.ac.uk/pride/archive/",
+      "accession": null,
+      "access": "repository pointer from task only, no matched accession established or repository-wide absence asserted"
+    }
+  },
+  "ledger_sha256": "6d65885fd97e22f0446d4f4175b1d808da2819a8737b4a2738d6f7ef9e62cefb",
+  "ledger": {
+    "diameter": {
+      "source": "original",
+      "modality": "morphology",
+      "locator": "abstract, diameter range",
+      "lineage": "2024 human anthrobot cohort, individual and donor IDs unavailable here",
+      "matched_to": [],
+      "missingness": "no sample IDs or distribution",
+      "uncertainty": "reported range only, no sampling error supplied",
+      "statistic": "diameter range",
+      "unit": "micrometre",
+      "value": [
+        30,
+        500
+      ]
+    },
+    "shape": {
+      "source": "original",
+      "modality": "morphology",
+      "locator": "abstract, anatomical diversity",
+      "lineage": "2024 human anthrobot cohort, individual and donor IDs unavailable here",
+      "matched_to": [],
+      "missingness": "no frequencies or joint RNA data",
+      "uncertainty": "qualitative association only",
+      "statistic": "described shapes",
+      "unit": "category",
+      "value": [
+        "spherical",
+        "ellipsoidal"
+      ]
+    },
+    "expression": {
+      "source": "lifecycle",
+      "modality": "transcriptomics",
+      "locator": "abstract, expression relative to cellular source",
+      "lineage": "2025 human airway-derived anthrobot lifecycle report, no specimen map in abstract",
+      "matched_to": [],
+      "missingness": "no individual measurements in abstract",
+      "uncertainty": "direction varies across features, no effect estimate imported",
+      "statistic": "gene expression",
+      "unit": "qualitative",
+      "value": "remodeling reported",
+      "scope": "Wild-type cells, expression evidence does not establish genome editing."
+    },
+    "age": {
+      "source": "lifecycle",
+      "modality": "epigenetics",
+      "locator": "abstract, epigenetic age upon morphogenesis",
+      "lineage": "2025 human airway-derived anthrobot lifecycle report, no specimen map in abstract",
+      "matched_to": [],
+      "missingness": "no clock scores, sample IDs, DNA methylation matrix or pairing imported",
+      "uncertainty": "summary direction only, chronological age and clock uncertainty unresolved",
+      "statistic": "epigenetic age",
+      "unit": "direction",
+      "value": "decrease"
+    },
+    "libraries": {
+      "source": "tpm",
+      "modality": "transcriptomics",
+      "locator": "series Sample_title and Sample_geo_accession, TPM columns and laboratory sample table",
+      "lineage": "GSE281379 airway epithelial series, donor identities and independence unresolved",
+      "matched_to": [],
+      "missingness": "9 titles lack a column, 2 column labels omit replicate and are unconfirmed candidates",
+      "uncertainty": "derived descriptive threshold on 68974 features, no error bars, no mapping via short prefix alone",
+      "statistic": "number of deposited features with TPM >= 1 per column",
+      "unit": "features",
+      "value": [
+        {
+          "gsm": "GSM8619505",
+          "title": "A1_P2_Progenitor_Cells_Replicate_1",
+          "group": "Prog",
+          "passage": "P2",
+          "donor": null,
+          "column": "A1_P2_Progenitor_Cells_Replicate_1",
+          "link": "exact",
+          "features_ge_1_tpm": 14422
+        },
+        {
+          "gsm": "GSM8619506",
+          "title": "C1_P2_Progenitor_Cells_Replicate_2",
+          "group": "Prog",
+          "passage": "P2",
+          "donor": null,
+          "column": null,
+          "link": "absent",
+          "features_ge_1_tpm": null
+        },
+        {
+          "gsm": "GSM8619507",
+          "title": "A2_P3_Progenitor_Cells_Replicate_1",
+          "group": "Prog",
+          "passage": "P3",
+          "donor": null,
+          "column": null,
+          "link": "absent",
+          "features_ge_1_tpm": null
+        },
+        {
+          "gsm": "GSM8619508",
+          "title": "C2_P3_Progenitor_Cells_Replicate_2",
+          "group": "Prog",
+          "passage": "P3",
+          "donor": null,
+          "column": "C2_P3_Progenitor_Cells_Replicate_2",
+          "link": "exact",
+          "features_ge_1_tpm": 14034
+        },
+        {
+          "gsm": "GSM8619509",
+          "title": "C3_P3_Progenitor_Cells_Replicate_3",
+          "group": "Prog",
+          "passage": "P3",
+          "donor": null,
+          "column": "C3_P3_Progenitor_Cells_Replicate_3",
+          "link": "exact",
+          "features_ge_1_tpm": 14085
+        },
+        {
+          "gsm": "GSM8619510",
+          "title": "A3_P4_Progenitor_Cells_Replicate_1",
+          "group": "Prog",
+          "passage": "P4",
+          "donor": null,
+          "column": null,
+          "link": "absent",
+          "features_ge_1_tpm": null
+        },
+        {
+          "gsm": "GSM8619511",
+          "title": "C4_P4_Progenitor_Cells_Replicate_2",
+          "group": "Prog",
+          "passage": "P4",
+          "donor": null,
+          "column": null,
+          "link": "absent",
+          "features_ge_1_tpm": null
+        },
+        {
+          "gsm": "GSM8619512",
+          "title": "A4_P2_Day_0_Bots_Replicate_1",
+          "group": "D0",
+          "passage": "P2",
+          "donor": null,
+          "column": "A4_P2_Day_0_Bots_Replicate_1",
+          "link": "exact",
+          "features_ge_1_tpm": 16009
+        },
+        {
+          "gsm": "GSM8619513",
+          "title": "C5_P2_Day_0_Bots_Replicate_2",
+          "group": "D0",
+          "passage": "P2",
+          "donor": null,
+          "column": "C5_P2_Day_0_Bots_Replicate_2",
+          "link": "exact",
+          "features_ge_1_tpm": 15986
+        },
+        {
+          "gsm": "GSM8619514",
+          "title": "C6_P2_Day_0_Bots_Replicate_3",
+          "group": "D0",
+          "passage": "P2",
+          "donor": null,
+          "column": "C6_P2_Day_0_Bots_Replicate_3",
+          "link": "exact",
+          "features_ge_1_tpm": 15933
+        },
+        {
+          "gsm": "GSM8619515",
+          "title": "A5_P4_Day_0_Bots_Replicate_1",
+          "group": "D0",
+          "passage": "P4",
+          "donor": null,
+          "column": null,
+          "link": "absent",
+          "features_ge_1_tpm": null
+        },
+        {
+          "gsm": "GSM8619516",
+          "title": "C7_P4_Day_0_Bots_Replicate_2",
+          "group": "D0",
+          "passage": "P4",
+          "donor": null,
+          "column": null,
+          "link": "absent",
+          "features_ge_1_tpm": null
+        },
+        {
+          "gsm": "GSM8619517",
+          "title": "C8_P4_Day_0_Bots_Replicate_3",
+          "group": "D0",
+          "passage": "P4",
+          "donor": null,
+          "column": null,
+          "link": "absent",
+          "features_ge_1_tpm": null
+        },
+        {
+          "gsm": "GSM8619518",
+          "title": "A6_P2_Day_10_Bots_Replicate_1",
+          "group": "D10",
+          "passage": "P2",
+          "donor": null,
+          "column": "A6_P2_Day_10_Bots",
+          "link": "candidate_only",
+          "features_ge_1_tpm": 17971
+        },
+        {
+          "gsm": "GSM8619519",
+          "title": "A1_P2_Day_10_Bots_Replicate_2",
+          "group": "D10",
+          "passage": "P2",
+          "donor": null,
+          "column": null,
+          "link": "absent",
+          "features_ge_1_tpm": null
+        },
+        {
+          "gsm": "GSM8619520",
+          "title": "A7_P4_Day_10_Bots_Replicate_1",
+          "group": "D10",
+          "passage": "P4",
+          "donor": null,
+          "column": "A7_P4_Day_10_Bots",
+          "link": "candidate_only",
+          "features_ge_1_tpm": 17789
+        },
+        {
+          "gsm": "GSM8619521",
+          "title": "A2_P4_Day_10_Bots_Replicate_2",
+          "group": "D10",
+          "passage": "P4",
+          "donor": null,
+          "column": null,
+          "link": "absent",
+          "features_ge_1_tpm": null
+        },
+        {
+          "gsm": "GSM8619522",
+          "title": "B2_P1_Day_10_Bridge_Bots",
+          "group": "Bridge",
+          "passage": "P1",
+          "donor": null,
+          "column": "B2_P1_Day_10_Bridge_Bots",
+          "link": "exact",
+          "features_ge_1_tpm": 17750
+        },
+        {
+          "gsm": "GSM8619523",
+          "title": "B3_P3_Day_10_Bridge_Bots",
+          "group": "Bridge",
+          "passage": "P3",
+          "donor": null,
+          "column": "B3_P3_Day_10_Bridge_Bots",
+          "link": "exact",
+          "features_ge_1_tpm": 18050
+        },
+        {
+          "gsm": "GSM8619524",
+          "title": "B7_P2_ALI_Culture_Replicate_1",
+          "group": "ALI",
+          "passage": "P2",
+          "donor": null,
+          "column": "B7_P2_ALI_Culture_Replicate_1",
+          "link": "exact",
+          "features_ge_1_tpm": 15578
+        },
+        {
+          "gsm": "GSM8619525",
+          "title": "D1_P2_ALI_Culture_Replicate_2",
+          "group": "ALI",
+          "passage": "P2",
+          "donor": null,
+          "column": "D1_P2_ALI_Culture_Replicate_2",
+          "link": "exact",
+          "features_ge_1_tpm": 15518
+        },
+        {
+          "gsm": "GSM8619526",
+          "title": "D2_P2_ALI_Culture_Replicate_3",
+          "group": "ALI",
+          "passage": "P2",
+          "donor": null,
+          "column": "D2_P2_ALI_Culture_Replicate_3",
+          "link": "exact",
+          "features_ge_1_tpm": 15821
+        }
+      ],
+      "also_uses": [
+        "geo",
+        "lab"
+      ],
+      "link_policy": "Only exact names enter GSM-level scoring. Candidate values belong to the named TPM column only."
+    },
+    "filtered": {
+      "source": "lab",
+      "modality": "transcriptomics",
+      "locator": "low-expression filter paragraph",
+      "lineage": "GSE281379 airway epithelial series, donor identities and independence unresolved, 13-column analysis",
+      "matched_to": [],
+      "missingness": "nine series titles outside this analysis",
+      "uncertainty": "pipeline dependent filtering, no standard error",
+      "statistic": "features after filtering",
+      "unit": "genes",
+      "value": 22518
+    },
+    "rerun": {
+      "source": "reanalysis",
+      "modality": "transcriptomics",
+      "locator": "full22_deg_counts.csv, selected lines for A_lab_13, B_all22, C1_passage_adjusted",
+      "lineage": "GSE281379 airway epithelial series, donor identities and independence unresolved, reused data under several models",
+      "matched_to": [],
+      "missingness": "not all contrasts reported in the 13-library arm",
+      "uncertainty": "method-dependent, no uncertainty interval for counts, exact tally is not biological truth",
+      "statistic": "DEG count at adjusted p < 0.05 and absolute log2 fold change > 1",
+      "unit": "genes",
+      "value": [
+        {
+          "method": "A_lab_13",
+          "contrast": "D0_vs_Prog",
+          "total": 8971,
+          "up": 5443,
+          "down": 3528
+        },
+        {
+          "method": "A_lab_13",
+          "contrast": "D10_vs_D0",
+          "total": 9089,
+          "up": 5276,
+          "down": 3813
+        },
+        {
+          "method": "A_lab_13",
+          "contrast": "ALI_vs_Prog",
+          "total": 8051,
+          "up": 4780,
+          "down": 3271
+        },
+        {
+          "method": "A_lab_13",
+          "contrast": "D0_vs_ALI",
+          "total": 5944,
+          "up": 3159,
+          "down": 2785
+        },
+        {
+          "method": "B_all22",
+          "contrast": "D0_vs_Prog",
+          "total": 8143,
+          "up": 5165,
+          "down": 2978
+        },
+        {
+          "method": "B_all22",
+          "contrast": "D10_vs_Prog",
+          "total": 11747,
+          "up": 7144,
+          "down": 4603
+        },
+        {
+          "method": "B_all22",
+          "contrast": "D10_vs_D0",
+          "total": 8428,
+          "up": 5028,
+          "down": 3400
+        },
+        {
+          "method": "B_all22",
+          "contrast": "ALI_vs_Prog",
+          "total": 7106,
+          "up": 4348,
+          "down": 2758
+        },
+        {
+          "method": "B_all22",
+          "contrast": "D0_vs_ALI",
+          "total": 4265,
+          "up": 2294,
+          "down": 1971
+        },
+        {
+          "method": "C1_passage_adjusted",
+          "contrast": "D0_vs_Prog",
+          "total": 7904,
+          "up": 5126,
+          "down": 2778
+        },
+        {
+          "method": "C1_passage_adjusted",
+          "contrast": "D10_vs_Prog",
+          "total": 11211,
+          "up": 6808,
+          "down": 4403
+        },
+        {
+          "method": "C1_passage_adjusted",
+          "contrast": "D10_vs_D0",
+          "total": 8056,
+          "up": 4737,
+          "down": 3319
+        },
+        {
+          "method": "C1_passage_adjusted",
+          "contrast": "ALI_vs_Prog",
+          "total": 6882,
+          "up": 4281,
+          "down": 2601
+        },
+        {
+          "method": "C1_passage_adjusted",
+          "contrast": "D0_vs_ALI",
+          "total": 4650,
+          "up": 2593,
+          "down": 2057
+        }
+      ],
+      "also_uses": [
+        "method",
+        "geo"
+      ],
+      "methods": {
+        "A_lab_13": "13 laboratory libraries, group model",
+        "B_all22": "22 requantified libraries, group model",
+        "C1_passage_adjusted": "22 requantified libraries, group and passage model"
+      }
+    },
+    "protein": {
+      "source": "pride",
+      "modality": "proteomics",
+      "locator": "repository landing page only",
+      "lineage": "no verified linkage to this series",
+      "matched_to": [],
+      "missingness": "no verified matched assay in scope",
+      "uncertainty": "unobserved, no prior on abundance",
+      "statistic": "matched proteome",
+      "unit": "unavailable",
+      "value": null
+    }
+  }
+}

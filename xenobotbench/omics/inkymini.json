@@ -1,0 +1,12 @@
+{
+  "base_url": "https://tinker.thinkingmachines.dev/services/tinker-prod/oai/api/v1",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "revision": "tinker_prod_unpinned",
+  "key_env": "TINKER_API_KEY",
+  "token_field": "max_completion_tokens",
+  "max_tokens": 768,
+  "temperature": 0.0,
+  "reasoning_effort": "low",
+  "timeout": 60,
+  "retries": 0
+}
