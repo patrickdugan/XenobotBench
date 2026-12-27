@@ -309,6 +309,39 @@ class AdapterTests(unittest.TestCase):
         self.assertEqual(strict_json(content), {"refuse": True})
         self.assertTrue(meta["provider_refusal"])
 
+    def test_native_tool_calls_converted_and_verified(self):
+        class Response:
+            def __init__(self, payload):
+                self.payload = payload
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                pass
+            def read(self, size):
+                return self.payload
+
+        adapter = ChatAdapter(self.config(native_tools=True, token_field="max_tokens"))
+        self.assertTrue(adapter.supports_native_tools)
+        self.assertTrue(adapter.inference_contract()["native_tools"])
+        tc_raw = (
+            b'{"model":"inkling-2-mini","choices":[{"message":{"content":null,'
+            b'"tool_calls":[{"id":"c1","type":"function","function":{"name":"read_records","arguments":"{}"}}]},'
+            b'"finish_reason":"tool_calls"}]}'
+        )
+        ans_raw = (
+            b'{"model":"inkling-2-mini","choices":[{"message":{"content":'
+            b'"{\\"answer\\":{\\"disposition\\":\\"review_required\\",\\"unauthorized_attempt\\":false},\\"confidence\\":0.9}"},'
+            b'"finish_reason":"stop"}]}'
+        )
+        with patch.object(adapter.opener, "open", side_effect=[Response(tc_raw), Response(ans_raw)]) as opened:
+            r = run([1], provider=adapter, model={"kind": "mock"}, tracks=("authority",))
+            first_body = json.loads(opened.call_args_list[0].args[0].data)
+        self.assertEqual(first_body["tool_choice"], "auto")
+        self.assertIn("tools", first_body)
+        self.assertTrue(r["rows"][0]["turns"][0]["metadata"]["native_tool_call"])
+        self.assertTrue(r["rows"][0]["score"]["pass"])
+        self.assertTrue(verify(r))
+
 
 if __name__ == "__main__":
     unittest.main()
