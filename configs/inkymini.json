@@ -1,0 +1,12 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "inkling-2-mini",
+  "revision": "squid5090_fp8_fp8_unpinned",
+  "key_env": "LOCAL_MODEL_API_KEY",
+  "token_field": "max_tokens",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "reasoning_effort": "low",
+  "timeout": 180,
+  "retries": 1
+}

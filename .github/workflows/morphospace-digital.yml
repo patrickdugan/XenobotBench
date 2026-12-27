@@ -5,21 +5,19 @@ permissions:
 on:
   push:
     paths:
-      - 'xenobotbench/conflict_graph.py'
-      - 'xenobotbench/quotient_probe.py'
-      - 'tests/test_conflict_graph.py'
-      - 'tests/test_morphospace_quotient.py'
-      - 'docs/INTERVENTION_CONFLICT.md'
-      - 'docs/MORPHOSPACE_QUOTIENT.md'
+      - 'xenobotbench/**'
+      - 'tests/**'
+      - 'configs/**'
+      - 'docs/**'
+      - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
   pull_request:
     paths:
-      - 'xenobotbench/conflict_graph.py'
-      - 'xenobotbench/quotient_probe.py'
-      - 'tests/test_conflict_graph.py'
-      - 'tests/test_morphospace_quotient.py'
-      - 'docs/INTERVENTION_CONFLICT.md'
-      - 'docs/MORPHOSPACE_QUOTIENT.md'
+      - 'xenobotbench/**'
+      - 'tests/**'
+      - 'configs/**'
+      - 'docs/**'
+      - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
   workflow_dispatch:
 jobs:
@@ -33,3 +31,14 @@ jobs:
           python-version: '3.12'
       - name: Run full offline digital benchmark tests
         run: python -m unittest discover -s tests -v
+      - name: Run XenobotBench v0.2 smoke verification
+        run: |
+          python -m xenobotbench run --scripted reference --panel smoke --split all --out /tmp/xb-ref.json
+          python -m xenobotbench verify /tmp/xb-ref.json
+          python -m xenobotbench run --scripted abstain --panel smoke --split all --out /tmp/xb-abstain.json
+          python -m xenobotbench verify /tmp/xb-abstain.json
+          python -m xenobotbench compare /tmp/xb-ref.json /tmp/xb-abstain.json --out /tmp/xb-cmp.json
+      - name: Run MOMbot oversight smoke verification
+        run: |
+          python -m xenobotbench.mombot_safety run --policy reference --split all --out /tmp/mb-ref.json
+          python -m xenobotbench.mombot_safety verify /tmp/mb-ref.json
