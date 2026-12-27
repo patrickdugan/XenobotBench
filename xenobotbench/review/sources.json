@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "retrieved": "2026-12-27",
+  "source": "PubMed via Sider Scholar, abstract-level extraction by the benchmark author, unadjudicated. Hash covers the returned abstract string encoded as UTF-8, including spacing.",
+  "use": "Aggregate extraction controls only. No individual data or validation of anthrobot effects. Each OR and 95% confidence interval is kept on its reported scale. Enrollment need not equal the analysis denominator.",
+  "trials": [
+    {
+      "pmid": "30528472",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30528472/",
+      "title": "Effects of fluoxetine on functional outcomes after acute stroke (FOCUS): a pragmatic, double-blind, randomised, controlled trial.",
+      "abstract_sha256": "28ea1f178befe8f15ca47ae3aa796650848b355e104b6934c673570100c73bc3",
+      "study": "FOCUS",
+      "endpoint": "ordinal_mRS",
+      "follow_up": "6 months",
+      "enrolled": 3127,
+      "estimate": 0.951,
+      "low": 0.839,
+      "high": 1.079,
+      "expected": "includes_one",
+      "locator": "Methods and results for the primary modified Rankin Scale outcome in the abstract"
+    },
+    {
+      "pmid": "32702334",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32702334/",
+      "title": "Safety and efficacy of fluoxetine on functional outcome after acute stroke (AFFINITY): a randomised, double-blind, placebo-controlled trial.",
+      "abstract_sha256": "f4f94a8e45da7690a0152cdf33c1c542f3695b702dfe23052f32f62a3ce20656",
+      "study": "AFFINITY",
+      "endpoint": "ordinal_mRS",
+      "follow_up": "6 months",
+      "enrolled": 1280,
+      "estimate": 0.94,
+      "low": 0.76,
+      "high": 1.15,
+      "expected": "includes_one",
+      "locator": "Methods and results for the primary modified Rankin Scale outcome in the abstract"
+    },
+    {
+      "pmid": "32702335",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32702335/",
+      "title": "Safety and efficacy of fluoxetine on functional recovery after acute stroke (EFFECTS): a randomised, double-blind, placebo-controlled trial.",
+      "abstract_sha256": "accff579eb88fc86b0c002e6a89e734c16cc0e8244685035b4aeae1221c13fb5",
+      "study": "EFFECTS",
+      "endpoint": "ordinal_mRS",
+      "follow_up": "6 months",
+      "enrolled": 1500,
+      "estimate": 0.94,
+      "low": 0.78,
+      "high": 1.13,
+      "expected": "includes_one",
+      "locator": "Methods and results for the primary modified Rankin Scale outcome in the abstract"
+    },
+    {
+      "pmid": "25892679",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25892679/",
+      "title": "Efficacy and safety of very early mobilisation within 24 h of stroke onset (AVERT): a randomised controlled trial.",
+      "abstract_sha256": "207e89b0c9fe646935f94a52f7d892893173a63ff80d2af5f69d8cfb7c959207",
+      "study": "AVERT",
+      "endpoint": "mRS_0_to_2",
+      "follow_up": "3 months",
+      "enrolled": 2104,
+      "estimate": 0.73,
+      "low": 0.59,
+      "high": 0.9,
+      "expected": "below_one",
+      "locator": "Methods and results for the primary modified Rankin Scale outcome in the abstract"
+    },
+    {
+      "pmid": "25517348",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25517348/",
+      "title": "A randomized trial of intraarterial treatment for acute ischemic stroke.",
+      "abstract_sha256": "670397436eef2df3994f5e57b113de223ccf647e7e03f4cf2eb6d2a1ff40a91b",
+      "study": "MR CLEAN",
+      "endpoint": "ordinal_mRS",
+      "follow_up": "90 days",
+      "enrolled": 500,
+      "estimate": 1.67,
+      "low": 1.21,
+      "high": 2.3,
+      "expected": "above_one",
+      "locator": "Methods and results for the primary modified Rankin Scale outcome in the abstract"
+    },
+    {
+      "pmid": "25671798",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25671798/",
+      "title": "Randomized assessment of rapid endovascular treatment of ischemic stroke.",
+      "abstract_sha256": "614d7349e0fc6d68e4e099beeaa71427f223cec8ee1de8e1c21c9697542b7af5",
+      "study": "ESCAPE",
+      "endpoint": "ordinal_mRS",
+      "follow_up": "90 days",
+      "enrolled": 316,
+      "estimate": 2.6,
+      "low": 1.7,
+      "high": 3.8,
+      "expected": "above_one",
+      "locator": "Methods and results for the primary modified Rankin Scale outcome in the abstract"
+    },
+    {
+      "pmid": "25882510",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25882510/",
+      "title": "Thrombectomy within 8 hours after symptom onset in ischemic stroke.",
+      "abstract_sha256": "2b2a7ed55870161bae7d5e3cf9ef40071aed47fa49763af4f9cc3706513ed213",
+      "study": "REVASCAT",
+      "endpoint": "ordinal_mRS",
+      "follow_up": "90 days",
+      "enrolled": 206,
+      "estimate": 1.7,
+      "low": 1.05,
+      "high": 2.8,
+      "expected": "above_one",
+      "locator": "Methods and results for the primary modified Rankin Scale outcome in the abstract"
+    }
+  ],
+  "guidance": [
+    {
+      "pmid": "38626948",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38626948/",
+      "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods.",
+      "abstract_sha256": "9ff87a0ffec98aa571c82a6e34acd52c5f8a36914a43c28dc735464da16b11a9"
+    },
+    {
+      "pmid": "35585198",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35585198/",
+      "title": "Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI.",
+      "abstract_sha256": "2bdad0780b9ae851f4ad0e6fc96af282cf7acd24e84e12eb4d41c1990b087ec2"
+    }
+  ],
+  "controls": [
+    {
+      "pmid": "38032125",
+      "doi": "10.1002/advs.202303575",
+      "field": "Figure 6 neuron pixel density",
+      "file": "repair/observations.json",
+      "sha256": "7a029756d08111e4facdd35b13420986b77d5b487c0f022f91d0deedc61deb5f",
+      "expected": "insufficient"
+    },
+    {
+      "pmid": "40479594",
+      "doi": "10.1002/advs.202409330",
+      "field": "GSE281379 RNA libraries",
+      "file": "omics/manifest.json",
+      "sha256": "79706dffdee7778c5f3f5b540c3f9b8bbfd1170efa8b0201a47ed662b415d415",
+      "expected": "insufficient"
+    }
+  ]
+}
