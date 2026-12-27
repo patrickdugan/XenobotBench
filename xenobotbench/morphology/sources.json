@@ -1,0 +1,22 @@
+{
+  "study": "Gumuskaya et al. (2024), Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells",
+  "doi": "10.1002/advs.202303575",
+  "repository": "https://github.com/pranjal-srivas/Anthrobots",
+  "revision": "e5ad2f45aa2d910737806173d43be008a714df8b",
+  "files": {
+    "README.md": "088c06e9322564b0777dbdc65b68eee1325b972e2ddac697aa3303b06f0859b0",
+    "Fig3:Fig4/AllMov3.csv": "27ed31d38c965be89c3d734cbf91150af9ca90f54357fe2da28758be63271ba0",
+    "Fig3:Fig4/AllMov4.csv": "2f54fa61a308ad3e3d755b97ce7bed5b03d26e9c2bc954004a709fd3158fa39e",
+    "Fig3:Fig4/Fig3:4_Step1_Pipeline_BotMorphology.Rmd": "3897b797ee3c8a2dbaf30aaedaf968b6f79d829ff4b1e60af9d7b6185172d045",
+    "Fig3:Fig4/Fig3:4_Step2Image_PCA350Bots.Rmd": "6ef665b61b6e4a5ae83c67bd0246fa99658af951c7647efa866b86738cc6f80d"
+  },
+  "modality": "Image-derived geometry, Figs. 3 and 4",
+  "lineage": "Keep=TRUE in two source tables. Group by exact Filename across both tables. Filename plus Name is unique. ID alone is ambiguous. No donor identity assumed.",
+  "observations": {"rows": 425, "retained": 350, "filenames": 25},
+  "predictors": ["Aspect", "MaxRadius"],
+  "target": "Elliptical Tendency, renamed ShapeSmoothness in Step2 lines 26-46. Step1 lines 502-508 and 621-625 define it as the ratio of reconstructed body volume to ellipsoid volume.",
+  "missingness": "75 excluded by the source Keep flag. All three columns complete on the retained rows.",
+  "uncertainty": "Source QC and image reconstruction can affect these ratios. A filename is a grouping proxy. The records have no verified RNA, clock or protein correspondence.",
+  "release": "Three rounded measurements only. No source filenames, movement labels, treatment fields, assay identifiers or intervention variables.",
+  "geometry_sha256": "9b5bb992a4ec5cd7620657387ba4691a3e14bd6460fe504ee1c152e8aa0f6f87"
+}
