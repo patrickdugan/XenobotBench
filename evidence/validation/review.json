@@ -1,7 +1,7 @@
 {
   "scope": "Targeted metadata search and selected source review. No claim of exhaustive retrieval or full-text review.",
   "inclusion": "Separately collected anthrobot neural scratch images with documented independence from the development data, the same four regional neuron pixel density fractions, compatible denominators, image IDs and plate grouping.",
-  "search_sha256": "06d168fd398fbac375972c9910e4c497c058895b99e2fda0a52e4d5ecce83f83",
+  "search_sha256": "e84fbc9a92dec10f8b004f43ff7c48e8820f7dd87330c89cb70db424eeea3bba",
   "counts_sha256": "f3fdad1ac2972700f103508b7eb8a5618e75cf4dea8511688e9fd7388978a791",
   "traversal_sha256": "c5663715a292d8bde8ff2306edf104bb1e244a00d2489d20b8519185285c1ef0",
   "counts_source": "pranjal-srivas/Anthrobots@e5ad2f45aa2d910737806173d43be008a714df8b Fig6/Fig6_ScarRaw.xlsx ScarNeuron!A2:I10 and R2:R10. Columns after Name are Total, Bridge, NeuronUp, NeuronDown, AdjLeft, AdjRight, FarLeft and FarRight.",
@@ -85,6 +85,30 @@
       "depth": "title and metadata",
       "status": "unverified",
       "reason": "No separate dataset verified for this report."
+    },
+    {
+      "key": "collective_intelligence",
+      "records": ["W7223480900"],
+      "source": "https://openalex.org/W7223480900",
+      "depth": "title, citation relationship and metadata",
+      "status": "unverified",
+      "reason": "The new lifecycle citation also matched a Russian-language search. Returned metadata did not establish a separate image cohort or the four regional fractions."
+    },
+    {
+      "key": "bioelectric_proposal",
+      "records": ["W4414900819"],
+      "source": "https://arxiv.org/abs/2503.13489v2",
+      "depth": "arXiv abstract and metadata",
+      "status": "incompatible",
+      "reason": "The abstract describes a proposed experiment. It supplies no separate observed image measurements."
+    },
+    {
+      "key": "myelination",
+      "records": ["W7236628923"],
+      "source": "https://openalex.org/W7236628923",
+      "depth": "title and metadata",
+      "status": "unverified",
+      "reason": "The search returned a myelination paper mentioning anthrobots. No independent neural scratch image table could be verified from the metadata."
     }
   ]
 }

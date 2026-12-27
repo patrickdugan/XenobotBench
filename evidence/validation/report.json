@@ -4,13 +4,13 @@
     "scored_rows": 0,
     "status": "no_qualifying_cohort_identified"
   },
-  "review_sha256": "d437458d46730454141918f5780dde19a8c58e00e57638c631b3ca37443a4a89",
+  "review_sha256": "5f2f6160200f0b3fef064c80fb7e8ba9b3f8642af9f7f3b4b440b469eb1baebb",
   "reviewed_leads": {
     "development": 1,
-    "incompatible": 4,
-    "unverified": 5
+    "incompatible": 5,
+    "unverified": 7
   },
-  "searches": 17,
+  "searches": 26,
   "source_check": {
     "additional_observations": 0,
     "complete": 5,
@@ -26,7 +26,7 @@
   "version": "XENO-VALIDATION-01/0.7",
   "within_index_unique_ids": {
     "Google Scholar": 30,
-    "OpenAlex": 203,
+    "OpenAlex": 206,
     "PMC": 13,
     "PubMed": 5
   }

@@ -554,6 +554,111 @@
         "5mF7_W6od1gJ",
         "ZVXnCjy8GWYJ"
       ]
+    },
+    {
+      "index": "OpenAlex",
+      "query": "",
+      "filters": {
+        "cites": "W4411085222"
+      },
+      "limit": 100,
+      "ids": [
+        "W4416445935",
+        "W4416818787",
+        "W7165632939",
+        "W7131367056",
+        "W7138435107",
+        "W7239467164",
+        "W7214508547",
+        "W7131867283",
+        "W7169484451",
+        "W7223480900",
+        "W7223832560",
+        "W7252547463"
+      ],
+      "batch": "citation_followup"
+    },
+    {
+      "index": "OpenAlex",
+      "query": "",
+      "filters": {
+        "cites": "W4392637876"
+      },
+      "limit": 100,
+      "ids": [],
+      "batch": "citation_followup"
+    },
+    {
+      "index": "OpenAlex",
+      "query": "\"anthrobots\" AND (\"neurite\" OR \"neuronal gap\" OR \"neural monolayer\" OR \"scratch closure\")",
+      "filters": {},
+      "limit": 100,
+      "ids": [
+        "W4389178904",
+        "W7236628923"
+      ],
+      "batch": "citation_followup"
+    },
+    {
+      "index": "OpenAlex",
+      "query": "\"anthrobots\" AND (\"neural bridge\" OR \"wound closure\" OR \"neuronal repair\" OR \"scratch assay\")",
+      "filters": {},
+      "limit": 100,
+      "ids": [
+        "W4411085222",
+        "W4389178904",
+        "W4414900819"
+      ],
+      "batch": "citation_followup"
+    },
+    {
+      "index": "OpenAlex",
+      "query": "\"superbots\" AND (\"regrowth\" OR \"neural tissue\" OR \"neuronal sheet\")",
+      "filters": {},
+      "limit": 100,
+      "ids": [
+        "W4389178904",
+        "W2073521447"
+      ],
+      "batch": "citation_followup"
+    },
+    {
+      "index": "OpenAlex",
+      "query": "\"антроботы\" AND (\"нейронов\" OR \"регенерация\")",
+      "filters": {},
+      "limit": 100,
+      "ids": [
+        "W7114555036",
+        "W7223480900"
+      ],
+      "batch": "citation_followup"
+    },
+    {
+      "index": "OpenAlex",
+      "query": "\"antrobots\" AND (\"tejido neuronal\" OR \"reparación neuronal\")",
+      "filters": {},
+      "limit": 100,
+      "ids": [],
+      "batch": "citation_followup"
+    },
+    {
+      "index": "OpenAlex",
+      "query": "(\"anthrobots\" OR \"anthrobot\") AND (\"neuronal density\" OR \"neuronal coverage\" OR \"axon regrowth\" OR \"neurite outgrowth\" OR \"wound healing assay\")",
+      "filters": {},
+      "limit": 100,
+      "ids": [
+        "W4389178904"
+      ],
+      "batch": "citation_followup"
+    },
+    {
+      "index": "PMC",
+      "query": "(\"anthrobots\"[All Fields] OR \"anthrobot\"[All Fields] OR \"superbots\"[All Fields]) AND (\"neurite\"[All Fields] OR \"neuron density\"[All Fields] OR \"scratch assay\"[All Fields] OR \"neuronal repair\"[All Fields] OR \"neuronal sheet\"[All Fields])",
+      "limit": 50,
+      "ids": [
+        "PMC10811512"
+      ],
+      "batch": "citation_followup"
     }
   ],
   "catalog": {
@@ -1327,6 +1432,15 @@
     ],
     "ZVXnCjy8GWYJ": [
       "Effects of varying levels of dietary protein on the performance and production cost of white Pekin ducklings"
+    ],
+    "W7223480900": [
+      "КОЛЛЕКТИВНЫЙ ИНТЕЛЛЕКТ КЛЕТОК ЧЕЛОВЕКА"
+    ],
+    "W2073521447": [
+      "Embodied artificial evolution: Artificial evolutionary systems in the 21st Century"
+    ],
+    "W7114555036": [
+      "Субстанциально-эйдетическая онтология: паттерны, шаблоны, интерфейсы"
     ]
   }
 }
