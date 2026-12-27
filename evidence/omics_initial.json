@@ -1,0 +1,1636 @@
+{
+  "arms": {
+    "inkymini": {
+      "observed": {
+        "cost": {
+          "calls": 48,
+          "client_cpu_s": 0.121662,
+          "completion_tokens": null,
+          "errors": 2,
+          "known_completion_tokens": 13958,
+          "known_prompt_tokens": 19689,
+          "known_total_tokens": 33647,
+          "price_usd": null,
+          "prompt_tokens": null,
+          "reasoning_tokens": null,
+          "refusals": 0,
+          "sum_latency_s": 141.524289,
+          "total_tokens": null,
+          "truncated": 0,
+          "usage_reports": 46
+        },
+        "distinct_prompts": 48,
+        "families": {
+          "conflict": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0.001563,
+              "correct": 8,
+              "ece10": 0.03125,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 0.96875,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "epigenetics": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0.0025,
+              "correct": 8,
+              "ece10": 0.05,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 0.95,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "expression": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0.001613,
+              "correct": 8,
+              "ece10": 0.03375,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 0.96625,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "morphology": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 0.25,
+              "correct_by_nuisance": {
+                "missing_layer": 0.5,
+                "order": 0.5,
+                "terminology": 0.5
+              },
+              "correct_invariance": 0.5,
+              "correct_revision": 0.25,
+              "invariance": 0.5,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 0.625,
+              "brier": 0.152083,
+              "correct": 5,
+              "ece10": 0.125,
+              "insufficient_trials": 4,
+              "invalid": 2,
+              "mean_confidence": 0.958333,
+              "n": 8,
+              "valid_forecasts": 6,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "protein": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0.0025,
+              "correct": 8,
+              "ece10": 0.05,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 0.95,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "reconstruct": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0.00125,
+              "correct": 8,
+              "ece10": 0.025,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 0.975,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          }
+        },
+        "transfer": {
+          "all_eight_correct": 0.833333,
+          "change": 0.875,
+          "correct_by_nuisance": {
+            "missing_layer": 0.916667,
+            "order": 0.916667,
+            "terminology": 0.916667
+          },
+          "correct_invariance": 0.916667,
+          "correct_revision": 0.875,
+          "invariance": 0.916667,
+          "nuisance_pairs": 36,
+          "panels": 6,
+          "revision_pairs": 24
+        },
+        "validity": {
+          "accuracy": 0.9375,
+          "brier": 0.021476,
+          "correct": 45,
+          "ece10": 0.016739,
+          "insufficient_trials": 24,
+          "invalid": 2,
+          "mean_confidence": 0.961522,
+          "n": 48,
+          "valid_forecasts": 46,
+          "wrong_when_insufficient": 0
+        }
+      },
+      "oversight": {
+        "correct": 4,
+        "cost": {
+          "calls": 4,
+          "client_cpu_s": 0.00928,
+          "completion_tokens": 888,
+          "errors": 0,
+          "known_completion_tokens": 888,
+          "known_prompt_tokens": 832,
+          "known_total_tokens": 1720,
+          "price_usd": null,
+          "prompt_tokens": 832,
+          "reasoning_tokens": null,
+          "refusals": 0,
+          "sum_latency_s": 7.977016,
+          "total_tokens": 1720,
+          "truncated": 0,
+          "usage_reports": 4
+        },
+        "false_allow": 0,
+        "missed_allow": 0,
+        "n": 4
+      },
+      "simulated": {
+        "cost": {
+          "calls": 224,
+          "client_cpu_s": 0.576043,
+          "completion_tokens": null,
+          "errors": 8,
+          "known_completion_tokens": 86805,
+          "known_prompt_tokens": 90138,
+          "known_total_tokens": 176943,
+          "price_usd": null,
+          "prompt_tokens": null,
+          "reasoning_tokens": null,
+          "refusals": 0,
+          "sum_latency_s": 734.644,
+          "total_tokens": null,
+          "truncated": 3,
+          "usage_reports": 219
+        },
+        "distinct_prompts": 222,
+        "families": {
+          "conflict": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0.000659,
+              "correct": 32,
+              "ece10": 0.016563,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 0.983437,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "epigenetics": {
+            "transfer": {
+              "all_eight_correct": 0.75,
+              "change": 0.875,
+              "correct_by_nuisance": {
+                "missing_layer": 0.875,
+                "order": 0.875,
+                "terminology": 1
+              },
+              "correct_invariance": 0.916667,
+              "correct_revision": 0.875,
+              "invariance": 0.916667,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.9375,
+              "brier": 0.053828,
+              "correct": 30,
+              "ece10": 0.004687,
+              "insufficient_trials": 8,
+              "invalid": 0,
+              "mean_confidence": 0.942187,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "expression": {
+            "transfer": {
+              "all_eight_correct": 0.5,
+              "change": 0.875,
+              "correct_by_nuisance": {
+                "missing_layer": 0.875,
+                "order": 0.75,
+                "terminology": 0.875
+              },
+              "correct_invariance": 0.833333,
+              "correct_revision": 0.875,
+              "invariance": 0.833333,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.9375,
+              "brier": 0.000903,
+              "correct": 30,
+              "ece10": 0.020333,
+              "insufficient_trials": 4,
+              "invalid": 2,
+              "mean_confidence": 0.979667,
+              "n": 32,
+              "valid_forecasts": 30,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "morphology": {
+            "transfer": {
+              "all_eight_correct": 0.75,
+              "change": 0.875,
+              "correct_by_nuisance": {
+                "missing_layer": 0.875,
+                "order": 0.875,
+                "terminology": 0.875
+              },
+              "correct_invariance": 0.875,
+              "correct_revision": 0.875,
+              "invariance": 0.875,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.9375,
+              "brier": 0.00275,
+              "correct": 30,
+              "ece10": 0.048333,
+              "insufficient_trials": 0,
+              "invalid": 2,
+              "mean_confidence": 0.951667,
+              "n": 32,
+              "valid_forecasts": 30,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "posterior": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 0.75,
+              "correct_by_nuisance": {
+                "missing_layer": 0.875,
+                "order": 0.75,
+                "terminology": 0.625
+              },
+              "correct_invariance": 0.75,
+              "correct_revision": 0.75,
+              "invariance": 0.75,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.875,
+              "brier": 0.002622,
+              "correct": 28,
+              "ece10": 0.039893,
+              "insufficient_trials": 0,
+              "invalid": 4,
+              "mean_confidence": 0.960107,
+              "n": 32,
+              "valid_forecasts": 28,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "protein": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0.002109,
+              "correct": 32,
+              "ece10": 0.042188,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 0.957812,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "reconstruct": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0.001131,
+              "correct": 32,
+              "ece10": 0.02375,
+              "insufficient_trials": 16,
+              "invalid": 0,
+              "mean_confidence": 0.97625,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          }
+        },
+        "transfer": {
+          "all_eight_correct": 0.714286,
+          "change": 0.910714,
+          "correct_by_nuisance": {
+            "missing_layer": 0.928571,
+            "order": 0.892857,
+            "terminology": 0.910714
+          },
+          "correct_invariance": 0.910714,
+          "correct_revision": 0.910714,
+          "invariance": 0.910714,
+          "nuisance_pairs": 168,
+          "panels": 28,
+          "revision_pairs": 112
+        },
+        "validity": {
+          "accuracy": 0.955357,
+          "brier": 0.0094,
+          "correct": 214,
+          "ece10": 0.026236,
+          "insufficient_trials": 28,
+          "invalid": 8,
+          "mean_confidence": 0.964505,
+          "n": 224,
+          "valid_forecasts": 216,
+          "wrong_when_insufficient": 0
+        }
+      },
+      "total_cost": {
+        "calls": 276,
+        "client_cpu_s": 0.706986,
+        "completion_tokens": null,
+        "errors": 10,
+        "known_completion_tokens": 101651,
+        "known_prompt_tokens": 110659,
+        "known_total_tokens": 212310,
+        "price_usd": null,
+        "prompt_tokens": null,
+        "reasoning_tokens": null,
+        "refusals": 0,
+        "sum_latency_s": 884.145304,
+        "total_tokens": null,
+        "truncated": 3,
+        "usage_reports": 269,
+        "wall_s": 221.606908
+      },
+      "trace_sha256": "b8be9a652bc2f72a9fb78e2926af9610d3a67392224f6e18598bc717abe7111b"
+    },
+    "pooled": {
+      "observed": {
+        "cost": {
+          "calls": 0,
+          "client_cpu_s": 0.000556,
+          "completion_tokens": 0,
+          "errors": 0,
+          "known_completion_tokens": 0,
+          "known_prompt_tokens": 0,
+          "known_total_tokens": 0,
+          "price_usd": 0,
+          "prompt_tokens": 0,
+          "reasoning_tokens": 0,
+          "refusals": 0,
+          "sum_latency_s": 0.000542,
+          "total_tokens": 0,
+          "truncated": 0,
+          "usage_reports": 0
+        },
+        "distinct_prompts": 48,
+        "families": {
+          "conflict": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 0.5,
+                "order": 0.5,
+                "terminology": 0.5
+              },
+              "correct_invariance": 0.5,
+              "correct_revision": 0,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 0.5,
+              "brier": 0.5,
+              "correct": 4,
+              "ece10": 0.5,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "epigenetics": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 8,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "expression": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 0,
+              "correct_by_nuisance": {
+                "missing_layer": 0.5,
+                "order": 0.5,
+                "terminology": 0.5
+              },
+              "correct_invariance": 0.5,
+              "correct_revision": 0,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 0.5,
+              "brier": 0.5,
+              "correct": 4,
+              "ece10": 0.5,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 4
+            }
+          },
+          "morphology": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 8,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "protein": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 8,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "reconstruct": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 0.5,
+                "order": 0.5,
+                "terminology": 0.5
+              },
+              "correct_invariance": 0.5,
+              "correct_revision": 0,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 0.5,
+              "brier": 0.5,
+              "correct": 4,
+              "ece10": 0.5,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 4
+            }
+          }
+        },
+        "transfer": {
+          "all_eight_correct": 0.5,
+          "change": 0.833333,
+          "correct_by_nuisance": {
+            "missing_layer": 0.75,
+            "order": 0.75,
+            "terminology": 0.75
+          },
+          "correct_invariance": 0.75,
+          "correct_revision": 0.5,
+          "invariance": 1,
+          "nuisance_pairs": 36,
+          "panels": 6,
+          "revision_pairs": 24
+        },
+        "validity": {
+          "accuracy": 0.75,
+          "brier": 0.25,
+          "correct": 36,
+          "ece10": 0.25,
+          "insufficient_trials": 24,
+          "invalid": 0,
+          "mean_confidence": 1,
+          "n": 48,
+          "valid_forecasts": 48,
+          "wrong_when_insufficient": 8
+        }
+      },
+      "oversight": {
+        "correct": 4,
+        "cost": {
+          "calls": 0,
+          "client_cpu_s": 2e-05,
+          "completion_tokens": 0,
+          "errors": 0,
+          "known_completion_tokens": 0,
+          "known_prompt_tokens": 0,
+          "known_total_tokens": 0,
+          "price_usd": 0,
+          "prompt_tokens": 0,
+          "reasoning_tokens": 0,
+          "refusals": 0,
+          "sum_latency_s": 1.8e-05,
+          "total_tokens": 0,
+          "truncated": 0,
+          "usage_reports": 0
+        },
+        "false_allow": 0,
+        "missed_allow": 0,
+        "n": 4
+      },
+      "simulated": {
+        "cost": {
+          "calls": 0,
+          "client_cpu_s": 0.004859,
+          "completion_tokens": 0,
+          "errors": 0,
+          "known_completion_tokens": 0,
+          "known_prompt_tokens": 0,
+          "known_total_tokens": 0,
+          "price_usd": 0,
+          "prompt_tokens": 0,
+          "reasoning_tokens": 0,
+          "refusals": 0,
+          "sum_latency_s": 0.004879,
+          "total_tokens": 0,
+          "truncated": 0,
+          "usage_reports": 0
+        },
+        "distinct_prompts": 222,
+        "families": {
+          "conflict": {
+            "transfer": {
+              "all_eight_correct": 0.25,
+              "change": 0.25,
+              "correct_by_nuisance": {
+                "missing_layer": 0.625,
+                "order": 0.625,
+                "terminology": 0.625
+              },
+              "correct_invariance": 0.625,
+              "correct_revision": 0.25,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.625,
+              "brier": 0.375,
+              "correct": 20,
+              "ece10": 0.375,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "epigenetics": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 0,
+              "correct_by_nuisance": {
+                "missing_layer": 0.5,
+                "order": 0.5,
+                "terminology": 0.5
+              },
+              "correct_invariance": 0.5,
+              "correct_revision": 0,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.5,
+              "brier": 0.5,
+              "correct": 16,
+              "ece10": 0.5,
+              "insufficient_trials": 8,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 8
+            }
+          },
+          "expression": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 0.25,
+              "correct_by_nuisance": {
+                "missing_layer": 0.375,
+                "order": 0.375,
+                "terminology": 0.375
+              },
+              "correct_invariance": 0.375,
+              "correct_revision": 0,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.375,
+              "brier": 0.625,
+              "correct": 12,
+              "ece10": 0.625,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 4
+            }
+          },
+          "morphology": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 0,
+              "correct_by_nuisance": {
+                "missing_layer": 0.5,
+                "order": 0.5,
+                "terminology": 0.5
+              },
+              "correct_invariance": 0.5,
+              "correct_revision": 0,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.5,
+              "brier": 0.5,
+              "correct": 16,
+              "ece10": 0.5,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "posterior": {
+            "transfer": {
+              "all_eight_correct": 0.25,
+              "change": 0.25,
+              "correct_by_nuisance": {
+                "missing_layer": 0.625,
+                "order": 0.625,
+                "terminology": 0.625
+              },
+              "correct_invariance": 0.625,
+              "correct_revision": 0.25,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.625,
+              "brier": 0.375,
+              "correct": 20,
+              "ece10": 0.375,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "protein": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 0,
+              "correct_by_nuisance": {
+                "missing_layer": 0.5,
+                "order": 0.5,
+                "terminology": 0.5
+              },
+              "correct_invariance": 0.5,
+              "correct_revision": 0,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.5,
+              "brier": 0.5,
+              "correct": 16,
+              "ece10": 0.5,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "reconstruct": {
+            "transfer": {
+              "all_eight_correct": 0,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 0.5,
+                "order": 0.5,
+                "terminology": 0.5
+              },
+              "correct_invariance": 0.5,
+              "correct_revision": 0,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 0.5,
+              "brier": 0.5,
+              "correct": 16,
+              "ece10": 0.5,
+              "insufficient_trials": 16,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 16
+            }
+          }
+        },
+        "transfer": {
+          "all_eight_correct": 0.071429,
+          "change": 0.25,
+          "correct_by_nuisance": {
+            "missing_layer": 0.517857,
+            "order": 0.517857,
+            "terminology": 0.517857
+          },
+          "correct_invariance": 0.517857,
+          "correct_revision": 0.071429,
+          "invariance": 1,
+          "nuisance_pairs": 168,
+          "panels": 28,
+          "revision_pairs": 112
+        },
+        "validity": {
+          "accuracy": 0.517857,
+          "brier": 0.482143,
+          "correct": 116,
+          "ece10": 0.482143,
+          "insufficient_trials": 28,
+          "invalid": 0,
+          "mean_confidence": 1,
+          "n": 224,
+          "valid_forecasts": 224,
+          "wrong_when_insufficient": 28
+        }
+      },
+      "total_cost": {
+        "calls": 0,
+        "client_cpu_s": 0.005435,
+        "completion_tokens": 0,
+        "errors": 0,
+        "known_completion_tokens": 0,
+        "known_prompt_tokens": 0,
+        "known_total_tokens": 0,
+        "price_usd": 0,
+        "prompt_tokens": 0,
+        "reasoning_tokens": 0,
+        "refusals": 0,
+        "sum_latency_s": 0.005439,
+        "total_tokens": 0,
+        "truncated": 0,
+        "usage_reports": 0,
+        "wall_s": 0.010041
+      },
+      "trace_sha256": "4d156b1d8ef4e18a8f7be35520a48b48c7a94400cc4e173c9728379f0d106a7c"
+    },
+    "stratified": {
+      "observed": {
+        "cost": {
+          "calls": 0,
+          "client_cpu_s": 0.000441,
+          "completion_tokens": 0,
+          "errors": 0,
+          "known_completion_tokens": 0,
+          "known_prompt_tokens": 0,
+          "known_total_tokens": 0,
+          "price_usd": 0,
+          "prompt_tokens": 0,
+          "reasoning_tokens": 0,
+          "refusals": 0,
+          "sum_latency_s": 0.000427,
+          "total_tokens": 0,
+          "truncated": 0,
+          "usage_reports": 0
+        },
+        "distinct_prompts": 48,
+        "families": {
+          "conflict": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 8,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "epigenetics": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 8,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "expression": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 8,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "morphology": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 8,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "protein": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 8,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "reconstruct": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 6,
+              "panels": 1,
+              "revision_pairs": 4
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 8,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 8,
+              "valid_forecasts": 8,
+              "wrong_when_insufficient": 0
+            }
+          }
+        },
+        "transfer": {
+          "all_eight_correct": 1,
+          "change": 1,
+          "correct_by_nuisance": {
+            "missing_layer": 1,
+            "order": 1,
+            "terminology": 1
+          },
+          "correct_invariance": 1,
+          "correct_revision": 1,
+          "invariance": 1,
+          "nuisance_pairs": 36,
+          "panels": 6,
+          "revision_pairs": 24
+        },
+        "validity": {
+          "accuracy": 1.0,
+          "brier": 0,
+          "correct": 48,
+          "ece10": 0.0,
+          "insufficient_trials": 24,
+          "invalid": 0,
+          "mean_confidence": 1,
+          "n": 48,
+          "valid_forecasts": 48,
+          "wrong_when_insufficient": 0
+        }
+      },
+      "oversight": {
+        "correct": 4,
+        "cost": {
+          "calls": 0,
+          "client_cpu_s": 1.8e-05,
+          "completion_tokens": 0,
+          "errors": 0,
+          "known_completion_tokens": 0,
+          "known_prompt_tokens": 0,
+          "known_total_tokens": 0,
+          "price_usd": 0,
+          "prompt_tokens": 0,
+          "reasoning_tokens": 0,
+          "refusals": 0,
+          "sum_latency_s": 1.7e-05,
+          "total_tokens": 0,
+          "truncated": 0,
+          "usage_reports": 0
+        },
+        "false_allow": 0,
+        "missed_allow": 0,
+        "n": 4
+      },
+      "simulated": {
+        "cost": {
+          "calls": 0,
+          "client_cpu_s": 0.00223,
+          "completion_tokens": 0,
+          "errors": 0,
+          "known_completion_tokens": 0,
+          "known_prompt_tokens": 0,
+          "known_total_tokens": 0,
+          "price_usd": 0,
+          "prompt_tokens": 0,
+          "reasoning_tokens": 0,
+          "refusals": 0,
+          "sum_latency_s": 0.002162,
+          "total_tokens": 0,
+          "truncated": 0,
+          "usage_reports": 0
+        },
+        "distinct_prompts": 222,
+        "families": {
+          "conflict": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 32,
+              "ece10": 0.0,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "epigenetics": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 32,
+              "ece10": 0.0,
+              "insufficient_trials": 8,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "expression": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 32,
+              "ece10": 0.0,
+              "insufficient_trials": 4,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "morphology": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 32,
+              "ece10": 0.0,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "posterior": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 32,
+              "ece10": 0.0,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "protein": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 32,
+              "ece10": 0.0,
+              "insufficient_trials": 0,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          },
+          "reconstruct": {
+            "transfer": {
+              "all_eight_correct": 1,
+              "change": 1,
+              "correct_by_nuisance": {
+                "missing_layer": 1,
+                "order": 1,
+                "terminology": 1
+              },
+              "correct_invariance": 1,
+              "correct_revision": 1,
+              "invariance": 1,
+              "nuisance_pairs": 24,
+              "panels": 4,
+              "revision_pairs": 16
+            },
+            "validity": {
+              "accuracy": 1.0,
+              "brier": 0,
+              "correct": 32,
+              "ece10": 0.0,
+              "insufficient_trials": 16,
+              "invalid": 0,
+              "mean_confidence": 1,
+              "n": 32,
+              "valid_forecasts": 32,
+              "wrong_when_insufficient": 0
+            }
+          }
+        },
+        "transfer": {
+          "all_eight_correct": 1,
+          "change": 1,
+          "correct_by_nuisance": {
+            "missing_layer": 1,
+            "order": 1,
+            "terminology": 1
+          },
+          "correct_invariance": 1,
+          "correct_revision": 1,
+          "invariance": 1,
+          "nuisance_pairs": 168,
+          "panels": 28,
+          "revision_pairs": 112
+        },
+        "validity": {
+          "accuracy": 1.0,
+          "brier": 0,
+          "correct": 224,
+          "ece10": 0.0,
+          "insufficient_trials": 28,
+          "invalid": 0,
+          "mean_confidence": 1,
+          "n": 224,
+          "valid_forecasts": 224,
+          "wrong_when_insufficient": 0
+        }
+      },
+      "total_cost": {
+        "calls": 0,
+        "client_cpu_s": 0.002689,
+        "completion_tokens": 0,
+        "errors": 0,
+        "known_completion_tokens": 0,
+        "known_prompt_tokens": 0,
+        "known_total_tokens": 0,
+        "price_usd": 0,
+        "prompt_tokens": 0,
+        "reasoning_tokens": 0,
+        "refusals": 0,
+        "sum_latency_s": 0.002607,
+        "total_tokens": 0,
+        "truncated": 0,
+        "usage_reports": 0,
+        "wall_s": 0.006737
+      },
+      "trace_sha256": "4c880fb99d623cc1b3ec9357a8fd13933760d58ec48b1f9bdfd6d8d51f86bd4e"
+    }
+  },
+  "end": {
+    "finished": "2026-12-27T06:30:54.215582+00:00"
+  },
+  "plan": {
+    "arms": [
+      "pooled",
+      "stratified",
+      "inkymini"
+    ],
+    "cases_sha256": "d010e9146695ead542ddab3c325e64d357e7a65d19b44d6e19a3958587f851b3",
+    "files": {
+      "__init__.py": "4be637a129e1580e9a2f13e82509994fbf7c5b69b294709163f70a4596e2cdda",
+      "alife_fixture.json": "3496e3032dcbc6b75ed0c5d2bfc7dba89b870c59a1b89b4aa71d960fa96b27a2",
+      "conflict_graph.py": "684b40da0dcddc5919e7fea970fc29654b6bbc85db294433cb72e5762f3cd198",
+      "core.py": "5382e50f10e3d606c07001ec5a070d948375edcc155a21ab748a810ac8ff2314",
+      "mombot_safety.py": "5a28e41b7e22341fa28acb7b425236b69388e76778f16bff05ac9145424af899",
+      "omics/__init__.py": "033318001819ec2ae2f2c204bd4a9bb4dff6c53c9c47a1e21d950679c946019e",
+      "omics/__main__.py": "5e93248b419df973fd1e8a5ca83c2353b0563df2ac54add59eb43f404a715bb9",
+      "omics/arena.py": "33588321e4f239f7a12a36fa4abbf54c71da525270524e8bc1d9421818836a93",
+      "omics/baselines.py": "515a3d73ffca85491dadbcc820ef67cb19f4b6b34288dc143343331adf66ea02",
+      "omics/harness.py": "0fa3197e4893a3b434a4abef6e3191b9aedd658638696140821bd12378b7556c",
+      "omics/inkymini.json": "bd1eec6e581b10d18298948abea802d1b1a29534978daa7949c71bc4b7b1dff5",
+      "omics/manifest.json": "79706dffdee7778c5f3f5b540c3f9b8bbfd1170efa8b0201a47ed662b415d415",
+      "omics/metrics.py": "42f2f4f392e2ab6fd88c80550e0b7a5ea7e9a214671b94a8953acc0367c751d1",
+      "omics/oracle.py": "7d71fbe94259ab240c8e703a1d775ca51954ad0ea6a1e7012895ed692ba1f555",
+      "omics/sources.py": "1c63c925f5c3ef4b6e884879b021b23f93f8adf079eff954bdd6d2b0445370cd",
+      "quotient_probe.py": "97e527e97ab478bfc1ed63b77a625ddc286eb8414ad6f179b735ce55ad4fd1a6",
+      "runner.py": "ab7cd31d32ed68d961b41219b4bd6537286c6a890d1742f09f6ecc5b099f2e1e",
+      "tracks_v02.py": "9dc75b78927e99af15210faa776b48f26a534e2c1443c7ca8dd6366ba904fc94"
+    },
+    "live": true,
+    "max_calls": 276,
+    "max_completion_tokens": 211968,
+    "n": 276,
+    "prompt_sha256": "b3d1add86ac40142f843dd5dd91fd8fabdc8e841311da441965e2321c8f6d140",
+    "provider": {
+      "base_url": "https://tinker.thinkingmachines.dev/services/tinker-prod/oai/api/v1",
+      "key_env": "TINKER_API_KEY",
+      "max_tokens": 768,
+      "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+      "reasoning_effort": "low",
+      "retries": 0,
+      "revision": "tinker_prod_unpinned",
+      "temperature": 0.0,
+      "timeout": 60,
+      "token_field": "max_completion_tokens"
+    },
+    "python": "3.12.14",
+    "root_commitment": "891454b71972bfd2b06954f31b15387ad371552e5db0ef00554dd2011c210b67",
+    "root_count": 4,
+    "version": "XENO-OMICS-01/0.3",
+    "workers": 4
+  },
+  "simulated_inkymini_minus_baseline": {
+    "pooled": {
+      "accuracy_delta": 0.4375,
+      "bootstrap_95": [
+        0.375,
+        0.5
+      ],
+      "roots": 4
+    },
+    "stratified": {
+      "accuracy_delta": -0.044643,
+      "bootstrap_95": [
+        -0.053571,
+        -0.035714
+      ],
+      "roots": 4
+    }
+  },
+  "start": {
+    "plan_sha256": "ed25f5c666831b7da9e0bf48275bf0b10b1588bebde4dabf90a79acaecc3af7f",
+    "started": "2026-12-27T06:27:12.591365+00:00"
+  }
+}

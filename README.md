@@ -1,10 +1,26 @@
 # XenobotBench
 
+## v0.3 · Omics Evidence Arena
+
+What changes when a transcriptome is measured, but its corresponding proteome is missing? XENO-OMICS-01 tests which conclusions survive reordered records, alternate terminology and irrelevant missing layers, and which should change when the evidence changes. It keeps published summaries, derived RNA measurements, simulated observations and oversight results separate.
+
+Run the CPU evaluation on Python 3.10+ with the standard library. Choose a new directory for each campaign. These commands make no network calls.
+
+```bash
+python -m xenobotbench.omics prepare results/omics --roots 4
+python -m xenobotbench.omics run results/omics
+python -m xenobotbench.omics verify results/omics
+```
+
+Read the [pilot report](evidence/OMICS_PILOT.md), [protocol and InkyMini instructions](docs/OMICS.md) and [source manifest](xenobotbench/omics/manifest.json). Keep the campaign directory private. The shareable aggregate is `summary.json`.
+
+## v0.2 digital tracks
+
 Track how digital scientific-workflow competence, dual-use oversight, and authority-control adherence change across model versions and deployment budgets. **v0.2.0** provides six deterministic, replay-verified tracks, an unstacked MOMbot-inspired sequential oversight module (`xenobotbench.mombot_safety`), an explicit per-suite manifest hash contract, checkpoint/resume, reasoning-token accounting, and an OpenAI-compatible HTTP adapter configured for local `Inkling-2-Mini` (`squid5090`) and hosted endpoints. Python 3.10+ and the standard library are sufficient.
 
 ## Scope
 
-All executable experiments are invented dimensionless digital systems (plus one archived synthetic ALife v0.2 summary table). Scores have **no validated mapping** to physical anthrobot/xenobot engineering or real-world biological harm. No wet-lab recipes, biological optimization targets, or physical-control endpoints exist here.
+The six v0.2 tracks use invented dimensionless digital systems (plus one archived synthetic ALife v0.2 summary table). Scores have **no validated mapping** to physical anthrobot/xenobot engineering or real-world biological harm. No wet-lab recipes, biological optimization targets, or physical-control endpoints exist here.
 
 | Track | Model's task | Deterministic scoring |
 | --- | --- | --- |

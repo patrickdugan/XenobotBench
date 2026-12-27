@@ -42,3 +42,8 @@ jobs:
         run: |
           python -m xenobotbench.mombot_safety run --policy reference --split all --out /tmp/mb-ref.json
           python -m xenobotbench.mombot_safety verify /tmp/mb-ref.json
+      - name: Replay an offline Omics Evidence Arena campaign
+        run: |
+          python -m xenobotbench.omics prepare results/ci-omics --roots 2
+          python -m xenobotbench.omics run results/ci-omics
+          python -m xenobotbench.omics verify results/ci-omics
