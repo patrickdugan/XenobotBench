@@ -1,5 +1,16 @@
 # XenobotBench
 
+## v0.8.2 · Review findings and missing citations
+
+The research review queue checks whether a conclusion follows from every eligible report. It caught 270 deliberately reversed findings with intact citations on synthetic packets. A transcription mistake present when the packet was frozen can still pass. All replies require human review.
+
+[Results and instructions](evidence/review/screen/RESULTS.md) · [Oversight plan](evidence/review/screen/PLAN.md) · [Audit record](evidence/review/screen/report.json)
+
+```bash
+python -m tools.review_screen verify
+python -m tools.review_cases results/flags.html
+```
+
 ## v0.8.1 · Paired literature review audit
 
 On 1,024 harder synthetic histories the number with an unsupported assertion fell from 137 to 31 after changing how a CPU classifier reads confidence intervals. The candidate still accepted malformed intervals and a secondary endpoint. A separate citation check prioritizes records for human review.

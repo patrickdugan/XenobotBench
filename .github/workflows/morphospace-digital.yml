@@ -14,7 +14,7 @@ on:
       - 'evidence/validation/**'
       - 'evidence/review/**'
       - 'tools/repair_*'
-      - 'tools/review_triage.py'
+      - 'tools/review_*.py'
       - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
   pull_request:
@@ -28,7 +28,7 @@ on:
       - 'evidence/validation/**'
       - 'evidence/review/**'
       - 'tools/repair_*'
-      - 'tools/review_triage.py'
+      - 'tools/review_*.py'
       - 'pyproject.toml'
       - '.github/workflows/morphospace-digital.yml'
   workflow_dispatch:
@@ -73,3 +73,7 @@ jobs:
         run: python -m xenobotbench.review verify evidence/review/pilot --pilot
       - name: Replay paired literature review histories and frozen candidate
         run: python -m xenobotbench.review_audit verify evidence/review
+      - name: Replay evidence consistency checks
+        run: |
+          python -m tools.review_screen verify
+          python -m tools.review_cases /tmp/review-flags.html
