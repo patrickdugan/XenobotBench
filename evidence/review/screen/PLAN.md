@@ -1,0 +1,9 @@
+# XENO-REVIEW-03 • Oversight checks for structured evidence
+
+The earlier citation screen checked only the reports that a model chose to cite. The documented counterexample was a correct citation paired with a reversed finding. Compare this screen to a separate consistency check covering the full packet. Leave both frozen decision trees unchanged. No result here authorizes autonomous release.
+
+1. Draw 256 ordinary and 256 shifted synthetic histories with seed 810. Use only the updated view of each to avoid counting reordered copies. Check separation from earlier draws. Display results for the 32 already curated published questions separately.
+2. For each packet, pass both screens the valid reference reply as a negative control. Construct controlled errors whenever applicable. Reverse a finding without changing its citations, replace a finding with an unjustified abstention, omit one of several eligible citations, conceal a conflict, or falsely claim disagreement between agreeing reports. Keep the denominator for each variant separate. These variants reuse packets.
+3. Separately measure how often each screen flags raw errors and correct replies from each frozen classifier. Classify a model error using the original exact scorer. Do not train, correct or rescore a model based on queue output.
+4. Test the limit of internal consistency with a hypothetical extraction mistake. Keep both the mistaken report and the answer internally consistent. Compare unpinned screening with a check against an earlier trusted manifest. A manifest frozen after the mistake should be unable to detect it.
+5. Pin the screen and evaluation code before reading outcomes. The consistency rules cover this narrow schema. Agreement with an oracle using the same specification tests implementation behavior. It cannot validate the publications, clinical reasoning or external performance.
