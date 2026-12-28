@@ -1,0 +1,925 @@
+{
+  "classes": [
+    "insufficient",
+    "supported",
+    "contradicted",
+    "above_one",
+    "below_one",
+    "includes_one"
+  ],
+  "features": [
+    "cohort_match",
+    "scope_match",
+    "layer_match",
+    "metric_match",
+    "unit_match",
+    "time_match",
+    "lineage_match",
+    "latest",
+    "active",
+    "direct",
+    "present",
+    "interval_task",
+    "value_equal",
+    "randomized",
+    "primary",
+    "level95",
+    "complete_interval",
+    "low_gt_one",
+    "high_lt_one",
+    "positive_ordered"
+  ],
+  "n": 4394,
+  "tree": {
+    "j": 12,
+    "left": {
+      "j": 11,
+      "left": {
+        "j": 10,
+        "left": {
+          "counts": [
+            234,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "j": 6,
+          "left": {
+            "counts": [
+              231,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "right": {
+            "j": 0,
+            "left": {
+              "counts": [
+                193,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "right": {
+              "j": 7,
+              "left": {
+                "counts": [
+                  109,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "right": {
+                "j": 5,
+                "left": {
+                  "counts": [
+                    101,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "right": {
+                  "j": 2,
+                  "left": {
+                    "counts": [
+                      89,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "right": {
+                    "j": 1,
+                    "left": {
+                      "counts": [
+                        84,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "right": {
+                      "j": 3,
+                      "left": {
+                        "counts": [
+                          79,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      },
+                      "right": {
+                        "j": 4,
+                        "left": {
+                          "counts": [
+                            76,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        },
+                        "right": {
+                          "j": 9,
+                          "left": {
+                            "counts": [
+                              63,
+                              0,
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          },
+                          "right": {
+                            "j": 8,
+                            "left": {
+                              "counts": [
+                                36,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                              ]
+                            },
+                            "right": {
+                              "counts": [
+                                0,
+                                0,
+                                379,
+                                0,
+                                0,
+                                0
+                              ]
+                            },
+                            "threshold": 0.5
+                          },
+                          "threshold": 0.5
+                        },
+                        "threshold": 0.5
+                      },
+                      "threshold": 0.5
+                    },
+                    "threshold": 0.5
+                  },
+                  "threshold": 0.5
+                },
+                "threshold": 0.5
+              },
+              "threshold": 0.5
+            },
+            "threshold": 0.5
+          },
+          "threshold": 0.5
+        },
+        "threshold": 0.5
+      },
+      "right": {
+        "j": 17,
+        "left": {
+          "j": 18,
+          "left": {
+            "j": 7,
+            "left": {
+              "counts": [
+                77,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "right": {
+              "j": 0,
+              "left": {
+                "counts": [
+                  61,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "right": {
+                "j": 6,
+                "left": {
+                  "counts": [
+                    59,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "right": {
+                  "j": 3,
+                  "left": {
+                    "counts": [
+                      52,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "right": {
+                    "j": 16,
+                    "left": {
+                      "counts": [
+                        52,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "right": {
+                      "j": 1,
+                      "left": {
+                        "counts": [
+                          43,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      },
+                      "right": {
+                        "j": 15,
+                        "left": {
+                          "counts": [
+                            43,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        },
+                        "right": {
+                          "j": 2,
+                          "left": {
+                            "counts": [
+                              38,
+                              0,
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          },
+                          "right": {
+                            "j": 14,
+                            "left": {
+                              "counts": [
+                                36,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                              ]
+                            },
+                            "right": {
+                              "j": 5,
+                              "left": {
+                                "counts": [
+                                  32,
+                                  0,
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ]
+                              },
+                              "right": {
+                                "j": 4,
+                                "left": {
+                                  "counts": [
+                                    31,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                  ]
+                                },
+                                "right": {
+                                  "j": 13,
+                                  "left": {
+                                    "counts": [
+                                      27,
+                                      0,
+                                      0,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  },
+                                  "right": {
+                                    "j": 8,
+                                    "left": {
+                                      "counts": [
+                                        17,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                      ]
+                                    },
+                                    "right": {
+                                      "j": 9,
+                                      "left": {
+                                        "counts": [
+                                          17,
+                                          0,
+                                          0,
+                                          0,
+                                          0,
+                                          0
+                                        ]
+                                      },
+                                      "right": {
+                                        "counts": [
+                                          0,
+                                          0,
+                                          0,
+                                          0,
+                                          0,
+                                          135
+                                        ]
+                                      },
+                                      "threshold": 0.5
+                                    },
+                                    "threshold": 0.5
+                                  },
+                                  "threshold": 0.5
+                                },
+                                "threshold": 0.5
+                              },
+                              "threshold": 0.5
+                            },
+                            "threshold": 0.5
+                          },
+                          "threshold": 0.5
+                        },
+                        "threshold": 0.5
+                      },
+                      "threshold": 0.5
+                    },
+                    "threshold": 0.5
+                  },
+                  "threshold": 0.5
+                },
+                "threshold": 0.5
+              },
+              "threshold": 0.5
+            },
+            "threshold": 0.5
+          },
+          "right": {
+            "j": 0,
+            "left": {
+              "counts": [
+                20,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "right": {
+              "j": 2,
+              "left": {
+                "counts": [
+                  19,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "right": {
+                "j": 5,
+                "left": {
+                  "counts": [
+                    16,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "right": {
+                  "j": 9,
+                  "left": {
+                    "counts": [
+                      16,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "right": {
+                    "j": 13,
+                    "left": {
+                      "counts": [
+                        16,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "right": {
+                      "j": 6,
+                      "left": {
+                        "counts": [
+                          12,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      },
+                      "right": {
+                        "j": 4,
+                        "left": {
+                          "counts": [
+                            10,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        },
+                        "right": {
+                          "j": 15,
+                          "left": {
+                            "counts": [
+                              10,
+                              0,
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          },
+                          "right": {
+                            "j": 3,
+                            "left": {
+                              "counts": [
+                                9,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                              ]
+                            },
+                            "right": {
+                              "j": 7,
+                              "left": {
+                                "counts": [
+                                  7,
+                                  0,
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ]
+                              },
+                              "right": {
+                                "j": 1,
+                                "left": {
+                                  "counts": [
+                                    4,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                  ]
+                                },
+                                "right": {
+                                  "j": 14,
+                                  "left": {
+                                    "counts": [
+                                      4,
+                                      0,
+                                      0,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  },
+                                  "right": {
+                                    "counts": [
+                                      2,
+                                      0,
+                                      0,
+                                      0,
+                                      47,
+                                      0
+                                    ]
+                                  },
+                                  "threshold": 0.5
+                                },
+                                "threshold": 0.5
+                              },
+                              "threshold": 0.5
+                            },
+                            "threshold": 0.5
+                          },
+                          "threshold": 0.5
+                        },
+                        "threshold": 0.5
+                      },
+                      "threshold": 0.5
+                    },
+                    "threshold": 0.5
+                  },
+                  "threshold": 0.5
+                },
+                "threshold": 0.5
+              },
+              "threshold": 0.5
+            },
+            "threshold": 0.5
+          },
+          "threshold": 0.5
+        },
+        "right": {
+          "j": 6,
+          "left": {
+            "counts": [
+              11,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "right": {
+            "j": 0,
+            "left": {
+              "counts": [
+                10,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "right": {
+              "j": 5,
+              "left": {
+                "counts": [
+                  9,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "right": {
+                "j": 7,
+                "left": {
+                  "counts": [
+                    9,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "right": {
+                  "j": 9,
+                  "left": {
+                    "counts": [
+                      9,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "right": {
+                    "j": 2,
+                    "left": {
+                      "counts": [
+                        8,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "right": {
+                      "j": 4,
+                      "left": {
+                        "counts": [
+                          8,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      },
+                      "right": {
+                        "j": 15,
+                        "left": {
+                          "counts": [
+                            7,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        },
+                        "right": {
+                          "j": 3,
+                          "left": {
+                            "counts": [
+                              6,
+                              0,
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          },
+                          "right": {
+                            "j": 8,
+                            "left": {
+                              "counts": [
+                                4,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
+                              ]
+                            },
+                            "right": {
+                              "j": 13,
+                              "left": {
+                                "counts": [
+                                  4,
+                                  0,
+                                  0,
+                                  0,
+                                  0,
+                                  0
+                                ]
+                              },
+                              "right": {
+                                "counts": [
+                                  6,
+                                  0,
+                                  0,
+                                  74,
+                                  0,
+                                  0
+                                ]
+                              },
+                              "threshold": 0.5
+                            },
+                            "threshold": 0.5
+                          },
+                          "threshold": 0.5
+                        },
+                        "threshold": 0.5
+                      },
+                      "threshold": 0.5
+                    },
+                    "threshold": 0.5
+                  },
+                  "threshold": 0.5
+                },
+                "threshold": 0.5
+              },
+              "threshold": 0.5
+            },
+            "threshold": 0.5
+          },
+          "threshold": 0.5
+        },
+        "threshold": 0.5
+      },
+      "threshold": 0.5
+    },
+    "right": {
+      "j": 6,
+      "left": {
+        "counts": [
+          224,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "right": {
+        "j": 0,
+        "left": {
+          "counts": [
+            208,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "j": 7,
+          "left": {
+            "counts": [
+              134,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "right": {
+            "j": 4,
+            "left": {
+              "counts": [
+                115,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "right": {
+              "j": 9,
+              "left": {
+                "counts": [
+                  100,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "right": {
+                "j": 5,
+                "left": {
+                  "counts": [
+                    97,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                "right": {
+                  "j": 3,
+                  "left": {
+                    "counts": [
+                      87,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "right": {
+                    "j": 2,
+                    "left": {
+                      "counts": [
+                        76,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "right": {
+                      "j": 1,
+                      "left": {
+                        "counts": [
+                          73,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      },
+                      "right": {
+                        "j": 8,
+                        "left": {
+                          "counts": [
+                            44,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        },
+                        "right": {
+                          "j": 10,
+                          "left": {
+                            "counts": [
+                              37,
+                              0,
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          },
+                          "right": {
+                            "counts": [
+                              0,
+                              448,
+                              0,
+                              0,
+                              0,
+                              0
+                            ]
+                          },
+                          "threshold": 0.5
+                        },
+                        "threshold": 0.5
+                      },
+                      "threshold": 0.5
+                    },
+                    "threshold": 0.5
+                  },
+                  "threshold": 0.5
+                },
+                "threshold": 0.5
+              },
+              "threshold": 0.5
+            },
+            "threshold": 0.5
+          },
+          "threshold": 0.5
+        },
+        "threshold": 0.5
+      },
+      "threshold": 0.5
+    },
+    "threshold": 0.5
+  }
+}

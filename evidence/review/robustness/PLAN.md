@@ -1,0 +1,11 @@
+# XENO-REVIEW-02 • Frozen comparison plan
+
+The v0.8 pilot had 9 test and 35 shifted errors. All involved intervals. Its published panel and ESCAPE error are known. Any replay there is a regression check only. No new biological or human data enter this comparison.
+
+Keep the [v0.8 checkpoint](../pilot/reference/model.json) unchanged. Fit one candidate on the same 640 seed-808 synthetic training histories and initial and updated views. Keep the CART algorithm, row targets, feature count, aggregation and confidence heuristic unchanged. Replace the three raw numbers with flags for lower bound above one, upper bound below one and a valid ordered positive interval. An interval touching one satisfies neither strict bound test. Train with per-report labels only. Lock the candidate, code and plan in git before running the new panels. No model selection on their scores.
+
+- Use master seed 809 and eight deterministic seed draws. Each draw has 128 ordinary and 128 shifted synthetic histories. Evaluate both frozen checkpoints on the same packets. Ensure no root overlaps the v0.8 pilot. No retraining per draw.
+- Primary endpoint is the paired change in the proportion of shifted histories with any unsupported assertion. A negative change is favorable. Count any incorrect positive, negative or interval assertion, including a correct label with the wrong citations. Track **all** errors separately, including false conflicts and missed evidence.
+- Secondary measures include exact accuracy, accurate revisions, accurate preservation after reordering, Brier score for exact correctness, and inference effort. Report 95% percentile intervals of paired differences from 2,000 bootstrap samples of whole histories within each panel. Never resample repeated views independently.
+- Inspect a separate hand-authored synthetic challenge set for incomplete provenance, missing modalities, version changes and interval arithmetic. Do not pool it with the simulated histories or real studies. Full coverage, no confidence cutoff.
+- Keep a record of regressions. This benchmark tests structured inputs. It cannot establish performance on unstructured literature, quality of extraction by a reviewer, efficacy or clinical suitability.
