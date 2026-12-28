@@ -1,5 +1,15 @@
 # XenobotBench
 
+## v0.8.1 · Paired literature review audit
+
+On 1,024 harder synthetic histories the number with an unsupported assertion fell from 137 to 31 after changing how a CPU classifier reads confidence intervals. The candidate still accepted malformed intervals and a secondary endpoint. A separate citation check prioritizes records for human review.
+
+[Results, limitations and commands](evidence/review/robustness/RESULTS.md) · [Comparison plan](evidence/review/robustness/PLAN.md) · [Candidate checkpoint](evidence/review/robustness/model.json)
+
+```bash
+python -m xenobotbench.review_audit verify evidence/review
+```
+
 ## v0.8 · Anthrobot and regenerative medicine literature review
 
 Train a CPU classifier on synthetic study histories, export chat examples and test exact findings with citations. Two reviewers can independently check 32 questions about published evidence. This research prototype has no clinical approval.

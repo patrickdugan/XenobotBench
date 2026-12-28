@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xenobotbench"
-version = "0.8.0"
+version = "0.8.1"
 description = "Reproducible digital scientific-workflow and authority-control benchmarks"
 requires-python = ">=3.10"
 dependencies = []

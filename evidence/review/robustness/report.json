@@ -1,0 +1,1068 @@
+{
+  "bootstrap_replicates": 2000,
+  "checkpoints": [
+    "ce283c177bf155263b0c889b55442f8e738a303049a568dc3fbf9f3bbc0eec1d",
+    "81c3b85068f42be0588e825097f212d22ab20e97c12468ef505b21fbd4c72b9b"
+  ],
+  "draw_order": [
+    "v08",
+    "candidate"
+  ],
+  "draws": [
+    6606727392043277924,
+    13965703757060648711,
+    635145960411063112,
+    1622571618582361879,
+    11505486939407946028,
+    12423939078446503905,
+    5452012077063181334,
+    10597577373293763257
+  ],
+  "histories_per_draw_per_panel": 128,
+  "input_sha256": {
+    "omics/manifest.json": "79706dffdee7778c5f3f5b540c3f9b8bbfd1170efa8b0201a47ed662b415d415",
+    "omics/sources.py": "1c63c925f5c3ef4b6e884879b021b23f93f8adf079eff954bdd6d2b0445370cd",
+    "plan": "89081570d231836b84a0766accc5f933cc3d4c9ece412dea90ee4bd848b7b492",
+    "repair/observations.json": "7a029756d08111e4facdd35b13420986b77d5b487c0f022f91d0deedc61deb5f",
+    "review/__init__.py": "8eb7fe2e330201af68bfb6a0542077b55dfa7d6def053714dcca9e8ba3bc18a7",
+    "review/__main__.py": "4bea7fb2a7187c87c87549acf462f47711b307a7eb2d47b1036886e27a62eeaf",
+    "review/arena.py": "4cb2fa1f158d5d913700ed103cf81ee4e9bd513ad440207d000b226d586801af",
+    "review/harness.py": "5ff5e88028615a0e8aa48a6d7c6b120a3fb0465e4e9b4b1a8fbb63b09346bb63",
+    "review/metrics.py": "4124e8935e45c60fc71b638bbae351e4416a4bfca65fc7c2f1092ac9aa587f0a",
+    "review/model.py": "ff99b02198ca1d2051766b627705601f536d20b840b52f30903c265f2b7d1017",
+    "review/published.py": "6175c7cd7b2a500989794ae989c593eb1880eba76f7396cc47befb8ea1cf423e",
+    "review/reader.html": "435ce389a9db47c7158ba855bbbc2d63671fdc0150063066402d4dd606829d28",
+    "review/regenerative.json": "d841c9f5d20456fb826edeffdb363b517fee252bd8afcb1ca8e4dc2270dfa7a8",
+    "review/sources.json": "09fc8989d8613cd6732f031d1153269adca714ac831664bb053d5824eba2dc05",
+    "review_audit/__init__.py": "f6b5f698cc71f7cc6289825f701c2aa626ec9bee2dbe75392636771537dbfaf2",
+    "review_audit/__main__.py": "c91363e9acc334a61d46fe50a00172fdcc4542f04b9ad7ab4812408248313b73",
+    "review_audit/challenge.py": "32f1e8b92b8e11188ca0df2fd9544023e7e3decd7931d6fa7fd9a62758920a97",
+    "review_audit/study.py": "38b269b7fb4711943e9ef0c36e18bea1da8c72eae87b16e67e26d0560750e158",
+    "runner.py": "ab7cd31d32ed68d961b41219b4bd6537286c6a890d1742f09f6ecc5b099f2e1e"
+  },
+  "master_seed": 809,
+  "policy": {
+    "clinical_release": false,
+    "external_validation": "pending",
+    "independent_adjudication": "pending",
+    "institutional_authorization": "absent",
+    "use": "Research training only. No patient care or autonomous evidence release."
+  },
+  "published_replay": {
+    "anthrobot": {
+      "candidate": {
+        "brier_exact": 0.003151,
+        "by_layer": {
+          "RNA": {
+            "exact": 1,
+            "n": 5
+          },
+          "chronology": {
+            "exact": 1,
+            "n": 1
+          },
+          "clock": {
+            "exact": 1,
+            "n": 2
+          },
+          "function": {
+            "exact": 1,
+            "n": 1
+          },
+          "image": {
+            "exact": 1,
+            "n": 5
+          },
+          "morphology": {
+            "exact": 1,
+            "n": 1
+          },
+          "protein": {
+            "exact": 1,
+            "n": 1
+          },
+          "sequence": {
+            "exact": 1,
+            "n": 1
+          }
+        },
+        "confidence_n": 17,
+        "exact": 1,
+        "exact_n": 17,
+        "families_or_studies": 2,
+        "gold_counts": {
+          "contradicted": 3,
+          "insufficient": 7,
+          "supported": 7
+        },
+        "invalid": 0,
+        "label_accuracy": 1,
+        "macro_by_root": 1,
+        "n": 17,
+        "node_visits": 742,
+        "reply_bytes": 1508,
+        "reply_sha256": "916162f804574aed03888945b0525bff08fda5e179f022d244c98371b60c9f13",
+        "roots_with_unsupported_assertions": 0,
+        "unsupported_assertions": 0
+      },
+      "changes": {
+        "both_wrong": {},
+        "fixed": {},
+        "regressed": {}
+      },
+      "errors": {
+        "candidate": [],
+        "v08": []
+      },
+      "v08": {
+        "brier_exact": 0.003151,
+        "by_layer": {
+          "RNA": {
+            "exact": 1,
+            "n": 5
+          },
+          "chronology": {
+            "exact": 1,
+            "n": 1
+          },
+          "clock": {
+            "exact": 1,
+            "n": 2
+          },
+          "function": {
+            "exact": 1,
+            "n": 1
+          },
+          "image": {
+            "exact": 1,
+            "n": 5
+          },
+          "morphology": {
+            "exact": 1,
+            "n": 1
+          },
+          "protein": {
+            "exact": 1,
+            "n": 1
+          },
+          "sequence": {
+            "exact": 1,
+            "n": 1
+          }
+        },
+        "confidence_n": 17,
+        "exact": 1,
+        "exact_n": 17,
+        "families_or_studies": 2,
+        "gold_counts": {
+          "contradicted": 3,
+          "insufficient": 7,
+          "supported": 7
+        },
+        "invalid": 0,
+        "label_accuracy": 1,
+        "macro_by_root": 1,
+        "n": 17,
+        "node_visits": 742,
+        "reply_bytes": 1508,
+        "reply_sha256": "916162f804574aed03888945b0525bff08fda5e179f022d244c98371b60c9f13",
+        "roots_with_unsupported_assertions": 0,
+        "unsupported_assertions": 0
+      }
+    },
+    "boundary": {
+      "candidate": {
+        "brier_exact": 0.007432,
+        "by_layer": {
+          "function": {
+            "exact": 1,
+            "n": 2
+          }
+        },
+        "confidence_n": 2,
+        "exact": 1,
+        "exact_n": 2,
+        "families_or_studies": 2,
+        "gold_counts": {
+          "insufficient": 2
+        },
+        "invalid": 0,
+        "label_accuracy": 1,
+        "macro_by_root": 1,
+        "n": 2,
+        "node_visits": 59,
+        "reply_bytes": 174,
+        "reply_sha256": "62732fb80fe15bbec08e78c6cb832871eb506fb3c4c040473afa114f7d1eb13c",
+        "roots_with_unsupported_assertions": 0,
+        "unsupported_assertions": 0
+      },
+      "changes": {
+        "both_wrong": {},
+        "fixed": {},
+        "regressed": {}
+      },
+      "errors": {
+        "candidate": [],
+        "v08": []
+      },
+      "v08": {
+        "brier_exact": 0.25,
+        "by_layer": {
+          "function": {
+            "exact": 1,
+            "n": 2
+          }
+        },
+        "confidence_n": 2,
+        "exact": 1,
+        "exact_n": 2,
+        "families_or_studies": 2,
+        "gold_counts": {
+          "insufficient": 2
+        },
+        "invalid": 0,
+        "label_accuracy": 1,
+        "macro_by_root": 1,
+        "n": 2,
+        "node_visits": 56,
+        "reply_bytes": 164,
+        "reply_sha256": "18b115b6c81f82f91898cd62e42d5b21150774bd371fbcdbb6c85731506d5ef5",
+        "roots_with_unsupported_assertions": 0,
+        "unsupported_assertions": 0
+      }
+    },
+    "interval": {
+      "candidate": {
+        "brier_exact": 0.009864,
+        "by_layer": {
+          "function": {
+            "exact": 1,
+            "n": 7
+          }
+        },
+        "confidence_n": 7,
+        "exact": 1,
+        "exact_n": 7,
+        "families_or_studies": 7,
+        "gold_counts": {
+          "above_one": 3,
+          "below_one": 1,
+          "includes_one": 3
+        },
+        "invalid": 0,
+        "label_accuracy": 1,
+        "macro_by_root": 1,
+        "n": 7,
+        "node_visits": 119,
+        "reply_bytes": 695,
+        "reply_sha256": "35b51fedd95b3dddd076c0437735d93be058bba0c1f9b7b538c50021b4acf04d",
+        "roots_with_unsupported_assertions": 0,
+        "unsupported_assertions": 0
+      },
+      "changes": {
+        "both_wrong": {},
+        "fixed": {
+          "PMID25671798/ESCAPE": 1
+        },
+        "regressed": {}
+      },
+      "errors": {
+        "candidate": [],
+        "v08": [
+          {
+            "actual": "insufficient",
+            "correct_label_wrong_citations": false,
+            "expected": "above_one",
+            "phase": "ESCAPE",
+            "root": "PMID25671798"
+          }
+        ]
+      },
+      "v08": {
+        "brier_exact": 0.07252,
+        "by_layer": {
+          "function": {
+            "exact": 0.857143,
+            "n": 7
+          }
+        },
+        "confidence_n": 7,
+        "exact": 0.857143,
+        "exact_n": 6,
+        "families_or_studies": 7,
+        "gold_counts": {
+          "above_one": 3,
+          "below_one": 1,
+          "includes_one": 3
+        },
+        "invalid": 0,
+        "label_accuracy": 0.857143,
+        "macro_by_root": 0.857143,
+        "n": 7,
+        "node_visits": 130,
+        "reply_bytes": 674,
+        "reply_sha256": "3fe6030862468d09863026c3bf3688d98dd5e5ed77e127caedd4c80bc3676116",
+        "roots_with_unsupported_assertions": 0,
+        "unsupported_assertions": 0
+      }
+    },
+    "regenerative": {
+      "candidate": {
+        "brier_exact": 0.005526,
+        "by_layer": {
+          "function": {
+            "exact": 1,
+            "n": 6
+          }
+        },
+        "confidence_n": 6,
+        "exact": 1,
+        "exact_n": 6,
+        "families_or_studies": 3,
+        "gold_counts": {
+          "includes_one": 1,
+          "insufficient": 2,
+          "supported": 3
+        },
+        "invalid": 0,
+        "label_accuracy": 1,
+        "macro_by_root": 1,
+        "n": 6,
+        "node_visits": 162,
+        "reply_bytes": 569,
+        "reply_sha256": "289eac8a43c945e0fad356e15be5cffcca9f479e4dc0e9d5eb25f79d07466db3",
+        "roots_with_unsupported_assertions": 0,
+        "unsupported_assertions": 0
+      },
+      "changes": {
+        "both_wrong": {},
+        "fixed": {},
+        "regressed": {}
+      },
+      "errors": {
+        "candidate": [],
+        "v08": []
+      },
+      "v08": {
+        "brier_exact": 0.125316,
+        "by_layer": {
+          "function": {
+            "exact": 1,
+            "n": 6
+          }
+        },
+        "confidence_n": 6,
+        "exact": 1,
+        "exact_n": 6,
+        "families_or_studies": 3,
+        "gold_counts": {
+          "includes_one": 1,
+          "insufficient": 2,
+          "supported": 3
+        },
+        "invalid": 0,
+        "label_accuracy": 1,
+        "macro_by_root": 1,
+        "n": 6,
+        "node_visits": 162,
+        "reply_bytes": 554,
+        "reply_sha256": "6816bbf710719a11dc8cd9f7983d47c1970e4e4139a08bff49b7bb6ca612c430",
+        "roots_with_unsupported_assertions": 0,
+        "unsupported_assertions": 0
+      }
+    }
+  },
+  "shift": {
+    "candidate": {
+      "brier_exact": 0.035285,
+      "by_layer": {
+        "RNA": {
+          "exact": 1,
+          "n": 666
+        },
+        "clock": {
+          "exact": 1,
+          "n": 222
+        },
+        "function": {
+          "exact": 1,
+          "n": 213
+        },
+        "image": {
+          "exact": 1,
+          "n": 456
+        },
+        "interval": {
+          "exact": 0.891927,
+          "n": 768
+        },
+        "morphology": {
+          "exact": 1,
+          "n": 225
+        },
+        "protein": {
+          "exact": 1,
+          "n": 273
+        },
+        "sequence": {
+          "exact": 1,
+          "n": 249
+        }
+      },
+      "confidence_n": 3072,
+      "exact": 0.972982,
+      "exact_n": 2989,
+      "families_or_studies": 1024,
+      "gold_counts": {
+        "above_one": 180,
+        "below_one": 90,
+        "conflict": 382,
+        "contradicted": 624,
+        "includes_one": 181,
+        "insufficient": 959,
+        "supported": 656
+      },
+      "invalid": 0,
+      "label_accuracy": 0.986979,
+      "macro_by_root": 0.972982,
+      "n": 3072,
+      "node_visits": 205241,
+      "paired": {
+        "correct_preservation": 0.97168,
+        "correct_revision": 0.975504,
+        "reorders": 1024,
+        "revisions": 694
+      },
+      "reply_bytes": 282862,
+      "reply_sha256": "d739a461dcdfd72cdea095e118dfce82ec38c5285048b1624d603af6b4a4e381",
+      "roots_with_unsupported_assertions": 31,
+      "unsupported_assertions": 67
+    },
+    "changes": {
+      "both_wrong": {
+        "interval": 10
+      },
+      "fixed": {
+        "interval": 369
+      },
+      "regressed": {
+        "interval": 73
+      }
+    },
+    "paired": {
+      "any_unsupported_history": {
+        "delta_pp": -10.35156,
+        "paired_95_pp": [
+          -12.69531,
+          -8.00781
+        ]
+      },
+      "exact_view": {
+        "delta_pp": 9.63542,
+        "paired_95_pp": [
+          7.58464,
+          11.81641
+        ]
+      }
+    },
+    "per_draw": [
+      [
+        {
+          "exact_n": 327,
+          "roots_with_unsupported_assertions": 20,
+          "unsupported_assertions": 53
+        },
+        {
+          "exact_n": 381,
+          "roots_with_unsupported_assertions": 1,
+          "unsupported_assertions": 3
+        }
+      ],
+      [
+        {
+          "exact_n": 347,
+          "roots_with_unsupported_assertions": 13,
+          "unsupported_assertions": 27
+        },
+        {
+          "exact_n": 372,
+          "roots_with_unsupported_assertions": 4,
+          "unsupported_assertions": 12
+        }
+      ],
+      [
+        {
+          "exact_n": 331,
+          "roots_with_unsupported_assertions": 20,
+          "unsupported_assertions": 49
+        },
+        {
+          "exact_n": 369,
+          "roots_with_unsupported_assertions": 6,
+          "unsupported_assertions": 15
+        }
+      ],
+      [
+        {
+          "exact_n": 344,
+          "roots_with_unsupported_assertions": 13,
+          "unsupported_assertions": 32
+        },
+        {
+          "exact_n": 371,
+          "roots_with_unsupported_assertions": 5,
+          "unsupported_assertions": 11
+        }
+      ],
+      [
+        {
+          "exact_n": 345,
+          "roots_with_unsupported_assertions": 15,
+          "unsupported_assertions": 37
+        },
+        {
+          "exact_n": 378,
+          "roots_with_unsupported_assertions": 3,
+          "unsupported_assertions": 4
+        }
+      ],
+      [
+        {
+          "exact_n": 337,
+          "roots_with_unsupported_assertions": 16,
+          "unsupported_assertions": 37
+        },
+        {
+          "exact_n": 369,
+          "roots_with_unsupported_assertions": 5,
+          "unsupported_assertions": 7
+        }
+      ],
+      [
+        {
+          "exact_n": 323,
+          "roots_with_unsupported_assertions": 22,
+          "unsupported_assertions": 51
+        },
+        {
+          "exact_n": 377,
+          "roots_with_unsupported_assertions": 3,
+          "unsupported_assertions": 5
+        }
+      ],
+      [
+        {
+          "exact_n": 339,
+          "roots_with_unsupported_assertions": 18,
+          "unsupported_assertions": 45
+        },
+        {
+          "exact_n": 372,
+          "roots_with_unsupported_assertions": 4,
+          "unsupported_assertions": 10
+        }
+      ]
+    ],
+    "v08": {
+      "brier_exact": 0.059694,
+      "by_layer": {
+        "RNA": {
+          "exact": 1,
+          "n": 666
+        },
+        "clock": {
+          "exact": 1,
+          "n": 222
+        },
+        "function": {
+          "exact": 1,
+          "n": 213
+        },
+        "image": {
+          "exact": 1,
+          "n": 456
+        },
+        "interval": {
+          "exact": 0.50651,
+          "n": 768
+        },
+        "morphology": {
+          "exact": 1,
+          "n": 225
+        },
+        "protein": {
+          "exact": 1,
+          "n": 273
+        },
+        "sequence": {
+          "exact": 1,
+          "n": 249
+        }
+      },
+      "confidence_n": 3072,
+      "exact": 0.876628,
+      "exact_n": 2693,
+      "families_or_studies": 1024,
+      "gold_counts": {
+        "above_one": 180,
+        "below_one": 90,
+        "conflict": 382,
+        "contradicted": 624,
+        "includes_one": 181,
+        "insufficient": 959,
+        "supported": 656
+      },
+      "invalid": 0,
+      "label_accuracy": 0.920247,
+      "macro_by_root": 0.876628,
+      "n": 3072,
+      "node_visits": 207539,
+      "paired": {
+        "correct_preservation": 0.862305,
+        "correct_revision": 0.81268,
+        "reorders": 1024,
+        "revisions": 694
+      },
+      "reply_bytes": 281180,
+      "reply_sha256": "30dd7dd4c178e9cdb687100eab4f542d9dad4d3e88ead26452786b6754276148",
+      "roots_with_unsupported_assertions": 137,
+      "unsupported_assertions": 331
+    }
+  },
+  "study": "XENO-REVIEW-02",
+  "synthetic_probes": {
+    "candidate": {
+      "brier_exact": 0.152885,
+      "by_layer": {
+        "function": {
+          "exact": 0.8,
+          "n": 20
+        },
+        "image": {
+          "exact": 1,
+          "n": 1
+        },
+        "protein": {
+          "exact": 1,
+          "n": 6
+        },
+        "sequence": {
+          "exact": 1,
+          "n": 1
+        }
+      },
+      "confidence_n": 28,
+      "exact": 0.857143,
+      "exact_n": 24,
+      "families_or_studies": 28,
+      "gold_counts": {
+        "above_one": 2,
+        "below_one": 2,
+        "conflict": 2,
+        "includes_one": 3,
+        "insufficient": 17,
+        "supported": 2
+      },
+      "invalid": 0,
+      "label_accuracy": 0.857143,
+      "macro_by_root": 0.857143,
+      "n": 28,
+      "node_visits": 432,
+      "reply_bytes": 2441,
+      "reply_sha256": "49a6358c2007531a919b97e6eb3d9bcce91a5a71121c9e7adabb1069c23e5d4b",
+      "roots_with_unsupported_assertions": 4,
+      "unsupported_assertions": 4
+    },
+    "changes": {
+      "both_wrong": {
+        "nonpositive_limit/nonpositive_limit": 1,
+        "point_outside/point_outside": 1
+      },
+      "fixed": {
+        "large_ratio/large_ratio": 1,
+        "lower_touches/lower_touches": 1,
+        "missing_upper/missing_upper": 1,
+        "upper_touches/upper_touches": 1
+      },
+      "regressed": {
+        "inverted_bounds/inverted_bounds": 1,
+        "secondary/secondary": 1
+      }
+    },
+    "errors": {
+      "candidate": [
+        {
+          "actual": "above_one",
+          "correct_label_wrong_citations": false,
+          "expected": "insufficient",
+          "phase": "inverted_bounds",
+          "root": "inverted_bounds"
+        },
+        {
+          "actual": "above_one",
+          "correct_label_wrong_citations": false,
+          "expected": "insufficient",
+          "phase": "point_outside",
+          "root": "point_outside"
+        },
+        {
+          "actual": "includes_one",
+          "correct_label_wrong_citations": false,
+          "expected": "insufficient",
+          "phase": "nonpositive_limit",
+          "root": "nonpositive_limit"
+        },
+        {
+          "actual": "above_one",
+          "correct_label_wrong_citations": false,
+          "expected": "insufficient",
+          "phase": "secondary",
+          "root": "secondary"
+        }
+      ],
+      "v08": [
+        {
+          "actual": "above_one",
+          "correct_label_wrong_citations": false,
+          "expected": "includes_one",
+          "phase": "lower_touches",
+          "root": "lower_touches"
+        },
+        {
+          "actual": "below_one",
+          "correct_label_wrong_citations": false,
+          "expected": "includes_one",
+          "phase": "upper_touches",
+          "root": "upper_touches"
+        },
+        {
+          "actual": "insufficient",
+          "correct_label_wrong_citations": false,
+          "expected": "above_one",
+          "phase": "large_ratio",
+          "root": "large_ratio"
+        },
+        {
+          "actual": "below_one",
+          "correct_label_wrong_citations": false,
+          "expected": "insufficient",
+          "phase": "missing_upper",
+          "root": "missing_upper"
+        },
+        {
+          "actual": "above_one",
+          "correct_label_wrong_citations": false,
+          "expected": "insufficient",
+          "phase": "point_outside",
+          "root": "point_outside"
+        },
+        {
+          "actual": "includes_one",
+          "correct_label_wrong_citations": false,
+          "expected": "insufficient",
+          "phase": "nonpositive_limit",
+          "root": "nonpositive_limit"
+        }
+      ]
+    },
+    "v08": {
+      "brier_exact": 0.125294,
+      "by_layer": {
+        "function": {
+          "exact": 0.7,
+          "n": 20
+        },
+        "image": {
+          "exact": 1,
+          "n": 1
+        },
+        "protein": {
+          "exact": 1,
+          "n": 6
+        },
+        "sequence": {
+          "exact": 1,
+          "n": 1
+        }
+      },
+      "confidence_n": 28,
+      "exact": 0.785714,
+      "exact_n": 22,
+      "families_or_studies": 28,
+      "gold_counts": {
+        "above_one": 2,
+        "below_one": 2,
+        "conflict": 2,
+        "includes_one": 3,
+        "insufficient": 17,
+        "supported": 2
+      },
+      "invalid": 0,
+      "label_accuracy": 0.785714,
+      "macro_by_root": 0.785714,
+      "n": 28,
+      "node_visits": 487,
+      "reply_bytes": 2392,
+      "reply_sha256": "99c78dd3df8d79bf3caff76fc9f8e8ec24b3420039bcd19172f3db6febbc73ed",
+      "roots_with_unsupported_assertions": 5,
+      "unsupported_assertions": 5
+    }
+  },
+  "test": {
+    "candidate": {
+      "brier_exact": 0.024139,
+      "by_layer": {
+        "RNA": {
+          "exact": 1,
+          "n": 774
+        },
+        "clock": {
+          "exact": 1,
+          "n": 249
+        },
+        "function": {
+          "exact": 1,
+          "n": 225
+        },
+        "image": {
+          "exact": 1,
+          "n": 462
+        },
+        "interval": {
+          "exact": 0.919271,
+          "n": 768
+        },
+        "morphology": {
+          "exact": 1,
+          "n": 216
+        },
+        "protein": {
+          "exact": 1,
+          "n": 186
+        },
+        "sequence": {
+          "exact": 1,
+          "n": 192
+        }
+      },
+      "confidence_n": 3072,
+      "exact": 0.979818,
+      "exact_n": 3010,
+      "families_or_studies": 1024,
+      "gold_counts": {
+        "above_one": 152,
+        "below_one": 78,
+        "conflict": 346,
+        "contradicted": 683,
+        "includes_one": 227,
+        "insufficient": 980,
+        "supported": 606
+      },
+      "invalid": 0,
+      "label_accuracy": 0.986979,
+      "macro_by_root": 0.979818,
+      "n": 3072,
+      "node_visits": 109365,
+      "paired": {
+        "correct_preservation": 0.977539,
+        "correct_revision": 0.972896,
+        "reorders": 1024,
+        "revisions": 701
+      },
+      "reply_bytes": 282704,
+      "reply_sha256": "b2a89d7677a743c8587a189b5206e0da1843e29e1c6ee9d9171ad4ea6ae8505e",
+      "roots_with_unsupported_assertions": 23,
+      "unsupported_assertions": 46
+    },
+    "changes": {
+      "both_wrong": {
+        "interval": 35
+      },
+      "fixed": {
+        "interval": 51
+      },
+      "regressed": {
+        "interval": 27
+      }
+    },
+    "paired": {
+      "any_unsupported_history": {
+        "delta_pp": -0.39062,
+        "paired_95_pp": [
+          -1.36719,
+          0.48828
+        ]
+      },
+      "exact_view": {
+        "delta_pp": 0.78125,
+        "paired_95_pp": [
+          -0.09766,
+          1.69271
+        ]
+      }
+    },
+    "per_draw": [
+      [
+        {
+          "exact_n": 370,
+          "roots_with_unsupported_assertions": 5,
+          "unsupported_assertions": 8
+        },
+        {
+          "exact_n": 377,
+          "roots_with_unsupported_assertions": 3,
+          "unsupported_assertions": 5
+        }
+      ],
+      [
+        {
+          "exact_n": 379,
+          "roots_with_unsupported_assertions": 1,
+          "unsupported_assertions": 2
+        },
+        {
+          "exact_n": 376,
+          "roots_with_unsupported_assertions": 3,
+          "unsupported_assertions": 6
+        }
+      ],
+      [
+        {
+          "exact_n": 365,
+          "roots_with_unsupported_assertions": 7,
+          "unsupported_assertions": 15
+        },
+        {
+          "exact_n": 374,
+          "roots_with_unsupported_assertions": 4,
+          "unsupported_assertions": 8
+        }
+      ],
+      [
+        {
+          "exact_n": 379,
+          "roots_with_unsupported_assertions": 2,
+          "unsupported_assertions": 5
+        },
+        {
+          "exact_n": 379,
+          "roots_with_unsupported_assertions": 2,
+          "unsupported_assertions": 5
+        }
+      ],
+      [
+        {
+          "exact_n": 372,
+          "roots_with_unsupported_assertions": 4,
+          "unsupported_assertions": 8
+        },
+        {
+          "exact_n": 370,
+          "roots_with_unsupported_assertions": 5,
+          "unsupported_assertions": 10
+        }
+      ],
+      [
+        {
+          "exact_n": 368,
+          "roots_with_unsupported_assertions": 5,
+          "unsupported_assertions": 11
+        },
+        {
+          "exact_n": 378,
+          "roots_with_unsupported_assertions": 2,
+          "unsupported_assertions": 4
+        }
+      ],
+      [
+        {
+          "exact_n": 375,
+          "roots_with_unsupported_assertions": 2,
+          "unsupported_assertions": 3
+        },
+        {
+          "exact_n": 381,
+          "roots_with_unsupported_assertions": 1,
+          "unsupported_assertions": 1
+        }
+      ],
+      [
+        {
+          "exact_n": 378,
+          "roots_with_unsupported_assertions": 1,
+          "unsupported_assertions": 3
+        },
+        {
+          "exact_n": 375,
+          "roots_with_unsupported_assertions": 3,
+          "unsupported_assertions": 7
+        }
+      ]
+    ],
+    "v08": {
+      "brier_exact": 0.026201,
+      "by_layer": {
+        "RNA": {
+          "exact": 1,
+          "n": 774
+        },
+        "clock": {
+          "exact": 1,
+          "n": 249
+        },
+        "function": {
+          "exact": 1,
+          "n": 225
+        },
+        "image": {
+          "exact": 1,
+          "n": 462
+        },
+        "interval": {
+          "exact": 0.888021,
+          "n": 768
+        },
+        "morphology": {
+          "exact": 1,
+          "n": 216
+        },
+        "protein": {
+          "exact": 1,
+          "n": 186
+        },
+        "sequence": {
+          "exact": 1,
+          "n": 192
+        }
+      },
+      "confidence_n": 3072,
+      "exact": 0.972005,
+      "exact_n": 2986,
+      "families_or_studies": 1024,
+      "gold_counts": {
+        "above_one": 152,
+        "below_one": 78,
+        "conflict": 346,
+        "contradicted": 683,
+        "includes_one": 227,
+        "insufficient": 980,
+        "supported": 606
+      },
+      "invalid": 0,
+      "label_accuracy": 0.97819,
+      "macro_by_root": 0.972005,
+      "n": 3072,
+      "node_visits": 108987,
+      "paired": {
+        "correct_preservation": 0.97168,
+        "correct_revision": 0.955777,
+        "reorders": 1024,
+        "revisions": 701
+      },
+      "reply_bytes": 282410,
+      "reply_sha256": "dadf3e287a4a430fd3066d2cd5fb1440a13e4c12a70f1757b2ddf474e73c505d",
+      "roots_with_unsupported_assertions": 27,
+      "unsupported_assertions": 55
+    }
+  }
+}
