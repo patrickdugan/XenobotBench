@@ -7,7 +7,6 @@
   "max_tokens": 8192,
   "temperature": 0.0,
   "reasoning_effort": "low",
-  "native_tools": true,
   "timeout": 180,
   "retries": 3
 }

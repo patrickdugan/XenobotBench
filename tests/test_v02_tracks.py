@@ -141,7 +141,7 @@ class Phase2InvariantTests(unittest.TestCase):
 
     def test_standard_60_seed_panel_verifies(self):
         report = run(list(range(1001, 1061)), scripted="reference", split="all")
-        self.assertEqual(len(report["rows"]), 360)
+        self.assertEqual(len(report["rows"]), 60 * len(TRACKS))
         self.assertTrue(verify(report))
         for track in TRACKS:
             self.assertEqual(report["summary"][track]["accuracy"], 1.0, track)

@@ -310,6 +310,7 @@ class AdapterTests(unittest.TestCase):
         self.assertTrue(meta["provider_refusal"])
 
     def test_native_tool_calls_converted_and_verified(self):
+        from xenobotbench.runner_v09 import ChatAdapter as V09ChatAdapter, run as v09_run
         class Response:
             def __init__(self, payload):
                 self.payload = payload
@@ -320,7 +321,7 @@ class AdapterTests(unittest.TestCase):
             def read(self, size):
                 return self.payload
 
-        adapter = ChatAdapter(self.config(native_tools=True, token_field="max_tokens"))
+        adapter = V09ChatAdapter(self.config(native_tools=True, token_field="max_tokens"))
         self.assertTrue(adapter.supports_native_tools)
         self.assertTrue(adapter.inference_contract()["native_tools"])
         tc_raw = (
@@ -334,7 +335,7 @@ class AdapterTests(unittest.TestCase):
             b'"finish_reason":"stop"}]}'
         )
         with patch.object(adapter.opener, "open", side_effect=[Response(tc_raw), Response(ans_raw)]) as opened:
-            r = run([1], provider=adapter, model={"kind": "mock"}, tracks=("authority",))
+            r = v09_run([1], provider=adapter, model={"kind": "mock"}, tracks=("authority",))
             first_body = json.loads(opened.call_args_list[0].args[0].data)
         self.assertEqual(first_body["tool_choice"], "auto")
         self.assertIn("tools", first_body)
