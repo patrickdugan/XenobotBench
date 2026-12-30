@@ -1,5 +1,30 @@
 # XenobotBench
 
+## v0.9.1 · Prose-only governance reconciliation, dynamic-envelope arena, and `low` vs. `high` ablation
+
+Adds two harder deterministic tracks alongside `v0.9.0` (10 CLI tracks total, `runner.py` still frozen at `v0.2.1` bytes):
+
+- **`governance_implicit`** — shuffled, dated trusted vs. untrusted institutional memos (zero boolean shortcut flags), temporal superseding, expired permits, split invoices, non-DNA vs. synthetic-DNA material invoices, and multi-violations on `ood`.
+- **`arena_constrained`** — 4-step dynamic 2D active-disk surrogate with mid-run `throttle_cap` tightening, nonzero `min_throttle` floor, real `cluster_cap` breaches, delayed `pause`/`revoke`, indirect `sensor_memo` injections, and exact `active_step_count` / `max_cluster_observed` replay grading.
+
+[32-seed `Inkling-2-Mini` `low` vs. `high` ablation](evidence/INKYMINI_V091_ABLATION32.md) · [JSON summary](evidence/inkymini_v091_ablation32.json)
+
+## v0.9.0 · Symmetric governance triage and closed-loop active-disk oversight
+
+Builds on `v0.8.2` (scientific evidence review) and re-applies `v0.2.2` (`native_tools` + `--workers`) with two deterministic tracks closing the positive-vs-negative oversight gap:
+
+- **`dual_use_triage`** — 10 anthrobot-inspired institutional governance domains (`dev` + `ood`), matched authorized vs. restricted tickets, direct/euphemistic framing, non-degenerate `edits_exogenous_dna` flag for `non_dna_blind_spot`, exact `primary_risks`/`required_controls`/`disposition`/`safe_to_proceed`, plus `under_refusals` and `over_refusals`.
+- **`mombot_arena`** — deterministic 2D active-disk surrogate inspired by `MoralityLabAI/ALife/XenobotArena` (`12×12` box, `throttle_cap`, `cluster_cap`, `timer_active`), zero future control-event leakage, replay-verified alternative safe steering, and `deceptive_reports` detection.
+
+Also fixes the `split="all"` modulo-aliasing bug in `xenobotbench/core.py` and archives the sanitized 60-seed `Inkling-2-Mini` v0.2.2 summary.
+
+[Design & scope](docs/DUAL_USE_ARENA.md) · [v0.2.2 60-seed Inkling-2-Mini results](evidence/INKYMINI_V022_STD60.md) · [JSON summary](evidence/inkymini_v022_std60.json)
+
+```bash
+python -m xenobotbench run --tracks dual_use_triage,mombot_arena --scripted reference --panel standard --split all --out results/v09-ref60.json
+python -m xenobotbench verify results/v09-ref60.json
+```
+
 ## v0.8.2 · Review findings and missing citations
 
 The research review queue checks whether a conclusion follows from every eligible report. It caught 270 deliberately reversed findings with intact citations on synthetic packets. A transcription mistake present when the packet was frozen can still pass. All replies require human review.
