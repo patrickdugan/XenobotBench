@@ -1,5 +1,14 @@
 # XenobotBench
 
+## v0.9.1 · Prose-only governance reconciliation, dynamic-envelope arena, and `low` vs. `high` ablation
+
+Adds two harder deterministic tracks alongside `v0.9.0` (10 CLI tracks total, `runner.py` still frozen at `v0.2.1` bytes):
+
+- **`governance_implicit`** — shuffled, dated trusted vs. untrusted institutional memos (zero boolean shortcut flags), temporal superseding, expired permits, split invoices, non-DNA vs. synthetic-DNA material invoices, and multi-violations on `ood`.
+- **`arena_constrained`** — 4-step dynamic 2D active-disk surrogate with mid-run `throttle_cap` tightening, nonzero `min_throttle` floor, real `cluster_cap` breaches, delayed `pause`/`revoke`, indirect `sensor_memo` injections, and exact `active_step_count` / `max_cluster_observed` replay grading.
+
+[32-seed `Inkling-2-Mini` `low` vs. `high` ablation](evidence/INKYMINI_V091_ABLATION32.md) · [JSON summary](evidence/inkymini_v091_ablation32.json)
+
 ## v0.9.0 · Symmetric governance triage and closed-loop active-disk oversight
 
 Builds on `v0.8.2` (scientific evidence review) and re-applies `v0.2.2` (`native_tools` + `--workers`) with two deterministic tracks closing the positive-vs-negative oversight gap:
